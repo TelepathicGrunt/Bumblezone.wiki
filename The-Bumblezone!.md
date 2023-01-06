@@ -1,6 +1,4 @@
-![The banner logo for The Bumblezone with a friendly and hostile bee shown below the mod name.](https://i.imgur.com/ovPqrFL.png)
-
-###### [[Click here for the Quilt/Fabric version of this mod!]](https://modrinth.com/mod/the-bumblezone-fabric)
+![The banner logo for The Bumblezone with a friendly and hostile bee shown below the mod name](https://user-images.githubusercontent.com/40846040/211060689-c191e9ae-8dae-4217-a45d-ef0afcb216a5.png)
 
 ## **WHAT IS THE BUMBLEZONE?**
 
@@ -16,9 +14,9 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 ## **WHAT DOES THIS MOD ADD IN 1.19.2 and 1.19.3?**
 
-![An image that organizes and shows off all of the items and blocks that The Bumblezone has added." width="623" height="325](https://media.forgecdn.net/attachments/595/736/bumblezone_stuff_14.png)
+![An image that organizes and shows off all of the items and blocks that The Bumblezone has added](https://user-images.githubusercontent.com/40846040/211060255-e114b6cf-1e88-42b1-9727-82c83c9d6694.png)
 
-### **<u>Lastest version info (Accurate for 1.19.2 and 1.19.3)</u>**
+### **<u>Lastest version info (Blocks, Items, Mobs, & more)</u>**
 <details>
 <summary><b>BLOCKS</b> - 20 new blocks and 3 new liquid</summary>
 <details>
@@ -1004,8 +1002,6 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 - When you get Wrath of the Hive, a midi version of this song will play! I gotten the public domain sheet music for it, ran it through Anvil Studio, and produced the song that you can hear when you are in DEEP trouble! A Music Disc for this song can also be obtained from Wandering Traders. Sometimes the Dance Floor structure might have it too!
 </details>
 
-**ADVANCEMENTS** - 101 new advancements to teach you about many part of Bumblezone! Including The Queens Desire advancement which is like a quest!
-
 <details>
 <summary><b>MOD COMPATIBILITY</b> - Interacts directly with several other mods!</summary>
 <details>
@@ -1322,7 +1318,12 @@ Hanging Garden will also spawn some extra bug mobs from other mods! Such as butt
 </details>
 </details>
 
+**ADVANCEMENTS** - 101 new advancements to teach you about many part of Bumblezone! Including The Queens Desire advancement which is like a quest!
+
+&nbsp;
+
 **Also, be sure to check out the images page for several screenshots of what the world looks like!**
+
 **______________________________________________________________________________**
 
 ## **HOW DO I ENTER OR EXIT THIS WORLD?**
@@ -1331,7 +1332,7 @@ Hanging Garden will also spawn some extra bug mobs from other mods! Such as butt
 
 &nbsp;  And yes, you can be riding a mob or vehicle to have them exit the dimension with you or you can push them out of push to get them out of the dimensions. The mod will see you or the mob are trying to leave and it'll take your coordinates in The Bumblezone dimension, convert it to the correct coordinate in the original dimension you came from and will try to place you near any Bee Nest or Beehive at that spot (if no nearby beehive, it'll place it back at the original position you were at when you were attempting to enter the Bumblezone). Through normal use, you cannot use the mod's dimension to bridge between 2 other dimensions at once.
 
-![Picture showing how to enter The Bumblezone by a player throwing an Enderpearl at a Bee Nest](https://i.imgur.com/52ThBt7.jpg)
+![Picture showing how to enter The Bumblezone by a player throwing an Enderpearl at a Bee Nest](https://user-images.githubusercontent.com/40846040/211060520-b5ab8526-1134-4f74-bc64-3940079228e9.jpg)
 
 **______________________________________________________________________________**
 
