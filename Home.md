@@ -1,8 +1,6 @@
 ![The banner logo for The Bumblezone with a friendly and hostile bee shown below the mod name](https://user-images.githubusercontent.com/40846040/211060689-c191e9ae-8dae-4217-a45d-ef0afcb216a5.png)
 
-$\textcolor{red}{\textsf{Lastest version info (Blocks, Items, Mobs, and more)}}$
-
-## **$\textcolor{red}{\textsf{WHAT IS THE BUMBLEZONE?}}$**
+## **WHAT IS THE BUMBLEZONE?**
 
 &nbsp;  The Bumblezone is a bee dimension filled with many brand new bee-related blocks! There's even quite a few structures to explore and a unique bee armor you can obtain! If you are lucky, you may find a special Throne-Locating Honey Compasses from certain structures that leads you to a Bee Queen! The dimension itself looks like it is the inside of a bee nest and you will find giant walls in rows with canals of water between them. Maybe you'll even find a pollen covered section of the dimension or a canyon full of massive honey-based crystals! Check the Bumblezone advancements tab for how to enter dimension and what to do!
 
@@ -10,7 +8,9 @@ $\textcolor{red}{\textsf{Lastest version info (Blocks, Items, Mobs, and more)}}$
 
 &nbsp;  Note as of v6.3.8 Bumblezone; if you have severe trypophobia and the current Bumblezone textures are too much, you can enable the internal mod Anti-Trypophobia resourcepack by going into the resourcepack screen and move the resourcepack to the top of the right side to activate it.
 
-For more info on all the blocks and what mods Bumblezone has direct support for, just click on each collapsed section below to expand them! **And yes, you can use this mod in a modpack!**
+For more info on all the blocks and what mods Bumblezone has direct support for, just click on each collapsed section below to expand them!
+
+$\textcolor{red}{\textbf{\huge{\textsf{And yes, you can use this mod in a modpack!}}}}$
 
 **\______________________________________________________________________________**
 
@@ -18,7 +18,8 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 ![An image that organizes and shows off all of the items and blocks that The Bumblezone has added](https://user-images.githubusercontent.com/40846040/211060255-e114b6cf-1e88-42b1-9727-82c83c9d6694.png)
 
-**<u>Lastest version info (Blocks, Items, Mobs, & more)</u>**
+$\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs, and more)}}}}$
+
 <details>
 <summary>
 
@@ -1370,10 +1371,6 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 - Even if you start a fresh world, the Bumblezone advancement tab will show the advancements on how to enter the dimension.
 
 </blockquote></details>
-
-&nbsp;
-
-**Also, be sure to check out the images page for several screenshots of what the world looks like!**
 
 **______________________________________________________________________________**
 
