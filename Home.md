@@ -1,6 +1,8 @@
 ![The banner logo for The Bumblezone with a friendly and hostile bee shown below the mod name](https://user-images.githubusercontent.com/40846040/211060689-c191e9ae-8dae-4217-a45d-ef0afcb216a5.png)
 
-## **WHAT IS THE BUMBLEZONE?**
+$\textcolor{red}{\textsf{Lastest version info (Blocks, Items, Mobs, and more)}}$
+
+## **$\textcolor{red}{\textsf{WHAT IS THE BUMBLEZONE?}}$**
 
 &nbsp;  The Bumblezone is a bee dimension filled with many brand new bee-related blocks! There's even quite a few structures to explore and a unique bee armor you can obtain! If you are lucky, you may find a special Throne-Locating Honey Compasses from certain structures that leads you to a Bee Queen! The dimension itself looks like it is the inside of a bee nest and you will find giant walls in rows with canals of water between them. Maybe you'll even find a pollen covered section of the dimension or a canyon full of massive honey-based crystals! Check the Bumblezone advancements tab for how to enter dimension and what to do!
 
@@ -20,7 +22,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary>
 
-### BLOCKS - 20 new blocks and 3 new liquid
+### BLOCKS & FLUIDS
 
 </summary><blockquote>
 <details>
@@ -356,7 +358,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary>
 
-### ITEMS - 19 new items
+### ITEMS
 
 </summary><blockquote>
 <details>
@@ -651,7 +653,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary>
 
-### MOBS - 3 new mob
+### MOBS
 
 </summary><blockquote>
 <details>
@@ -720,7 +722,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary>
 
-### ENCHANTMENTS - 3 new enchantment
+### ENCHANTMENTS
 
 </summary><blockquote>
 <details>
@@ -759,7 +761,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary>
 
-### EFFECTS - 5 new effect!
+### EFFECTS
 
 </summary><blockquote>
 <details>
@@ -820,7 +822,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary>
 
-### BEE'S BEHAVIOR - NOT THE BEEEEESSSS!!!
+### BEE'S BEHAVIOR
 
 </summary><blockquote>
 
@@ -993,7 +995,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary>
 
-### DIMENSION - It's like the insides of a Bee Hive!
+### DIMENSION & Teleportation
 
 </summary><blockquote>
 
@@ -1011,15 +1013,14 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Vanilla maps can record the terrain in this dimension too! Use maps for exploration!
 
-- See structure section about for what structures spawn in this dimension!
+- See structure section above for what structures spawn in this dimension!
 
-- If a player creates new biomes under the_bumblezone namespace by datapack, this mod will automatically import those brand new biomes into the bumblezone dimension.
 </blockquote></details>
 
 <details>
 <summary>
 
-### MUSIC - 4 new songs
+### MUSIC
 
 </summary><blockquote>
 
@@ -1039,11 +1040,11 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary>
 
-### MOD COMPATIBILITY - Interacts directly with several other mods!
+### MOD COMPATIBILITY (Direct Compat)
 
 </summary><blockquote>
 <details>
-<summary><b>1.19.2/3 MC</b></summary><blockquote>
+<summary><b>1.19.2 & 1.19.3 MC</b></summary><blockquote>
 <details>
 <summary><b>Friends and Foes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></summary><blockquote>
 
