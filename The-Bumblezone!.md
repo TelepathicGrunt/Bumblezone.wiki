@@ -16,11 +16,11 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 ![An image that organizes and shows off all of the items and blocks that The Bumblezone has added](https://user-images.githubusercontent.com/40846040/211060255-e114b6cf-1e88-42b1-9727-82c83c9d6694.png)
 
-### **<u>Lastest version info (Blocks, Items, Mobs, & more)</u>**
+**<u>Lastest version info (Blocks, Items, Mobs, & more)</u>**
 <details>
 <summary><b>BLOCKS</b> - 20 new blocks and 3 new liquid</summary>
 <details>
-<summary><b>Filled Porous Honeycomb Block</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Filled Porous Honeycomb Block</b></summary>
 
 - Use Glass Bottle on this block to obtain a Honey Bottle and turn this block into a Porous Honeycomb Block. However, you will get a Wrath of the Hive effect if you do this. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into a regular Porous Honeycomb Block.
 
@@ -32,7 +32,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Porous Honeycomb Block</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Porous Honeycomb Block</b></summary>
 
 - Use a Honey Bottle on this block to turn this block into a Filled Porous Honeycomb Block.
 
@@ -44,7 +44,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honeycomb Brood Block</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honeycomb Brood Block</b></summary>
 
 - Watch the larva inside grow through 4 stages over time! When at the 4th stage and this block gets ticked, it will spawn a Bee only if the hole in front isn't blocked off and there is less than 10 bees within 50 blocks of the block. After the bee is spawned, the block then resets back to having a stage 1 of the larva. Sometime, a Honey Slime will spawn too with the Bee!
 
@@ -62,7 +62,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Empty Honeycomb Brood Block</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Empty Honeycomb Brood Block</b></summary>
 
 - Does nothing by itself. Merely a decorative block unless certain other mods are on.
 
@@ -72,7 +72,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honey Cocoon</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Cocoon</b></summary>
 
 - A storage block found in Cell Maze structure, Honeycomb Cave structure, and Bee Dungeons. They are often filled with loot!
 
@@ -90,7 +90,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honey Crystal</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Crystal</b></summary>
 
 - A pretty translucent crystallized honey block that can face any direction and can only be placed on solid sides of blocks.
 
@@ -102,7 +102,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Glistering Honey Crystal</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Glistering Honey Crystal</b></summary>
 
 - A glowing light source of crystallized honey. Great for decor or lighting! Found only in Crystal Canyon biome in Bumblezone.
 
@@ -112,7 +112,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Sticky Honey Residue</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Sticky Honey Residue</b></summary>
 
 - A very sticky block that can be placed on multiple solid surfaces at once and is created by smelting the following in a Furnace: Honey Crystal blocks, Honey Crystal Shards items, Honey Crystal Shields, or vanilla's Honey blocks. Breaking this block will drop nothing.
 
@@ -126,7 +126,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Sticky Honey Redstone</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Sticky Honey Redstone</b></summary>
 
 - This block does everything Sticky Honey Residue can do and can be created by crafting 1 Sticky Honey Residue with 1 Redstone.
 
@@ -136,7 +136,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honey Web</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Web</b></summary>
 
 - Also a very sticky block that can be placed anywhere and does not need to be attached to a block! Can be crafted from 3 Sticky Honey Residues in a vertical row. Breaking this block will drop nothing.
 
@@ -150,7 +150,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b> Redstone Honey Web</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Redstone Honey Web</b></summary>
 
 - This block does everything Honey Web can do and can be created by crafting 1 Honey Web with 1 Redstone. It can also be crafted from 3 Sticky honey Redstones in a vertical row.
 
@@ -160,7 +160,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Sugar Infused Stone</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Sugar Infused Stone</b></summary>
 
 - Can be found in some Bumblezone structure or created when Lava touches a source block Sugar Water fluid.
 
@@ -172,7 +172,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Sugar Infused Cobblestone</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Sugar Infused Cobblestone</b></summary>
 
 - Can be found in some Bumblezone structure or created when Lava touches a NON-source block Sugar Water fluid. (Flowing Sugar Water. Not the source block)
 
@@ -184,7 +184,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Beehive Beeswax</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Beehive Beeswax</b></summary>
 
 - Merely a decorative block that can be found forming the ceiling and floor boundaries of The Bumblezone Dimension.
 
@@ -194,7 +194,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Carvable Wax</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Carvable Wax</b></summary>
 
 - A neat wax block that spawns in Crystal Canyon biome that when you right click with a Sword or Shear, it will change its pattern! Very useful for decor!
 
@@ -204,7 +204,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>String Curtain</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;String Curtain</b></summary>
 
 - An awesome decorative block that also blocks flying insects from being able to pass through it! All other mobs and entities can walk through the curtain without issue.
 
@@ -216,7 +216,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Super Candle</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Super Candle</b></summary>
 
 - A massive decorative bulky candle that gives off a ton of light! Can be dyed various colors through crafting (requires the uncolored candle plus 2 of the same dye color to dye the candle). To create the uncolored Super Candle, the crafting shape is the following with **S** being String and **C** being Carvable Wax. <br /> &nbsp; **S** <br /> &nbsp; **C** <br /> &nbsp; **C**
 
@@ -230,7 +230,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Incense Candle</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Incense Candle</b></summary>
 
 - A powerful magical candle that radiates its effects to nearby entities! On the surface, this candle has all the same behaviors as the regular Super Candles. Except these powerful Incense Candles can be imbued with different status effects to grant nearby entities based on what potions are used to craft the Incense Candle.
 
@@ -250,7 +250,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Crystalline Flower</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Crystalline Flower</b></summary>
 
 - An uncommon flower made of magical honey crystals! Can only be placed on Glistering Honey Crystals. Spawns only in the Hanging Garden structure.
 
@@ -276,7 +276,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Pile of Pollen</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Pile of Pollen</b></summary>
 
 - Is a falling block that can be used to blind players or to hide (entities inside gets the Hidden status effect. See Hidden effect in Effects section below for more info).
 
@@ -294,7 +294,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Royal Jelly Block</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Royal Jelly Block</b></summary>
 
 - A solidified storage form of Royal Jelly! Can be crafted from 4 Royal Jelly Bottles in a square. This block plus 4 Glass Bottles will craft 4 Royal Jelly Bottles again.
 
@@ -302,7 +302,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honey Fluid</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Fluid</b></summary>
 
 - Flows slowly in a cool unique way downwards but does not renew itself like Water does.
 
@@ -318,7 +318,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Royal Jelly Fluid</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Royal Jelly Fluid</b></summary>
 
 - Flows slowly in a cool unique way downwards but does not renew itself like Water does.
 
@@ -334,7 +334,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Sugar Water</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Sugar Water</b></summary>
 
 - Looks like a lighter/cloudier version of regular water and spawns at sealevel for The Bumblezone dimension..
 
@@ -353,7 +353,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary><b>ITEMS</b> - 19 new items</summary>
 <details>
-<summary><b>Sugar Water Bottle</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Sugar Water Bottle</b></summary>
 
 - Obtainable by using a Glass Bottle on a Sugar Water source block.
 
@@ -367,7 +367,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Sugar Water Bucket</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Sugar Water Bucket</b></summary>
 
 - Obtained by using a Bucket on Sugar Water source block or crafting Water Bucket with Sugar. Can be used to move the water around.
 
@@ -375,7 +375,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honey Bucket</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Bucket</b></summary>
 
 - A sticky delicious fluid that can be crafted from 1 Empty Bucket + 4 Honey Bottles and when doing 1 Honey Bucket + 4 Glass Bottles, it can be crafted back into 4 Honey Bottles.
 
@@ -393,7 +393,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Royal Jelly Bottle</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Royal Jelly Bottle</b></summary>
 
 - Obtainable by completing The Queen's Desire advancements you get from the Bee Queen.
 
@@ -407,7 +407,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Royal Jelly Bucket</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Royal Jelly Bucket</b></summary>
 
 - Obtained by using a Bucket on Royal Jelly Fluid source block or crafting 4 Royal Jelly Bottles together.
 
@@ -419,7 +419,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Pollen Puff</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Pollen Puff</b></summary>
 
 - A ball of pollen that can be thrown like a snowball but will not deal any damage or pushback. (Dispensers can fire the Pollen Puff too)
 
@@ -439,7 +439,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Bee Bread</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Bee Bread</b></summary>
 
 - A gross-looking food item that is a pellet of fermented pollen and honey mixed together. When consumed, it gives a lot of nutrition, Beenergized effect for 5 minutes, and a few seconds of Nausea.
 
@@ -449,7 +449,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honey Crystal Shards</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Crystal Shards</b></summary>
 
 - Obtained by mining or breaking Honey Crystal blocks or Glistering Honey Crystal blocks without Silk Touch. Enchanting books with Crystalline Flower will also drop Honey Crystal Shards as a side reward.
 
@@ -463,7 +463,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Bee Stinger</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Bee Stinger</b></summary>
 
 - A common gift from the Queen Bee! But can also be found uncommonly in some Honey Cocoons in Bumblezone.
 
@@ -475,7 +475,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honey Crystal Shield</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Crystal Shield</b></summary>
 
 - A shield that starts off super weak but becomes much stronger the more you repair it to the point it has about double the durability of vanilla's Shield! But beware, trying to block fire damage and explosive damage with the shield will destroy the shield very quickly! Yes, Fireballs and Fireworks will also greatly damage the shield so be careful!
 
@@ -491,7 +491,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Stinger Spear</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Stinger Spear</b></summary>
 
 - They are rare throwable weapons found in Cell Maze structure or rarely in any Honey Cocoon block in various Bumblezone dungeons and structures.
 
@@ -505,7 +505,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Stingless Bee Helmet</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Stingless Bee Helmet</b></summary>
 
 - Found in Cell Maze structure and comes in 2 variants.
 
@@ -525,7 +525,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Bumble Bee Chestplate</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Bumble Bee Chestplate</b></summary>
 
 - Found in Cell Maze structure and comes in 4 variants (2 default and 2 trans themed).
 
@@ -543,7 +543,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honey Bee Leggings</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Bee Leggings</b></summary>
 
 - Found in Cell Maze structure and comes in 2 variants.
 
@@ -561,7 +561,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Carpenter Bee Boots</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Carpenter Bee Boots</b></summary>
 
 - Found in Cell Maze structure and comes in 2 variants.
 
@@ -579,7 +579,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honey Compass</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Compass</b></summary>
 
 - A neat compass that when right clicked on beehives/bee nests, it will keep track of the block's position! When you right click the air in Bumblezone dimension, it will point to the closest Cell maze structure.
 
@@ -595,7 +595,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Bee Cannon</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Bee Cannon</b></summary>
 
 - This cannon lets you store bees you right click into the item up to 3 bees! If you hold right button and then release, you fire the bees! Any non-bee mob you are looking at will be attacked by the bees!
 
@@ -607,7 +607,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Crystal Cannon</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Crystal Cannon</b></summary>
 
 - This high-knockback, high-damage cannon lets you store Honey Crystal Shards from your inventory into the item! If you hold right button and then release, you fire the crystals!
 
@@ -619,7 +619,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Essence of the Bees</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Essence of the Bees</b></summary>
 
 - An end game item to get for Bumblezone! Obtained by completing The Queen's Desire advancement tree from the Bee Queen. When consumed, you get the following bonus permanently (can be changed with keepEssenceOfTheBeesOnRespawning config option):
 
@@ -644,7 +644,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary><b>MOBS</b> - 3 new mob</summary>
 <details>
-<summary><b>Honey Slime</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Slime</b></summary>
 
 - Donated to The Bumblezone from the folks who made Buzzier Bees! Their texture and code has been ported to this mod. Thank you Bagel!
 
@@ -666,7 +666,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Beehemoth</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Beehemoth</b></summary>
 
 - Donated to The Bumblezone from the folks who made Carrier Bees! Their texture and code has been ported to this mod. Thank you Aranaira, Alexthe666, and Nooby for allowing the new mob to have a home in The Bumblezone!
 
@@ -690,7 +690,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Bee Queen</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Bee Queen</b></summary>
 
 - A massive passive Bee that wants to trade! Right click while holding items or drop items in front of the Queen Bee to trade. Try trading various items to see what kind of items are possible to receive based what you give! Seriously, there's a lot of possible lists of items you can get but only when you trade certain items. You can add more trades by adding json file to this folder in a datapack: \data\the_bumblezone\bz_bee_queen_trades
 
@@ -707,9 +707,9 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Enchantments</b> - 3 new enchantment</summary>
+<summary><b>ENCHANTMENTS</b> - 3 new enchantment</summary>
 <details>
-<summary><b>Comb Cutter</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Comb Cutter</b></summary>
 
 - Can be applied to Swords and Shears
 
@@ -719,7 +719,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Potent Poison</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Potent Poison</b></summary>
 
 - Can be applied to all trident-like items including Stinger Spear. (Max enchantment level is 3)
 
@@ -729,7 +729,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Neurotoxins</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Neurotoxins</b></summary>
 
 - Only applies to Stinger Spear item. (Max enchantment level is 2)
 
@@ -742,9 +742,9 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Effects</b> - 5 new effect!</summary>
+<summary><b>EFFECTS</b> - 5 new effect!</summary>
 <details>
-<summary><b>Protection of the Hive</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Protection of the Hive</b></summary>
 
 - Obtained when feeding bees or Honeycomb Brood Blocks. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
 
@@ -756,7 +756,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Wrath of the Hive</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Wrath of the Hive</b></summary>
 
 - Obtained when hurting a bee, taking honey from Filled Porous Honeycomb Blocks, killing a Honeycomb Brood Block, or mining a Honey Block. Entering Cell Maze without Protection of the Hive effect will give you Wrath of the Hive effect.
 
@@ -770,7 +770,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Beenergized</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Beenergized</b></summary>
 
 - Obtained when consuming Bee Bread or when you have used an Essence of the Bees and then go into Royal Jelly Fluid.
 
@@ -780,7 +780,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Hidden</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Hidden</b></summary>
 
 - The effect is given when hiding in deep Piles of Pollen blocks. It is essentially Invisibility effect with mob detection without making the mob invisible.
 
@@ -790,7 +790,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Paralyzed</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Paralyzed</b></summary>
 
 - Obtained when hit by a weapon that has Neurotoxins Enchantment.
 
@@ -821,9 +821,9 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Structures</b></summary>
+<summary><b>STRUCTURES</b></summary>
 <details>
-<summary><b>Cell Maze</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Cell Maze</b></summary>
 
 - Cell Maze structure can be found throughout the dimension just above sealevel and is easily located by right clicking the air with a Honey Compass that does not have the enchanted glint look. This structure is filled with many of Bumblezone's blocks and items along with tons of loot-filled Honey Cocoon blocks! Hidden in this structure are new bee armor with special effect!
 
@@ -833,7 +833,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Throne Pillar</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Throne Pillar</b></summary>
 
 - Throne Pillar structure spawns rarely throughout the dimension but can be located with a special Honey Compass you find in Cell maze structure. This special compass will have the name "Honey Compass - Throne Pillar!"
 
@@ -843,7 +843,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Hanging Garden</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Hanging Garden</b></summary>
 
 - Hanging Gardens can be found throughout Bumblezone hanging around y = 128. These are a large structure that you can't miss when looking up! Some other structures might have a compass to this structure so keep your eyes peeled!
 
@@ -855,7 +855,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Battle Cubes</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Battle Cubes</b></summary>
 
 - Beware, this structure has become infested by spiders heavily to the point it is now a nest! But hidden through inside is decent loot! And if you are lucky, you might find a Throne Compass to a Throne Pillar structure!
 
@@ -863,7 +863,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Honitel</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honitel</b></summary>
 
 - Need a rest? Come by this tall bee hotel! Inside you will find many bees enjoying their stay at this fancy hotel. If you ruffle through their belongings, you might get lucky and find a Throne Compass to a Throne Pillar structure!
 
@@ -871,7 +871,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Overgrown Flower</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Overgrown Flower</b></summary>
 
 - A very pretty but giant flower made of Glistering Honey Crystals with some honey fluid in the center. On the tips of the petals is a Crystalline Flower for a total of 8! Begin your RNG-free enchanting journey here!
 
@@ -879,43 +879,43 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Hive Temple</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Hive Temple</b></summary>
 
 - A small common structure that spawns throughout Bumblezone! Though its small size makes it difficult to actually find. In it, you will find some Honey Slimes hopping around and a few low-loot Honey Cocoons. The cocoons may have a Honey Compass pointing to a mystery structure nearby. Or might have a map!
 </details>
 
 <details>
-<summary><b>Pollinated Streams</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Pollinated Streams</b></summary>
 
 - A common structure that spawns on the surface of Pollinated Fields and Pollinated Pillar biomes. It is a raised platform of small pollen-filled tunnels with flowing Sugar Water. Rarely it may have a Cave Spider spawner room. Otherwise, nothing too crazy and mainly just a small pretty decor structure.
 </details>
 
 <details>
-<summary><b>Bee House</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Bee House</b></summary>
 
 - A cute bee shaped house of wool with a bee resident inside. The bee even has a bed and crafting table for the tired travelers. Stop by and say hi!
 </details>
 
 <details>
-<summary><b>Candle Parkour</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Candle Parkour</b></summary>
 
 - Uncommon but a neat structure where you can put your parkour skills to the test and a get a small bit of loot! Found along sea level of the dimension.
 </details>
 
 <details>
-<summary><b>Stinger Spear Shrine</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Stinger Spear Shrine</b></summary>
 
 - A tiny shrine with a collectable Stinger Spear in center that has a tiny bit of lore. Also has Smite 5 enchantment!
 </details>
 
 <details>
-<summary><b>Ice Monolith</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Ice Monolith</b></summary>
 
 - A strange oddity in this hive dimension. 3 bees and 3 Beehemoths are trapped frozen in ice! Free them!
 </details>
 
 <details>
-<summary><b>Pirate Ship</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Pirate Ship</b></summary>
 
 - ARRR!!! Hijack this ship and collect the loot! The bees here all have pirate names. Some real names. Some fictional names from a popular pirate movie. But in the captain's quarters, you'll find they have a very nice small stash of gold! And in the belly of the ship is a Honey Compass that points to another structure!
 
@@ -923,31 +923,31 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Dance Floor</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Dance Floor</b></summary>
 
 - A tiny stage ready for some grooving to happen! You will find a Bumblezone exclusive Music Disc next to a Jukebox on the DJ platform. And don't forget to check out the wardrobe behind you for a good costume to wear during the party!
 </details>
 
 <details>
-<summary><b>Cannon Range</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Cannon Range</b></summary>
 
 - Scattered rarely around sealevel for the dimension, you may stumble across this range for testing your aim with the Crystal Cannon or Bow with Stingers ammo. If your aim is true, you might get a nice small surprise!
 </details>
 
 <details>
-<summary><b>Honey Fountain</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Fountain</b></summary>
 
 - Make a wish for this small fountain that spawns around sealevel for the dimension! Peer into the fountain and you might see something shine!
 </details>
 
 <details>
-<summary><b>Honey Cave Room</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Honey Cave Room</b></summary>
 
 - A difficult to find but common tiny structure that spawns in all Bumblezone biomes. It is a medium sized cave-like room with 2 Beehemoths in it, some Honey Cocoons, and some Honey Fluid. Otherwise, nothing too crazy and mainly just a hidden small decor structure.
 </details>
 
 <details>
-<summary><b>Bee Dungeons</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Bee Dungeons</b></summary>
 
 - Not technically a structure (it is a feature like vanilla dungeons) but can be found in caves throughout Bumblezone
 
@@ -955,7 +955,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Spider Infested Bee Dungeons</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Spider Infested Bee Dungeons</b></summary>
 
 - Not technically a structure (it is a feature like vanilla dungeons) but can rarely be found in caves throughout Bumblezone. Much harder to find that regular Bee Dungeons
 
@@ -987,13 +987,12 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 <details>
 <summary><b>MUSIC</b> - 4 new songs</summary>
+
 **Honey Bee by Rat Faced Boy (also goes by AcidBurp and Gerald Tenderfly)**
 - The music will play occasionally in the dimension. It's pretty cool! You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor structure might have it too! But if you want to download the song, be sure to buy it from BandCamp here to support the musician! [https://acidburp.bandcamp.com/track/honey-bee](https://acidburp.bandcamp.com/track/honey-bee)
 
 **Bee-laxing with the Hom-bees by LudoCrypt**
 - The music will play occasionally in the dimension. Super relaxing and pleasing to listen to! You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor structure might have it too! But if you want to download the song, be sure to buy it from BandCamp here to support the musician! [https://ludocrypt.bandcamp.com/track/bee-laxing-with-the-hom-bees](https://ludocrypt.bandcamp.com/track/bee-laxing-with-the-hom-bees)
-
-&nbsp;
 
 **La Bee-da Loca by LudoCrypt**
 - The music will play occasionally in the dimension. It is very calming and a great song to hear while exploring! You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor structure might have it too! But if you want to download the song, be sure to buy it from BandCamp here to support the musician! [https://ludocrypt.bandcamp.com/track/la-bee-da-loca](https://ludocrypt.bandcamp.com/track/la-bee-da-loca)
@@ -1005,15 +1004,15 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary><b>MOD COMPATIBILITY</b> - Interacts directly with several other mods!</summary>
 <details>
-<summary><b>1.19.2/3 MC</b></summary>
+<summary><b>&nbsp;&nbsp;1.19.2/3 MC</b></summary>
 <details>
-<summary><b>Friends and Foes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Friends and Foes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></summary>
 
 - Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
 </details>
 
 <details>
-<summary><b>Buzzier Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/buzzier-bees">https://www.curseforge.com/minecraft/mc-mods/buzzier-bees</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Buzzier Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/buzzier-bees">https://www.curseforge.com/minecraft/mc-mods/buzzier-bees</a></summary>
 
 - When right-clicking on Empty Honeycomb Brood Block with Bee Bottle in hand, the empty brood block will turn into a regular Honeycomb Brood Block with a larva! Also works with Dispensers
 
@@ -1023,13 +1022,13 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Beekeeper</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/beekeeper">https://www.curseforge.com/minecraft/mc-mods/beekeeper</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Beekeeper</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/beekeeper">https://www.curseforge.com/minecraft/mc-mods/beekeeper</a></summary>
 
 - Bumblezone items will now appear in Beekeeper's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
 </details>
 
 <details>
-<summary><b>Productive Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/productivebees">https://www.curseforge.com/minecraft/mc-mods/productivebees</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Productive Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/productivebees">https://www.curseforge.com/minecraft/mc-mods/productivebees</a></summary>
 
 - Enderpearls thrown at their hive blocks or their Expansion Boxes attached to a hive will now teleport you to The Bumblezone!
 
@@ -1053,7 +1052,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Resourceful Bees (Alpha jar)</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/resourceful-bees">https://www.curseforge.com/minecraft/mc-mods/resourceful-bees</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Resourceful Bees (Alpha jar)</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/resourceful-bees">https://www.curseforge.com/minecraft/mc-mods/resourceful-bees</a></summary>
 
 - Enderpearls thrown at their hive blocks or their Tier 1-4 Apairy will teleport you to The Bumblezone!
 
@@ -1069,7 +1068,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Potion of Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/potion-of-bees">https://www.curseforge.com/minecraft/mc-mods/potion-of-bees</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Potion of Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/potion-of-bees">https://www.curseforge.com/minecraft/mc-mods/potion-of-bees</a></summary>
 
 - Bee potions can be used to revive Empty Honeycomb Brood Blocks into the living larva form! Can be done by hand or with dispensers.
 
@@ -1077,19 +1076,19 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Quark</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/quark">https://www.curseforge.com/minecraft/mc-mods/quark</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Quark</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/quark">https://www.curseforge.com/minecraft/mc-mods/quark</a></summary>
 
 - Bumblezone's Honey Crystal Shield, Crystal Cannon, Stinger Spear, and Bee Armors will show up in Quark's Enchantment Tooltip when hovering over an Enchanted Book that can be applied to one of Bumblezone's tool!
 </details>
 
 <details>
-<summary><b>SlimyBoyos</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;SlimyBoyos</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></summary>
 
 - Honey Slime will now pickup and hold an item until death!
 </details>
 
 <details>
-<summary><b>Supplementaries</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/supplementaries">https://www.curseforge.com/minecraft/mc-mods/supplementaries</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Supplementaries</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/supplementaries">https://www.curseforge.com/minecraft/mc-mods/supplementaries</a></summary>
 
 - Supplementaries's Sugar Block will transform any source water fluid that it touches into Bumblezone's Sugar Water fluid!
 
@@ -1099,7 +1098,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Dreamland Biomes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes">https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Dreamland Biomes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes">https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes</a></summary>
 
 - Throwing an Enderpearl at the top portion of the Bumble Beast mob will teleport players to Bumblezone dimension!
 &nbsp;Controlled by this entity tag: `the_bumblezone:enderpearl_teleporting/target_entity_hit_high`
@@ -1108,7 +1107,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Dungeon's Content</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content">https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content</a></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Dungeon's Content</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content">https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content</a></summary>
 
 - Throwing an Enderpearl at a Bee Hive mob will teleport players to Bumblezone dimension! Controlled by this entity tag: `the_bumblezone:enderpearl_teleporting/target_entity_hit_anywhere`
 
@@ -1116,204 +1115,205 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 </details>
 
 <details>
-<summary><b>Plants that Pollen Puff can spawn when hitting certain modded mobs:</b></summary>
+<summary><b>&nbsp;&nbsp;&nbsp;Plants that Pollen Puff can spawn when hitting certain modded mobs:</b></summary>
 
-**Pokecube** - [https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi](https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi)
+- **Pokecube** - [https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi](https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi)
 
-Throwing Pollen Puff at many of Pokecube's flower/plant Pokemon now spawn flowers or plants nearby at times! Experiment to see what Pokemon spawns what! Full list of mobs and plants can be found here: [https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json)
+  - Throwing Pollen Puff at many of Pokecube's flower/plant Pokemon now spawn flowers or plants nearby at times! Experiment to see what Pokemon spawns what! Full list of mobs and plants can be found here: [https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json)
 
-**Buzzier Bees** - [https://www.curseforge.com/minecraft/mc-mods/buzzier-bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees)
+- **Buzzier Bees** - [https://www.curseforge.com/minecraft/mc-mods/buzzier-bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees)
 
-Moobloom mob &rarr; Buttercup flower
+  - Moobloom mob &rarr; Buttercup flower
 
-**Friends and Foes** - [**https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge**](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge)
+- **Friends and Foes** - [**https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge**](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge)
 
-Moobloom mob &rarr; Spawn a flower nearby based on the Moobloom type! (Adult Moobloom only)
+  - Moobloom mob &rarr; Spawn a flower nearby based on the Moobloom type! (Adult Moobloom only)
 
-Glare mob &rarr; Moss Carpet
+  - Glare mob &rarr; Moss Carpet
 
-**Earth Mobs** - [https://www.curseforge.com/minecraft/mc-mods/earth-mobs](https://www.curseforge.com/minecraft/mc-mods/earth-mobs)
+- **Earth Mobs** - [https://www.curseforge.com/minecraft/mc-mods/earth-mobs](https://www.curseforge.com/minecraft/mc-mods/earth-mobs)
 
-Moolip mob &rarr; Pink Tulip flower
+  - Moolip mob &rarr; Pink Tulip flower
 
-Moobloom mob &rarr; Buttercup flower
+  - Moobloom mob &rarr; Buttercup flower
 
-Cluck Shroom mob &rarr; Red Mushroom
+  - Cluck Shroom mob &rarr; Red Mushroom
 
-Muddy Pig mob &rarr; Pink, Red, Orange, or White Tulips flowers
+  - Muddy Pig mob &rarr; Pink, Red, Orange, or White Tulips flowers
 
-Melon Golem mob &rarr; Spawns Melon Stem plant on nearby Farmland/valid blocks if Melon Golem has Melon still on its head
+  - Melon Golem mob &rarr; Spawns Melon Stem plant on nearby Farmland/valid blocks if Melon Golem has Melon still on its head
 
-**More Babies** - [https://www.curseforge.com/minecraft/mc-mods/more-babies](https://www.curseforge.com/minecraft/mc-mods/more-babies)
+- **More Babies** - [https://www.curseforge.com/minecraft/mc-mods/more-babies](https://www.curseforge.com/minecraft/mc-mods/more-babies)
 
-Snow Golem mob &rarr; Spawns Pumpkin Stem plant on nearby Farmland/valid blocks if Snow Golem has Pumpkin still on its head
+  - Snow Golem mob &rarr; Spawns Pumpkin Stem plant on nearby Farmland/valid blocks if Snow Golem has Pumpkin still on its head
 
-**Melon Golem** - [https://www.curseforge.com/minecraft/mc-mods/melon-golem](https://www.curseforge.com/minecraft/mc-mods/melon-golem)
+- **Melon Golem** - [https://www.curseforge.com/minecraft/mc-mods/melon-golem](https://www.curseforge.com/minecraft/mc-mods/melon-golem)
 
-Melon Golem mob &rarr; Spawns Melon Stem plant on nearby Farmland/valid blocks
+  - Melon Golem mob &rarr; Spawns Melon Stem plant on nearby Farmland/valid blocks
 
-**Extra Golems** - [https://www.curseforge.com/minecraft/mc-mods/extra-golems](https://www.curseforge.com/minecraft/mc-mods/extra-golems)
+- **Extra Golems** - [https://www.curseforge.com/minecraft/mc-mods/extra-golems](https://www.curseforge.com/minecraft/mc-mods/extra-golems)
 
-Mushroom Golems mob &rarr; Spawn Red or Brown Mushrooms based on golem's texture
+  - Mushroom Golems mob &rarr; Spawn Red or Brown Mushrooms based on golem's texture
 
-Log Golems mob &rarr; Spawn vanilla Saplings based on golem's texture
+  - Log Golems mob &rarr; Spawn vanilla Saplings based on golem's texture
 
-Leaves Golems mob &rarr; Oak Saplings plant
+  - Leaves Golems mob &rarr; Oak Saplings plant
 
-(Crimson/Warped) Stem Golems mob &rarr; Spawns Crimson or Warped Fungus based on golem's texture
+  - (Crimson/Warped) Stem Golems mob &rarr; Spawns Crimson or Warped Fungus based on golem's texture
 
-Nether Wart Golems mob &rarr; Crimson Roots or Nether Wart
+  - Nether Wart Golems mob &rarr; Crimson Roots or Nether Wart
 
-Warped Wart Golems mob &rarr; Warped Roots or Nether Sprouts
+  - Warped Wart Golems mob &rarr; Warped Roots or Nether Sprouts
 
-Moss Golems mob &rarr; Spawn Red or Brown Mushrooms based on golem's texture
+  - Moss Golems mob &rarr; Spawn Red or Brown Mushrooms based on golem's texture
 
-Hay Golems mob &rarr; Wheat plant on nearby Farmland/valid blocks
+  - Hay Golems mob &rarr; Wheat plant on nearby Farmland/valid blocks
 
-Melon Golems mob &rarr; Melon Stem plant on nearby Farmland/valid blocks
+  - Melon Golems mob &rarr; Melon Stem plant on nearby Farmland/valid blocks
 
-**Just Enough Golems** - [https://www.curseforge.com/minecraft/mc-mods/just-enough-golems](https://www.curseforge.com/minecraft/mc-mods/just-enough-golems)
+- **Just Enough Golems** - [https://www.curseforge.com/minecraft/mc-mods/just-enough-golems](https://www.curseforge.com/minecraft/mc-mods/just-enough-golems)
 
-Plant Golem mob &rarr; Moss Carpet or Oak Saplings plant
+  - Plant Golem mob &rarr; Moss Carpet or Oak Saplings plant
 
-**It Takes a Pillage** - [https://www.curseforge.com/minecraft/mc-mods/it-takes-a-pillage](https://www.curseforge.com/minecraft/mc-mods/it-takes-a-pillage)
+- **It Takes a Pillage** - [https://www.curseforge.com/minecraft/mc-mods/it-takes-a-pillage](https://www.curseforge.com/minecraft/mc-mods/it-takes-a-pillage)
 
-Clay Golem mob &rarr; Vine plant on nearby walls
+  - Clay Golem mob &rarr; Vine plant on nearby walls
 
-**Creeper Overhaul** - [https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul](https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul)
+- **Creeper Overhaul** - [https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul](https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul)
 
-Jungle Creeper mob &rarr; Poppy, Dandelion, or Grass plant
+  - Jungle Creeper mob &rarr; Poppy, Dandelion, or Grass plant
 
-Bamboo Creeper mob &rarr; Bamboo Sapling plant
+  - Bamboo Creeper mob &rarr; Bamboo Sapling plant
 
-Spruce Creeper mob &rarr; Brown Mushroom
+  - Spruce Creeper mob &rarr; Brown Mushroom
 
-Dark Oak Creeper mob &rarr; Brown Mushroom, Red Mushroom, or Vine plant (Vine on nearby walls)
+  - Dark Oak Creeper mob &rarr; Brown Mushroom, Red Mushroom, or Vine plant (Vine on nearby walls)
 
-Swamp Creeper mob &rarr; Lily Pad plant on nearby water
+  - Swamp Creeper mob &rarr; Lily Pad plant on nearby water
 
-Mushroom Creeper mob &rarr; Red Mushroom
+  - Mushroom Creeper mob &rarr; Red Mushroom
 
-Hills Creeper mob &rarr; Grass plant
+  - Hills Creeper mob &rarr; Grass plant
 
-Badlands Creeper mob &rarr; Tiny Cactus plant
+  - Badlands Creeper mob &rarr; Tiny Cactus plant
 
-Desert Creeper mob &rarr; Tiny Cactus plant
+  - Desert Creeper mob &rarr; Tiny Cactus plant
 
-**Infernal Expansion** - [https://www.curseforge.com/minecraft/mc-mods/infernal-expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion)
+- **Infernal Expansion** - [https://www.curseforge.com/minecraft/mc-mods/infernal-expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion)
 
-Shroomloin mob &rarr; Spawn certain mushrooms nearby based on the Shroomloin's type! Pizza Shroomloin spawns nothing though lol.
+  - Shroomloin mob &rarr; Spawn certain mushrooms nearby based on the Shroomloin's type! Pizza Shroomloin spawns nothing though lol.
 
-**Shroom Dealers** - [https://www.curseforge.com/minecraft/mc-mods/shroom-dealers](https://www.curseforge.com/minecraft/mc-mods/shroom-dealers)
+- **Shroom Dealers** - [https://www.curseforge.com/minecraft/mc-mods/shroom-dealers](https://www.curseforge.com/minecraft/mc-mods/shroom-dealers)
 
-Toodstool Dealer mob &rarr; Red Mushroom
+  - Toodstool Dealer mob &rarr; Red Mushroom
 
-Champignon Dealer mob &rarr; Brown Mushroom
+  - Champignon Dealer mob &rarr; Brown Mushroom
 
-Bay Bolete Dealer mob &rarr; Brown Mushroom
+  - Bay Bolete Dealer mob &rarr; Brown Mushroom
 
-**Stalwart Dungeons** - [https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons](https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons)
+- **Stalwart Dungeons** - [https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons](https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons)
 
-Nether Keeper mob &rarr; Nether Wart plant
+  - Nether Keeper mob &rarr; Nether Wart plant
 
-Nether Wart Cocoon mob &rarr; Nether Wart plant
+  - Nether Wart Cocoon mob &rarr; Nether Wart plant
 
-**Ars Nouveau** - [https://www.curseforge.com/minecraft/mc-mods/ars-nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau)
+- **Ars Nouveau** - [https://www.curseforge.com/minecraft/mc-mods/ars-nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau)
 
-Blazing Weald Walker mob &rarr; Blazing Archwood Sapling
+  - Blazing Weald Walker mob &rarr; Blazing Archwood Sapling
 
-Florishing Weald Walker mob &rarr; Florishing Archwood Sapling
+  - Florishing Weald Walker mob &rarr; Florishing Archwood Sapling
 
-Cascading Weald Walker mob &rarr; Cascading Archwood Sapling
+  - Cascading Weald Walker mob &rarr; Cascading Archwood Sapling
 
-Vexing Weald Walker mob &rarr; Vexing Archwood Sapling
+  - Vexing Weald Walker mob &rarr; Vexing Archwood Sapling
 
-**Ars Elemental** - [https://www.curseforge.com/minecraft/mc-mods/ars-elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental)
+- **Ars Elemental** - [https://www.curseforge.com/minecraft/mc-mods/ars-elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental)
 
-Flashing Weald Walker mob &rarr; Flashing Archwood Sapling
+  - Flashing Weald Walker mob &rarr; Flashing Archwood Sapling
 
-**Blue Skies** - [https://www.curseforge.com/minecraft/mc-mods/blue-skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies)
+- **Blue Skies** - [https://www.curseforge.com/minecraft/mc-mods/blue-skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies)
 
-Shrumpty mob &rarr; Snowcap Pinhead mushroom
+  - Shrumpty mob &rarr; Snowcap Pinhead mushroom
 
-**Creatures and Beasts** - [https://www.curseforge.com/minecraft/mc-mods/creatures-and-beasts](https://www.curseforge.com/minecraft/mc-mods/creatures-and-beasts)
+- **Creatures and Beasts** - [https://www.curseforge.com/minecraft/mc-mods/creatures-and-beasts](https://www.curseforge.com/minecraft/mc-mods/creatures-and-beasts)
 
-Lilytad mob &rarr; Lily Pad plant on nearby water
+  - Lilytad mob &rarr; Lily Pad plant on nearby water
 
-Minipad mob &rarr; Lily Pad plant on nearby water
+  - Minipad mob &rarr; Lily Pad plant on nearby water
 
-Cactem mob &rarr; Cactus plant
+  - Cactem mob &rarr; Cactus plant
 
-Sporelings mob &rarr; Spawns a Red Mushroom or Brown Mushroom nearby based on the Sporelings's type
+  - Sporelings mob &rarr; Spawns a Red Mushroom or Brown Mushroom nearby based on the Sporelings's type
 
-**The Twilight Forest** - [https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
+- **The Twilight Forest** - [https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 
-Minoshroom mob &rarr; Red Mushroom
+  - Minoshroom mob &rarr; Red Mushroom
 
-Skeleton Druid mob &rarr; Moss Carpet
+  - Skeleton Druid mob &rarr; Moss Carpet
 
-**Alchemist's Garden [Forge]** - [https://www.curseforge.com/minecraft/mc-mods/alchemists-garden](https://www.curseforge.com/minecraft/mc-mods/alchemists-garden)
+- **Alchemist's Garden [Forge]** - [https://www.curseforge.com/minecraft/mc-mods/alchemists-garden](https://www.curseforge.com/minecraft/mc-mods/alchemists-garden)
 
-Red Shroom mob &rarr; Red Mushroom
+  - Red Shroom mob &rarr; Red Mushroom
 
-Brown Shroom mob &rarr; Brown Mushroom
+  - Brown Shroom mob &rarr; Brown Mushroom
 
-Alpha Shroom mob &rarr; Red and Brown Mushroom
+  - Alpha Shroom mob &rarr; Red and Brown Mushroom
 
-**Biome Makeover** - [https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge](https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge)
+- **Biome Makeover** - [https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge](https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge)
 
-Mushroom Trader mob &rarr; Green Glowshroom mushroom
+  - Mushroom Trader mob &rarr; Green Glowshroom mushroom
 
-Blightbat mob &rarr; Purple Glowshroom mushroom
+  - Blightbat mob &rarr; Purple Glowshroom mushroom
 
-Decayed mob &rarr; Vine plant on nearby walls
+  - Decayed mob &rarr; Vine plant on nearby walls
 
-**Alex's Mobs** - [https://www.curseforge.com/minecraft/mc-mods/alexs-mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
+- **Alex's Mobs** - [https://www.curseforge.com/minecraft/mc-mods/alexs-mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
 
-Flutter mob &rarr; Azalea, Flowering Azalea, or Spore Blossom plant nearby (Spore Blossom on nearby low ceilings)
+  - Flutter mob &rarr; Azalea, Flowering Azalea, or Spore Blossom plant nearby (Spore Blossom on nearby low ceilings)
 
-Bunfungus mob &rarr; Red Mushroom
+  - Bunfungus mob &rarr; Red Mushroom
 
-**Dungeon's Content** - [https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content](https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content)
+- **Dungeon's Content** - [https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content](https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content)
 
-Jungle Abomination mob &rarr; Blossom, Vine, Large Jungle Plant, and Pink Jungle Plant
+  - Jungle Abomination mob &rarr; Blossom, Vine, Large Jungle Plant, and Pink Jungle Plant
 
-Mini Jungle Abomination mob &rarr; Oak Sapling and Allium flower
+  - Mini Jungle Abomination mob &rarr; Oak Sapling and Allium flower
 
-Leaper mob &rarr; Blossom, Vine, Moss Carpet, Large Jungle Plant, and Pink Jungle Plant
+  - Leaper mob &rarr; Blossom, Vine, Moss Carpet, Large Jungle Plant, and Pink Jungle Plant
 
-Quick Growing Vine mob &rarr; Vine plant on nearby walls
+  - Quick Growing Vine mob &rarr; Vine plant on nearby walls
 
-Poison Quill Vine mob &rarr; Blossom, Vine, Moss Carpet, Large Jungle Plant, and Pink Jungle Plant
+  - Poison Quill Vine mob &rarr; Blossom, Vine, Moss Carpet, Large Jungle Plant, and Pink Jungle Plant
 
-Whisperer mob &rarr; Vine and Allium flower
+  - Whisperer mob &rarr; Vine and Allium flower
 
-Jungle Zombie mob &rarr; Vine plant on nearby walls
+  - Jungle Zombie mob &rarr; Vine plant on nearby walls
 
-**Rotten Creatures** - [https://www.curseforge.com/minecraft/mc-mods/rotten-creatures](https://www.curseforge.com/minecraft/mc-mods/rotten-creatures)
+- **Rotten Creatures** - [https://www.curseforge.com/minecraft/mc-mods/rotten-creatures](https://www.curseforge.com/minecraft/mc-mods/rotten-creatures)
 
-Swampy mob &rarr; Vine plant on nearby walls
+  - Swampy mob &rarr; Vine plant on nearby walls
 
-**Cave Enhancements** - [https://www.curseforge.com/minecraft/mc-mods/cave-enhancements-forge](https://www.curseforge.com/minecraft/mc-mods/cave-enhancements-forge)
+- **Cave Enhancements** - [https://www.curseforge.com/minecraft/mc-mods/cave-enhancements-forge](https://www.curseforge.com/minecraft/mc-mods/cave-enhancements-forge)
 
-Cruncher mob &rarr; Moss Carpet
+  - Cruncher mob &rarr; Moss Carpet
 
-**What Did You Vote For? 2021 mob vote: Glare, Allay and Copper Golem!** - [https://www.curseforge.com/minecraft/mc-mods/what-are-you-voting-for](https://www.curseforge.com/minecraft/mc-mods/what-are-you-voting-for)
+- **What Did You Vote For? 2021 mob vote: Glare, Allay and Copper Golem!** - [https://www.curseforge.com/minecraft/mc-mods/what-are-you-voting-for](https://www.curseforge.com/minecraft/mc-mods/what-are-you-voting-for)
 
-Sniffer mob &rarr; Moss Carpet
+  - Sniffer mob &rarr; Moss Carpet
 
-**Extended Mushrooms** - [https://www.curseforge.com/minecraft/mc-mods/extended-mushrooms](https://www.curseforge.com/minecraft/mc-mods/extended-mushrooms)
+- **Extended Mushrooms** - [https://www.curseforge.com/minecraft/mc-mods/extended-mushrooms](https://www.curseforge.com/minecraft/mc-mods/extended-mushrooms)
 
-Mushroom Sheep mob &rarr; Spawn a Red or Brown Mushrooms based on the Mushroom Sheep's type
+  - Mushroom Sheep mob &rarr; Spawn a Red or Brown Mushrooms based on the Mushroom Sheep's type
 </details>
 
 <details>
-<summary><b>Modded mobs that can spawn in the Hanging Garden structure in the dimension:</b></summary>
-Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
+<summary><b>&nbsp;&nbsp;&nbsp;Modded mobs that can spawn in the Hanging Garden structure in the dimension:</b></summary>
 
- This controlled by a entity tag called: `the_bumblezone:hanging_gardens/initial_spawn_entities`
+- Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
 
- You can see the contents of this tag here for what mobs from what mod can be found in this garden when the mods are on:[https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json)
+- This controlled by a entity tag called: `the_bumblezone:hanging_gardens/initial_spawn_entities`
+
+- You can see the contents of this tag here for what mobs from what mod can be found in this garden when the mods are on:[https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json)
 </details>
 </details>
 </details>
