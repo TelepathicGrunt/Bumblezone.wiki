@@ -1,10 +1,10 @@
 ![The banner logo for The Bumblezone with a friendly and hostile bee shown below the mod name](https://user-images.githubusercontent.com/40846040/211060689-c191e9ae-8dae-4217-a45d-ef0afcb216a5.png)
 
-## **WHAT IS THE BUMBLEZONE? 🐝**
+## **🐝 WHAT IS THE BUMBLEZONE? 🐝**
 
-&nbsp;&nbsp;&nbsp;&nbsp;The Bumblezone is a bee dimension filled with many brand new bee-related blocks! There's even quite a few structures to explore and a unique bee armor you can obtain! If you are lucky, you may find a special Throne-Locating Honey Compasses from certain structures that leads you to a Bee Queen! The dimension itself looks like it is the inside of a bee nest and you will find giant walls in rows with canals of water between them. Maybe you'll even find a pollen covered section of the dimension or a canyon full of massive honey-based crystals! Check the Bumblezone advancements tab for how to enter dimension and what to do!
+&nbsp;&nbsp;&nbsp;&nbsp;**The Bumblezone** is a bee dimension filled with many brand new bee-related blocks! There's even quite a few structures to explore and a unique bee armor you can obtain! If you are lucky, you may find a special Throne-Locating Honey Compasses from certain structures that leads you to a **Bee Queen**! The dimension itself looks like it is the inside of a bee nest and you will find giant walls in rows with canals of water between them. Maybe you'll even find a pollen covered section of the dimension or a canyon full of massive honey-based crystals! Check the **Bumblezone advancements tab** for how to enter dimension and what to do!
 
-&nbsp;&nbsp;&nbsp;&nbsp;Also, you will find bees are extremely protective of their honey in this dimension. If you mine vanilla's Honey Block, destroy or take honey from Honeycomb Brood Block, or you hit a bee, all bees around you will get many buffs and will become VERY angry at you because you now have the Wrath of the Hive effect! But by feeding bees or the Honeycomb Brood Blocks with the honey foods that you have, you might be able to calm them down. By feeding bees or that brood block, you get Protection of the Hive that makes bees defend you against anyone attacking you! *(You can nerf the bees in the config if you find them too strong or buff them if you want to die!)*
+&nbsp;&nbsp;&nbsp;&nbsp;Also, you will find bees are extremely protective of their honey in this dimension. If you mine vanilla's Honey Block, destroy or take honey from Honeycomb Brood Block, or you hit a bee, all bees around you will get many buffs and will become VERY angry at you because you now have the **Wrath of the Hive** effect! But by feeding bees or the Honeycomb Brood Blocks with the honey foods that you have, you might be able to calm them down. By feeding bees or that brood block, you get **Protection of the Hive** that makes bees defend you against anyone attacking you! *(You can nerf the bees in the config if you find them too strong or buff them if you want to die!)*
 
 ℹ️ $\textcolor{blue}{\textbf{\textsf{Note:}}}$ If you have severe trypophobia and the current Bumblezone textures are too much, you can enable the internal mod Anti-Trypophobia resourcepack by going into the resourcepack screen and move the resourcepack to the top of the right side to activate it.
 
@@ -16,7 +16,7 @@ $\textcolor{red}{\textbf{\Large{\textsf{And yes, you can use this mod in a modpa
 ***
 
 
-## **WHAT DOES THIS MOD ADD IN 1.19.2 and 1.19.3?**
+## **🐝 WHAT DOES THIS MOD ADD IN 1.19.2 & 1.19.3? 🐝**
 
 ![An image that organizes and shows off all of the items and blocks that The Bumblezone has added](https://user-images.githubusercontent.com/40846040/211060255-e114b6cf-1e88-42b1-9727-82c83c9d6694.png)
 
@@ -1043,6 +1043,19 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 <details>
 <summary>
 
+### **ADVANCEMENTS**
+
+</summary><blockquote>
+
+- 101 new advancements to teach you about many part of Bumblezone! These advancements will walk you though this mod. There is even a The Queens Desire advancement line which acts like a repeatable quest for rewards!
+
+- Even if you start a fresh world, the Bumblezone advancement tab will still be able to be seen in the Advancement tab. The advancements on how to enter the dimension will always be visible.
+
+</blockquote></details>
+
+<details>
+<summary>
+
 ### MOD COMPATIBILITY (Direct Compat)
 
 </summary><blockquote>
@@ -1525,24 +1538,11 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 </blockquote></details>
 </blockquote></details>
 
-<details>
-<summary>
-
-### **ADVANCEMENTS**
-
-</summary><blockquote>
-
-- 101 new advancements to teach you about many part of Bumblezone! Including The Queens Desire advancement which is like a quest! These advancements will walk you though this mod.
-
-- Even if you start a fresh world, the Bumblezone advancement tab will show the advancements on how to enter the dimension.
-
-</blockquote></details>
-
 
 ***
 
 
-## **HOW DO I ENTER OR EXIT THIS WORLD?**
+## **🐝 HOW DO I ENTER OR EXIT THIS WORLD? 🐝**
 
 &nbsp;  Entering the dimension is super easy! Just **throw an Enderpearl at any Bee Nest or Beehive** (even modded ones works!) to enter inside it and spawn into the dimension. You can also make yourself (riding a mob or vehicle) or any mob enter the dimension by **using a piston to push the player or mob into a Beehive or Bee Nest block**! (Be sure to surround the contraption so the piston doesn't push the mob sideways instead of into the hive block) To teleport out of the dimension, you can either dig down and fall below **Y = 0** (don't worry, you won't die as I made sure of that) or climb your way to above **Y = 256**.
 
@@ -1554,7 +1554,7 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 ***
 
 
-## **HOW CAN I CONFIGURE THIS MOD?**
+## **🐝 HOW CAN I CONFIGURE THIS MOD? 🐝**
 
 &nbsp;  To reach **most of this mod's config files**, go into the **config** folder above the mods to find them. These config files will be applied to all worlds. 
 &nbsp;  There are several config options currently for the mod. Some affects the dimension and lets you control how bright the fog is some affect teleportation like whether exiting the dimension will always place you back at Overworld instead of previous dimension you came from. Many other configs lets you customize the Wrath of the Hive effect so you can change how long it lasts and more! Lots of options! Take a look at the configs and let me know if there's any config option that would be super helpful for you to have with this mod. :)
