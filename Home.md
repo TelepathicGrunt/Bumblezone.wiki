@@ -10,7 +10,7 @@
 
 For more info on all the blocks and what mods Bumblezone has direct support for, just click on each collapsed section below to expand them!
 
-$\textcolor{red}{\textbf{\huge{\textsf{And yes, you can use this mod in a modpack!}}}}$
+$\textcolor{red}{\textbf{\Large{\textsf{And yes, you can use this mod in a modpack!}}}}$
 
 
 ***
@@ -1047,7 +1047,7 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
 </summary><blockquote>
 <details>
-<summary><b>1.19.2 & 1.19.3 MC</b></summary><blockquote>
+<summary><b>Forge 1.19.2 & 1.19.3 MC</b></summary><blockquote>
 <details>
 <summary><b>Friends and Foes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></summary><blockquote>
 
@@ -1359,6 +1359,170 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 - You can see the contents of this tag here for what mobs from what mod can be found in this garden when the mods are on: [https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json)
 </blockquote></details>
 </blockquote></details>
+<details>
+<summary><b>Fabric/Quilt 1.19.2 & 1.19.3 MC</b></summary><blockquote>
+
+<details>
+<summary><b>Friends and Foes - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt</a></b></summary><blockquote>
+
+- Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
+</blockquote></details>
+
+<details>
+<summary><b>Llamarama - <a href="https://www.curseforge.com/minecraft/mc-mods/llamarama">https://www.curseforge.com/minecraft/mc-mods/llamarama</a></b></summary><blockquote>
+
+- Throwing an Enderpearl that hits the top portion of Llamarama's Bumble Llama's hitbox will teleport players to Bumblezone dimension!
+
+- Controlled by this entity tag: `the_bumblezone:enderpearl_teleporting/target_entity_hit_high`
+</blockquote></details>
+
+<details>
+<summary><b>Charm - <a href="https://www.curseforge.com/minecraft/mc-mods/charm">https://www.curseforge.com/minecraft/mc-mods/charm</a></b></summary><blockquote>
+
+- In next Charm update, Charm's Sugar Block will transform any source water fluid that it touches into Bumblezone's Sugar Water fluid!
+
+- Honey Slime can be lured and bred with Sugar Block.
+</blockquote></details>
+
+<details>
+<summary><b>SlimyBoyos - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></b></summary><blockquote>
+
+- Honey Slime will now pickup and hold an item until death!
+</blockquote></details>
+
+<details>
+<summary><b>Supplementaries - <a href="https://www.curseforge.com/minecraft/mc-mods/supplementaries">https://www.curseforge.com/minecraft/mc-mods/supplementaries</a></b></summary><blockquote>
+
+- Supplementaries's Sugar Block will transform any source water fluid that it touches into Bumblezone's Sugar Water fluid!
+
+- Honey Slime can be lured and bred with Sugar Block.
+
+- Bee Queen will randomize trade with many of Supplementaries's dyable items!
+</blockquote></details>
+
+<details>
+<summary><b>MC Dungeons Weapons - <a href="https://www.curseforge.com/minecraft/mc-mods/mcdw">https://www.curseforge.com/minecraft/mc-mods/mcdw</a></b></summary><blockquote>
+
+- Bee Stinger from MC Dungeons Weapons mod can be used to craft and repair Bumblezone's Bee Stinger!
+</blockquote></details>
+
+<details>
+<summary><b>MC Dungeons Armors - <a href="https://www.curseforge.com/minecraft/mc-mods/mcda">https://www.curseforge.com/minecraft/mc-mods/mcda</a></b></summary><blockquote>
+
+- Throwing Enderpearl at a mob or armor stand wearing MC Dungeons Armors's Bee Nest/Beehive will teleport the thrower into Bumblezone dimension! Just be sure to hit where the armor actually is!
+
+- Controlled by this item tag: `the_bumblezone:enderpearl_teleporting/target_armor`
+</blockquote></details>
+
+<details>
+<summary><b>Plants that Pollen Puff can spawn when hitting certain modded mobs:</b></summary><blockquote>
+
+- **Friends and Foes** - [https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt)
+
+  - Moobloom mob → Spawn a flower nearby based on the Moobloom type! (Adult Moobloom only)
+
+  - Glare mob → Moss Carpet 
+
+- **Earth2Java** - [https://www.curseforge.com/minecraft/mc-mods/earth2java-fabric](https://www.curseforge.com/minecraft/mc-mods/earth2java-fabric)
+
+  - Moolip mob → Pink Tulip flower
+
+  - Moobloom mob → Buttercup flower
+
+  - Cluck Shroom mob → Red Mushroom
+
+  - Muddy Pig mob → Poppy flowers
+
+- **Charm** - [https://www.curseforge.com/minecraft/mc-mods/charm](https://www.curseforge.com/minecraft/mc-mods/charm)
+
+  - Moobloom mob → Spawn a vanilla flower nearby based on the Moobloom type! (Adult Moobloom only)
+
+- **Moobloom's (FlowerCow)** - [https://www.curseforge.com/minecraft/mc-mods/mooblooms-flowercow](https://www.curseforge.com/minecraft/mc-mods/mooblooms-flowercow)
+
+  - Moobloom mob → Spawn a vanilla flower nearby based on the Moobloom type! (Adult Moobloom only)
+
+- **Flowers and Mooblooms** - [https://www.curseforge.com/minecraft/mc-mods/flowers-and-mooblooms](https://www.curseforge.com/minecraft/mc-mods/flowers-and-mooblooms)
+
+  - Moobloom mob → Spawn a vanilla flower nearby based on the Moobloom type! (Adult Moobloom with fully grown flower on its back only)
+
+- **Llamarama** - [https://www.curseforge.com/minecraft/mc-mods/llamarama](https://www.curseforge.com/minecraft/mc-mods/llamarama)
+
+  - Bumble Llama mob → Poppy, Dandelion, Cornflower, or Pink Tulip flower
+
+- **More Babies** - [https://www.curseforge.com/minecraft/mc-mods/more-babies](https://www.curseforge.com/minecraft/mc-mods/more-babies)
+
+  - Snow Golem mob → Spawns Pumpkin Stem plant on nearby Farmland/valid blocks if Snow Golem has Pumpkin still on its head
+
+- **Straw Golem Rebaled** - [https://www.curseforge.com/minecraft/mc-mods/straw-golem-reborn](https://www.curseforge.com/minecraft/mc-mods/straw-golem-reborn)
+
+  - Straw Golems mob → Wheat plant on nearby Farmland/valid blocks
+
+  - Strawng Golems mob → Wheat plant on nearby Farmland/valid blocks
+
+- **Mob Scarecrows** - [https://www.curseforge.com/minecraft/mc-mods/mob-scarecrows](https://www.curseforge.com/minecraft/mc-mods/mob-scarecrows)
+
+  - Default Scarecrow mob → Spawns Pumpkin Stem plant on nearby Farmland/valid blocks
+
+- **Mob Vote 2022 [Fabric] - Sniffer, Rascal, Tuff Golem** - [https://www.curseforge.com/minecraft/mc-mods/mob-vote-2022](https://www.curseforge.com/minecraft/mc-mods/mob-vote-2022)
+
+  - Sniffer mob → Moss Carpet 
+
+- **Probably Chests** - [https://www.curseforge.com/minecraft/mc-mods/probably-chests](https://www.curseforge.com/minecraft/mc-mods/probably-chests)
+
+  - Lush Mimic Chests mob → Azalea or Flowering Azalea
+
+- **Promenade** - [https://www.curseforge.com/minecraft/mc-mods/promenade](https://www.curseforge.com/minecraft/mc-mods/promenade)
+
+  - Lush Creeper mob → Azalea, Flowering Azalea, or Moss Carpet 
+
+- **Rotten Creatures** - [https://www.curseforge.com/minecraft/mc-mods/rotten-creatures](https://www.curseforge.com/minecraft/mc-mods/rotten-creatures)
+
+  - Swampy mob → Vine plant on nearby walls
+
+- **Adventurez** - [https://www.curseforge.com/minecraft/mc-mods/Adventurez](https://www.curseforge.com/minecraft/mc-mods/Adventurez)
+
+  - Red Fungus mob → Red Mushroom
+
+  - Brown Fungus mob → Brown Mushroom
+
+- **The Twilight Forest** - [https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
+
+  - Minoshroom mob → Red Mushroom
+
+  - Skeleton Druid mob → Moss Carpet
+
+- **Biome Makeover** - [https://www.curseforge.com/minecraft/mc-mods/biome-makeover](https://www.curseforge.com/minecraft/mc-mods/biome-makeover)
+
+  - Mushroom Trader mob → Green Glowshroom mushroom
+
+  - Blightbat mob → Purple Glowshroom mushroom
+
+  - Decayed mob → Vine plant on nearby walls
+
+- **Bosses of Mass Destruction** - [https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction)
+
+  - Void Blossom mob → Spore Blossom plant (Spore Blossom on nearby low ceilings)
+
+- **Better End** - [https://www.curseforge.com/minecraft/mc-mods/betterend](https://www.curseforge.com/minecraft/mc-mods/betterend)
+
+  - End Slime mob → Chorus Grass plant
+
+- **Better Nether** - [https://www.curseforge.com/minecraft/mc-mods/betternether](https://www.curseforge.com/minecraft/mc-mods/betternether)
+
+  - Jungle Skeleton mob → Jungle Plant from Better Nether
+</blockquote></details>
+
+<details>
+<summary><b>Modded mobs that can spawn in the Hanging Garden structure in the dimension:</summary></b><blockquote>
+
+- Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
+
+- This controlled by a entity tag called: `the_bumblezone:hanging_gardens/initial_spawn_entities`
+
+- You can see the contents of this tag here for what mobs from what mod can be found in this garden when the mods are on:
+[https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Quilt/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Quilt/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json)
+</blockquote></details>
+</blockquote></details>
 </blockquote></details>
 
 <details>
@@ -1397,7 +1561,7 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
 &nbsp;  However, some of the customizations for this mod are in JSON so you just need to make a datapack to override those settings. In fact, some tags used in this mod can be used to change many behaviors of this mod like armor repair items! Or change what blocks and items anger bees! Here's the files that a datapack can override: [https://github.com/TelepathicGrunt/Bumblezone/tree/latest-released-Forge/src/main/resources/data/the_bumblezone</span>](https://github.com/TelepathicGrunt/Bumblezone/tree/latest-released-Forge/src/main/resources/data/the_bumblezone)
 
-The ID for the dimension is **the_bumblezone:the_bumblezone** if you need it. Also, if you need the ID for any Bumblezone's block, item, or biome to add into other mod's configs files, check out the [en_us.json file here](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/assets/the_bumblezone/lang/en_us.json) as the ID names of all the stuff is on there. For example, **block.the_bumblezone.porous_honeycomb_block** would be read as **the_bumblezone:porous_honeycomb_block** for the ID.
+The ID for the dimension is **the_bumblezone:the_bumblezone** if you need it. Also, if you need the ID for any Bumblezone's block, item, or biome to add into other mod's configs files, check out the [en_us.json file here](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Quilt/src/main/resources/assets/the_bumblezone/lang/en_us.json) as the ID names of all the stuff is on there. For example, **block.the_bumblezone.porous_honeycomb_block** would be read as **the_bumblezone:porous_honeycomb_block** for the ID.
 
 
 ***
