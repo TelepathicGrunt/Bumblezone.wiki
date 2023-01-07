@@ -279,7 +279,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Right click it to open up a GUI where you can grow the plant by giving it you XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes 1453 xp to reach max tier (roughly 30 player xp levels)
 
-<img src="https://media.forgecdn.net/attachments/511/562/flowerui.png" width="270" height="300" />
+<img src="https://user-images.githubusercontent.com/40846040/211131171-bd58666c-d101-4c92-8490-5b55c0568e14.png" width="270" height="300" />
 
 - Put a Book or Enchanted Book into the enchantment side and you can select what enchantment you want to add to it! This will cost some tiers depending on the enchantment and its level. More and stronger enchantments are available the higher the block's tier! But you cannot add more enchantments to books that have 3 or more enchantments already.
 
