@@ -10,7 +10,7 @@
 
 For more info on all the blocks and what mods Bumblezone has direct support for, just click on each collapsed section below to expand them!
 
-$\textcolor{red}{\textbf{\Large{\textsf{And yes, you can use this mod in a modpack!}}}}$
+**And yes, you can use this mod in a modpack!**
 
 
 ***
@@ -20,7 +20,7 @@ $\textcolor{red}{\textbf{\Large{\textsf{And yes, you can use this mod in a modpa
 
 ![An image that organizes and shows off all of the items and blocks that The Bumblezone has added](https://user-images.githubusercontent.com/40846040/211060255-e114b6cf-1e88-42b1-9727-82c83c9d6694.png)
 
-$\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs, and more)}}}}$
+<u><b>Lastest version info (Blocks, Items, Mobs, and more)</b></u>
 
 <details>
 <summary>
