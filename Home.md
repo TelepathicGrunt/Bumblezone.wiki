@@ -1088,7 +1088,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary>
 
-### MOD COMPATIBILITY (Direct Compat)
+### MOD COMPATIBILITY
 
 </summary><blockquote>
 <details>
