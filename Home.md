@@ -61,6 +61,14 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
 - Feeding this block gives a chance of getting Protection of the Hive effect! Not always but there is a chance!
 
+  - Feeding brood blocks a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
+
+  - Feeding brood blocks a Honey Bottle instead has a 30% chance of granting you Protection of the Hive effect.
+  
+  - Feeding brood blocks a Honey Bucket has a 80% chance of giving you Protection of the Hive.
+
+  - Feeding brood blocks a Royal Jelly Bottle or Royal Jelly Bucket will always grant you Protection of the Hive effect.
+
 - If you use a Glass Bottle on this block, you will get a Honey Bottle, turn this block into an Empty Honeycomb Brood Block, and you will get Wrath of the Hive effect. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into an Empty Honeycomb Brood Block.
 
 - If you are near this block and you have Wrath of the Hive, this block will grow the larva and spawn bees much, much faster! Stay away from these blocks when bees are unleashing their wrath!
@@ -774,7 +782,15 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
 - Obtained when feeding bees or Honeycomb Brood Blocks with any item from [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
 
-- Calms all angry bees at the entity that got Protection of the hive.
+  - Feeding bees or brood blocks a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
+
+  - Feeding bees or brood blocks a Honey Bottle instead has a 30% chance of granting you Protection of the Hive effect.
+  
+  - Feeding bees or brood blocks a Honey Bucket has a 80% chance of giving you Protection of the Hive.
+
+  - Feeding bees or brood blocks a Royal Jelly Bottle or Royal Jelly Bucket will always grant you Protection of the Hive effect.
+
+- This effect calms all angry bees at the entity that got Protection of the Hive.
 
 - If a protected entity is hit by another mob, all bees will attack the attacker.
 
