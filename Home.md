@@ -275,7 +275,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary><b>Crystalline Flower</b></summary><blockquote>
 
-- An uncommon flower made of magical honey crystals! Can only be placed on Glistering Honey Crystals. Spawns only in the Hanging Garden structure.
+- An uncommon flower made of magical honey crystals! Can only be placed on Glistering Honey Crystals. Spawns only in the Hanging Garden structure or in the Overgrown Flower structure.
 
 - Right click it to open up a GUI where you can grow the plant by giving it you XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes 1453 xp to reach max tier (roughly 30 player xp levels)
 
