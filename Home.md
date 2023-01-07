@@ -235,7 +235,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - The curtain can be placed on the sides or underside of a block and when right clicked with a String in hand, the curtain will be extended. Breaking the extended parts will return String back to you while breaking the base block will return the curtain item.
 
-- The tags this curtain uses for controlling what mob it blocks is handled in the <br /> `the_bumblezone:string_curtains/blocks_pathfinding_for_non_bee_mob` entity type tag. You can also use the <br /> `the_bumblezone:string_curtains/force_allow_pathfinding` to override that tag and base behavior to force allow bees to be able to move through this block.
+- The tags this curtain uses for controlling what mob it blocks is handled in the [the_bumblezone:string_curtains/blocks_pathfinding_for_non_bee_mob](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/string_curtains/blocks_pathfinding_for_non_bee_mob.json) entity type tag. You can also use the [the_bumblezone:string_curtains/force_allow_pathfinding](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/string_curtains/force_allow_pathfinding.json) to override that tag and base behavior to force allow bees to be able to move through this block.
 </blockquote></details>
 
 <details>
@@ -269,7 +269,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - When the Incense Candle's power runs out, the candle will become unlit. Relighting the candle will restart its status effects it gives. See what kind of Incense Candles you can make based on different potion combinations!
 
-- You can disallow certain effects so Incense Candles cannot be created with that effect. To disallow an effect, override the `the_bumblezone:incense_candle/disallowed_effects` mob_effect tag. And in that tag file, list the mob effects you don't want able to be put into Incense Candles. Example, `["minecraft:night_vision", "minecraft:fire_resistance"]`
+- You can disallow certain effects so Incense Candles cannot be created with that effect. To disallow an effect, override the [the_bumblezone:incense_candle/disallowed_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/mob_effect/incense_candle/disallowed_effects.json) mob_effect tag. And in that tag file, list the mob effects you don't want able to be put into Incense Candles. Example, `["minecraft:night_vision", "minecraft:fire_resistance"]`
 </blockquote></details>
 
 <details>
@@ -291,7 +291,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Comparators will output Redstone power equal to the flower's tier/height as well. Can be utilized to make a machine for the Crystalline Flower!
 
-- You can blacklist items from consumption, blacklist what enchantments are available, or change what items can be enchanted by the following tags:<br /> `the_bumblezone:crystalline_flower/cannot_consume` (item tag)<br /> `the_bumblezone:crystalline_flower/can_be_enchanted` (item tag)<br /> `the_bumblezone:crystalline_flower/xp_2_when_consumed` (item tag)<br /> `the_bumblezone:crystalline_flower/xp_5_when_consumed` (item tag)<br /> `the_bumblezone:crystalline_flower/xp_25_when_consumed` (item tag)<br /> `the_bumblezone:crystalline_flower/xp_100_when_consumed` (item tag)<br /> `the_bumblezone:crystalline_flower/disallowed_enchantments` (enchantment tag)<br /> `the_bumblezone:crystalline_flower/forced_allowed_enchantments` (enchantment tag)
+- You can blacklist items from consumption, blacklist what enchantments are available, or change what items can be enchanted by the following tags:<br /> [the_bumblezone:crystalline_flower/cannot_consume](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/cannot_consume.json) (item tag)<br /> [the_bumblezone:crystalline_flower/can_be_enchanted](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/can_be_enchanted.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_2_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_2_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_5_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_5_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_25_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_25_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_100_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_100_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/disallowed_enchantments](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/enchantment/crystalline_flower/disallowed_enchantments.json) (enchantment tag)<br /> [the_bumblezone:crystalline_flower/forced_allowed_enchantments](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/enchantment/crystalline_flower/forced_allowed_enchantments.json) (enchantment tag)
 
 - There are 4 config options as well to turn off item entity consuming, experience orb consuming, UI item consuming button, and UI experience consuming button. Letting you control exactly how to grow the plant.
 
@@ -307,7 +307,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Gives off pollen particles when any entity walks through it and slows down the entity based on how high the pile is.
 
-- Unpollinated bees will become pollinated when they touch the block which decrease the pile by 1 layer. (modded bees can be added to the `the_bumblezone:pollen_puff/can_pollinate` tag that controls what bee can be pollinated).
+- Unpollinated bees will become pollinated when they touch the block which decrease the pile by 1 layer. (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated).
 
 - Pandas in the block will sneeze significantly more often.
 
@@ -453,9 +453,9 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Will make pandas sneeze if thrown at them.
 
-- If it hits an unpollinated bee, it will pollinate them (modded bees can be added to the `the_bumblezone:pollen_puff/can_pollinate` tag that controls what bee can be pollinated)
+- If it hits an unpollinated bee, it will pollinate them (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated)
 
-- If it hits a flower, the flower may reproduce! (Use `the_bumblezone:pollen_puff/multiplying_forced_disallowed_flowers` block tag to prevent certain flowers from being able to be reproduced by pollen puff)
+- If it hits a flower, the flower may reproduce! (Use [the_bumblezone:pollen_puff/multiplying_forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/pollen_puff/multiplying_forced_disallowed_flowers.json) block tag to prevent certain flowers from being able to be reproduced by pollen puff)
 
 - If it hits Mooshrooms, it may spawn small mushrooms nearby if the mushroom can be placed! Red Mooshrooms spawns Red Mushrooms and Brown Mooshrooms spawn Brown Mushrooms. More mobs that spawn plants when hit can be introduced by adding new json files to \data\the_bumblezone\bz_pollen_puff_entity_flowers\ folder in a datapack. (Also, did you know a Red Mooshroom turns into a brown Mooshroom when struck by lighting??? I sure as heck didn't lol...)
 
@@ -507,7 +507,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - The shield can be repaired with Honey Crystal Shards and the recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
 
-- The valid items for repairing the shield can be changed with a datapack overriding the `the_bumblezone:repair_items/honey_crystal_shield` item tag.
+- The valid items for repairing the shield can be changed with a datapack overriding the [the_bumblezone:repair_items/honey_crystal_shield](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/repair_items/honey_crystal_shield.json) item tag.
 
 - Any mob that physically hits your shield when you're blocking will apply a 8 second strong slowness effect on the mob due to the honey's stickiness!
 
@@ -525,7 +525,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - This item can be enchanted with Impaling, Loyalty, Potent Poison, Neurotoxins, Smite, Unbreaking, Mending, and Curse of the Vanishing!
 
-- Can be repaired by Bee Stinger or Flint and inflicts short weak poison on any non-undead mob it hits. The poison can be greatly boosted with the Potent Poison enchantment. (Repair items can be changed with a datapack overriding the `the_bumblezone:repair_items/stinger_spear` item tag)
+- Can be repaired by Bee Stinger or Flint and inflicts short weak poison on any non-undead mob it hits. The poison can be greatly boosted with the Potent Poison enchantment. (Repair items can be changed with a datapack overriding the [the_bumblezone:repair_items/stinger_spear](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/repair_items/stinger_spear.json) item tag)
 
 - Has 1 dedicated enchantment for it called Neurotoxins that can paralyze non-undead mobs. See Enchantment section for more info.
 </blockquote></details>
@@ -541,7 +541,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Nausea effect duration will also decrease twice as fast when this armor is on and Poison status effect duration will be slightly decreased.
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the `the_bumblezone:repair_items/bee_armor` item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
 - While having all four bee armor on, the bee outlining range will be increased and will remain glowing for a brief time after standing up.
 
@@ -559,7 +559,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Getting Beenergized effect from consuming Bee Bread will improve flight speed and duration!
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the `the_bumblezone:repair_items/bee_armor` item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
 - Flight time will be further boosted significantly if all four bee armor is on!
 
@@ -579,7 +579,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Crouch to spawn a Pollen Puff when the leggings is full of pollen.
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the `the_bumblezone:repair_items/bee_armor` item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
 - If all four bee armor is on, chance of collecting pollen from flowers is improved and Slowness effect duration will decrease twice as fast now!
 
@@ -591,13 +591,13 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Found in Cell Maze structure and comes in 2 variants.
 
-- These boots will automine many kinds of wood, beehive, honeycomb blocks that you are standing on when you look down and hold crouch while standing in center of the block! (What blocks the boots can mine is controlled by the `the_bumblezone:carpenter_bee_boots/mineables` block tag)
+- These boots will automine many kinds of wood, beehive, honeycomb blocks that you are standing on when you look down and hold crouch while standing in center of the block! (What blocks the boots can mine is controlled by the [the_bumblezone:carpenter_bee_boots/mineables](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/carpenter_bee_boots/mineables.json) block tag)
 
 - The boots can be enchanted with the normal boot enchantments but can also be enchanted with Efficiency, Silk Touch, and Fortune. To go with Efficiency, the boots also mines faster when you have the full bee armor set on or have Beenergized status effect. These mining speed boosts do stack.
 
-- The boots will also let you briefly hang on walls made of wood, beehive, or honeycomb blocks allowing you to wall jump or wall run! (What blocks the boots can wallhang on is by the `the_bumblezone:carpenter_bee_boots/climbables` block tag)
+- The boots will also let you briefly hang on walls made of wood, beehive, or honeycomb blocks allowing you to wall jump or wall run! (What blocks the boots can wallhang on is by the [the_bumblezone:carpenter_bee_boots/climbables](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/carpenter_bee_boots/climbables.json) block tag)
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the `the_bumblezone:repair_items/bee_armor` item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
 - If all four bee armor is on, boots mining speed and wallhanging time is increased!
 
@@ -627,7 +627,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - This can be crafted from Sugar Infused Stone (**s**), Sugar Infused Cobblestone (**c**), and Gunpowder (**g**) in this shape:<br />**s&nbsp;&nbsp;&nbsp;s**<br />**sgs**<br />**csc**
 
-- Can be repaired by Sugar Infused Stone and Sugar Infused Cobblestone. (Can be changed with a datapack overriding the "the_bumblezone:repair_items/bee_cannon" item tag)
+- Can be repaired by Sugar Infused Stone and Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_cannon.json) item tag)
 
 - Can also be enchanted with Unbreaking, Mending, Curse of the Vanishing, and Quick Charge.
 </blockquote></details>
@@ -639,7 +639,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - This can be crafted from Honey Crystal Shards (**c**), Honey Crystal (**h**), and Bee Cannon (**b**) in this shape:<br />**cbc**<br />**&nbsp;&nbsp;&nbsp;h**
 
-- Can be repaired by Honey Crystal Shards, Sugar Infused Stone, or Sugar Infused Cobblestone. (Can be changed with a datapack overriding the `the_bumblezone:repair_items/crystal_cannon` item tag)
+- Can be repaired by Honey Crystal Shards, Sugar Infused Stone, or Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/crystal_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/repair_items/crystal_cannon.json) item tag)
 
 - Can also be enchanted with Quick Charge, Punch, Power, and Piercing enchantments along with Unbreaking, Curse of the Vanishing, and Mending.
 </blockquote></details>
@@ -688,9 +688,9 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - They can be lured with Sugar and fed it to breed with other Honey Slime mobs.
 
-- They can be lured with Sugar and fed it to breed with other Honey Slime mobs. Some mod's raw sugar items can also be used! See or edit the `the_bumblezone:mob_luring/honey_slime` item tag that controls what items the Honey Slime loves.
+- They can be lured with Sugar and fed it to breed with other Honey Slime mobs. Some mod's raw sugar items can also be used! See or edit the [the_bumblezone:mob_luring/honey_slime](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/mob_luring/honey_slime.json) item tag that controls what items the Honey Slime loves.
 
-- Using a Honey Block or Honey Bucket on vanilla's Slime mob that are small or medium sized will turn them into passive Honey Slimes! Making the Honey Slime available outside the Bumblezone dimension! You can control what items can create Honey Slime with the `the_bumblezone:turn_slime_to_honey_slime` tag.
+- Using a Honey Block or Honey Bucket on vanilla's Slime mob that are small or medium sized will turn them into passive Honey Slimes! Making the Honey Slime available outside the Bumblezone dimension! You can control what items can create Honey Slime with the [the_bumblezone:turn_slime_to_honey_slime](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/turn_slime_to_honey_slime.json) tag.
 
 - WARNING: Keep away from Frogs! Frogs will eat this poor mob!
 </blockquote></details>
@@ -700,7 +700,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Donated to The Bumblezone from the folks who made Carrier Bees! Their texture and code has been ported to this mod. Thank you Aranaira, Alexthe666, and Nooby for allowing the new mob to have a home in The Bumblezone!
 
-- Beehemoth can be tamed with items such as Honey Buckets or Honey Bottles and other honey/sugar water stuff from the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, they will only follow you if you hold Honey Buckets. (Any mod's honey bucket works as long as their honey bucket is also in c:items/buckets/honey tag) If you feed them, you can eventually tame them, put on a saddle, and ride them! The luring items are controlled by these item tags:<br /> `the_bumblezone:mob_luring/beehemoth`<br /> `the_bumblezone:mob_luring/beehemoth_fast_luring`
+- Beehemoth can be tamed with items such as Honey Buckets or Honey Bottles and other honey/sugar water stuff from the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, they will only follow you if you hold Honey Buckets. (Any mod's honey bucket works as long as their honey bucket is also in c:items/buckets/honey tag) If you feed them, you can eventually tame them, put on a saddle, and ride them! The luring items are controlled by these item tags:<br /> [the_bumblezone:mob_luring/beehemoth](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/mob_luring/beehemoth.json)<br /> [the_bumblezone:mob_luring/beehemoth_fast_luring](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/mob_luring/beehemoth_fast_luring.json)
 
 - If tamed, the Beehemoth will only follow their owner if their owner is holding a Honey Bucket as the two are now bonded! In fact, tamed Beehemoths will stop sitting and fly quickly to their owners holding Honey Buckets up to 200 blocks away even without a line of sight!
 
@@ -853,7 +853,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 </summary><blockquote>
 
-- Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of Wrath of the Hive and nearby Bees will attack them in The Bumblezone dimension. Many modded beetles, spiders, dragonflies, and bears will be affected. This can be changed by editing or overriding these entity tag files by datapack:<br /> `the_bumblezone:bee_aggression_in_dimension/always_angry_at`<br /> `the_bumblezone:bee_aggression_in_dimension/forced_calm_at`
+- Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of Wrath of the Hive and nearby Bees will attack them in The Bumblezone dimension. Many modded beetles, spiders, dragonflies, and bears will be affected. This can be changed by editing or overriding these entity tag files by datapack:<br /> [the_bumblezone:bee_aggression_in_dimension/always_angry_at](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/always_angry_at.json)<br /> [the_bumblezone:bee_aggression_in_dimension/forced_calm_at](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/forced_calm_at.json)
 
 - Any mob or player damaging a bee in The Bumblezone dimension will get Wrath of the Hive effect and a bunch of angry bees coming after them.
 
@@ -915,9 +915,9 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - The garden is made of several platforms filled with flowers and some birch trees. In the center of the large platforms is Crystalline Flower block. This is the only source for that flower.
 
-- You may also find modded flowers spawning in this garden too! Most of the modded flowers are from the `minecraft:small_flowers` and `minecraft:tall_flowers` block tags. Sometimes you may even find modded leaves and logs in this structure! The tags that controls what blocks to use for the structures are:<br />`the_bumblezone:hanging_garden/allowed_flowers`<br />`the_bumblezone:hanging_garden/allowed_tall_flowers` <br />`the_bumblezone:hanging_garden/allowed_leaves`<br />`the_bumblezone:hanging_garden/allowed_logs`<br />`the_bumblezone:hanging_garden/forced_disallowed_flowers`<br />`the_bumblezone:hanging_garden/forced_disallowed_tall_flowers`<br />`the_bumblezone:hanging_garden/forced_disallowed_leaves`<br />`the_bumblezone:hanging_garden/forced_disallowed_logs`
+- You may also find modded flowers spawning in this garden too! Most of the modded flowers are from the `minecraft:small_flowers` and `minecraft:tall_flowers` block tags. Sometimes you may even find modded leaves and logs in this structure! The tags that controls what blocks to use for the structures are:<br />[the_bumblezone:hanging_garden/allowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_flowers.json)<br />[the_bumblezone:hanging_garden/allowed_tall_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_tall_flowers.json) <br />[the_bumblezone:hanging_garden/allowed_leaves](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_leaves.json)<br />[the_bumblezone:hanging_garden/allowed_logs](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_logs.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_flowers.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_tall_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_tall_flowers.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_leaves](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_leaves.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_logs](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_logs.json)
 
-- Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug. This controlled by a entity tag called: `the_bumblezone:hanging_gardens/initial_spawn_entities` You can see the contents of this tag here for what mobs from what mod can be found in this garden when the mods are on: [https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json)
+- Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug. This controlled by a entity tag called: [the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_garden/initial_spawn_entities.json) which you can use a datapack to add more mobs to!
 </blockquote></details>
 
 <details>
@@ -1038,7 +1038,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Entered by throwing Enderpearl at a Bee Hive/Beenest or by being squished into a Bee Hive/Beenest by a piston. Any vehicle or mount you are riding will also be teleported with you to the dimension! There are lots of options to configure this behavior in the config files including requiring a specific block under the Beehives/Bee Nests to work.
 
-- Enderpearls thrown at entities/armor stands wearing certain mod's Bee Nest/Beehive armor or thrown at mobs that have Bee Nests in their model can also teleport you into Bumblezone dimension! This behavior is controlled by the following tags:<br />  `the_bumblezone:enderpearl_teleporting/target_entity_hit_anywhere` - Entity tag<br />  `the_bumblezone:enderpearl_teleporting/target_entity_hit_high` - Entity tag<br />  `the_bumblezone:enderpearl_teleporting/target_entity_hit_low` - Entity tag<br />  `the_bumblezone:enderpearl_teleporting/target_armor` - Item tag<br />  `the_bumblezone:enderpearl_teleporting/target_held_item` - Item tag
+- Enderpearls thrown at entities/armor stands wearing certain mod's Bee Nest/Beehive armor or thrown at mobs that have Bee Nests in their model can also teleport you into Bumblezone dimension! This behavior is controlled by the following tags:<br />  [the_bumblezone:enderpearl_teleporting/target_entity_hit_anywhere](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_anywhere.json) - Entity tag<br />  [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json) - Entity tag<br />  [the_bumblezone:enderpearl_teleporting/target_entity_hit_low](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_low.json) - Entity tag<br />  [the_bumblezone:enderpearl_teleporting/target_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/enderpearl_teleporting/target_armor.json) - Item tag<br />  [the_bumblezone:enderpearl_teleporting/target_held_item](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/enderpearl_teleporting/target_held_item.json) - Item tag
 
 - You can exit the dimension by digging below y = 0 or digging above y = 255 in the dimension! You will be held at the spot safely while the game loads the destination spot out of the dimension.
 
@@ -1146,11 +1146,11 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Enderpearls thrown at their hive blocks or their Tier 1-4 Apairy will teleport you to The Bumblezone!
 
-- Resourceful Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. The spawnrates or complete disabling of this feature can be done in Bumblezone's config file. The types of bees that can spawn is controlled by these two entity tags:<br />`the_bumblezone:resourcefulbees/spawnable_from_chunk_creation`<br /> `the_bumblezone:resourcefulbees/spawnable_from_brood_block`
+- Resourceful Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. The spawnrates or complete disabling of this feature can be done in Bumblezone's config file. The types of bees that can spawn is controlled by these two entity tags:<br />[the_bumblezone:resourcefulbees/spawnable_from_chunk_creation](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_chunk_creation.json)<br /> [the_bumblezone:resourcefulbees/spawnable_from_brood_block](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_brood_block.json)
 
-- Resourceful Bees's many Honeycomb variants will spawn in The Bumblezone dimension! Some combs spawn at different height ranges and rarity so explore around! The kinds of comb veins that can spawn are controlled by this worldgen placedfeature tag:<br />`the_bumblezone:resourceful_bees_combs`
+- Resourceful Bees's many Honeycomb variants will spawn in The Bumblezone dimension! Some combs spawn at different height ranges and rarity so explore around! The kinds of comb veins that can spawn are controlled by this worldgen placedfeature tag:<br /> [the_bumblezone:resourceful_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/resourceful_bees_combs.json)
 
-- Bee Dungeons can spawn many bright colored combs and some honeycomb variants can only spawn in Spider Infested Bee Dungeons! These combs are controlled by these block tags:<br /> `the_bumblezone:resourcefulbees/spawns_in_bee_dungeons`<br /> `the_bumblezone:resourcefulbees/spawns_in_spider_infested_bee_dungeons`
+- Bee Dungeons can spawn many bright colored combs and some honeycomb variants can only spawn in Spider Infested Bee Dungeons! These combs are controlled by these block tags:<br /> [the_bumblezone:resourcefulbees/spawns_in_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_bee_dungeons.json)<br /> [the_bumblezone:resourcefulbees/spawns_in_spider_infested_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_spider_infested_bee_dungeons.json)
 
 - See config for changing rates and broad disabling of these comb and bee spawning features.
 
@@ -1191,7 +1191,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <summary><b>Dreamland Biomes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes">https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes</a></summary><blockquote>
 
 - Throwing an Enderpearl at the top portion of the Bumble Beast mob will teleport players to Bumblezone dimension!
-&nbsp;Controlled by this entity tag: `the_bumblezone:enderpearl_teleporting/target_entity_hit_high`
+&nbsp;Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
 
 - Bee Queen will trade for the Bumble Block from Dreamland Biomes.
 </blockquote></details>
@@ -1199,7 +1199,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 <details>
 <summary><b>Dungeon's Content</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content">https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content</a></summary><blockquote>
 
-- Throwing an Enderpearl at a Bee Hive mob will teleport players to Bumblezone dimension! Controlled by this entity tag: `the_bumblezone:enderpearl_teleporting/target_entity_hit_anywhere`
+- Throwing an Enderpearl at a Bee Hive mob will teleport players to Bumblezone dimension! Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_anywhere](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_anywhere.json)
 
 - Enderpearls hitting players/mobs wearing Bee Nest or Bee Hive armor will teleport players to Bumblezone dimension! Be sure to throw at the armor on those players/mobs or even armor stands!
 </blockquote></details>
@@ -1401,9 +1401,8 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
 
-- This controlled by a entity tag called: `the_bumblezone:hanging_gardens/initial_spawn_entities`
-
-- You can see the contents of this tag here for what mobs from what mod can be found in this garden when the mods are on: [https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json)
+- This is controlled by a entity tag called 
+[the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Quilt/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
 </blockquote></details>
 </blockquote></details>
 <details>
@@ -1420,7 +1419,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Throwing an Enderpearl that hits the top portion of Llamarama's Bumble Llama's hitbox will teleport players to Bumblezone dimension!
 
-- Controlled by this entity tag: `the_bumblezone:enderpearl_teleporting/target_entity_hit_high`
+- Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
 </blockquote></details>
 
 <details>
@@ -1458,7 +1457,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Throwing Enderpearl at a mob or armor stand wearing MC Dungeons Armors's Bee Nest/Beehive will teleport the thrower into Bumblezone dimension! Just be sure to hit where the armor actually is!
 
-- Controlled by this item tag: `the_bumblezone:enderpearl_teleporting/target_armor`
+- Controlled by this item tag: [the_bumblezone:enderpearl_teleporting/target_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/enderpearl_teleporting/target_armor.json)
 </blockquote></details>
 
 <details>
@@ -1564,10 +1563,8 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
 
-- This controlled by a entity tag called: `the_bumblezone:hanging_gardens/initial_spawn_entities`
-
-- You can see the contents of this tag here for what mobs from what mod can be found in this garden when the mods are on:
-[https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Quilt/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Quilt/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json)
+- This is controlled by a entity tag called 
+[the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Quilt/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
@@ -1595,7 +1592,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 &nbsp;  However, some of the customizations for this mod are in JSON so you just need to make a datapack to override those settings. In fact, some tags used in this mod can be used to change many behaviors of this mod like armor repair items! Or change what blocks and items anger bees! Here's the files that a datapack can override: [https://github.com/TelepathicGrunt/Bumblezone/tree/latest-released-Forge/src/main/resources/data/the_bumblezone</span>](https://github.com/TelepathicGrunt/Bumblezone/tree/latest-released-Forge/src/main/resources/data/the_bumblezone)
 
-The ID for the dimension is **the_bumblezone:the_bumblezone** if you need it. Also, if you need the ID for any Bumblezone's block, item, or biome to add into other mod's configs files, check out the [en_us.json file here](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Quilt/src/main/resources/assets/the_bumblezone/lang/en_us.json) as the ID names of all the stuff is on there. For example, **block.the_bumblezone.porous_honeycomb_block** would be read as **the_bumblezone:porous_honeycomb_block** for the ID.
+The ID for the dimension is **the_bumblezone:the_bumblezone** if you need it. And if you need to see the lang file for this mod for translations, check out the [en_us.json file here](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Quilt/src/main/resources/assets/the_bumblezone/lang/en_us.json).
 
 
 ***
