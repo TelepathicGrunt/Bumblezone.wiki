@@ -69,6 +69,8 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
   - Feeding brood blocks a Royal Jelly Bottle or Royal Jelly Bucket will always grant you Protection of the Hive effect.
 
+  - Other tagged bee feedable items will have a 10% chance unless they have "honey" in the name, then they have 20% chance of giving the Protection of the Hive effect.
+
 - If you use a Glass Bottle on this block, you will get a Honey Bottle, turn this block into an Empty Honeycomb Brood Block, and you will get Wrath of the Hive effect. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into an Empty Honeycomb Brood Block.
 
 - If you are near this block and you have Wrath of the Hive, this block will grow the larva and spawn bees much, much faster! Stay away from these blocks when bees are unleashing their wrath!
@@ -790,6 +792,8 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
   - Feeding bees or brood blocks a Royal Jelly Bottle or Royal Jelly Bucket will always grant you Protection of the Hive effect.
 
+  - Other tagged bee feedable items will have a 10% chance unless they have "honey" in the name, then they have 20% chance of giving the Protection of the Hive effect.
+
 - This effect calms all angry bees at the entity that got Protection of the Hive.
 
 - If a protected entity is hit by another mob, all bees will attack the attacker.
@@ -857,13 +861,15 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
 - Bees can be fed Sugar Water Bottles and various honey based foods too to heal them and have a chance of giving you Protection of the Hive effect. This protection effect will remove Wrath of the Hive effect if you have it. You can add or remove items that can be fed to bees by overriding the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tags.
 
-  - Feeding angry bees a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
+  - Feeding bees a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
 
-  - Feeding the angry bee a Honey Bottle instead has a 30% chance of granting you Protection of the Hive effect.
+  - Feeding the bee a Honey Bottle instead has a 30% chance of granting you Protection of the Hive effect.
   
-  - Feeding an adult bee a Honey Bucket will fully heal the bee and put it and nearby bees into love mode (along with 80% chance of granting you Protection of the Hive effect) Feeding the Honey Bucket to a child bee will fully heal it and have a chance of growing it into an adult bee. 
+  - Feeding a bee a Honey Bucket will fully heal the bee and put it and nearby bees into love mode (along with 80% chance of granting you Protection of the Hive effect) Feeding the Honey Bucket to a child bee will fully heal it and have a chance of growing it into an adult bee. 
 
   - Royal Jelly Bottle and Bucket also fully heals bees, grows baby bees into adults, and will always grant you Protection of the Hive effect.
+
+  - Other tagged bee feedable items will have a 10% chance unless they have "honey" in the name, then they have 20% chance of giving the Protection of the Hive effect.
 
 - When you have Protection of the Hive effect, nearby Bees will attack anyone who attacked you!
 
