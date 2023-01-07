@@ -10,7 +10,7 @@
 
 For more info on all the blocks and what mods Bumblezone has direct support for, just click on each collapsed section below to expand them!
 
-$\textcolor{red}{\textbf{\textsf{\large{You may ship this mod in a modpack!}}}}$
+$\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 
 
 ***
