@@ -57,7 +57,9 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
 - Watch the larva inside grow through 4 stages over time! When at the 4th stage and this block gets ticked, it will spawn a Bee only if the hole in front isn't blocked off and there is less than 10 bees within 50 blocks of the block. After the bee is spawned, the block then resets back to having a stage 1 of the larva. Sometime, a Honey Slime will spawn too with the Bee!
 
-- The larva grows much faster in The Bumblezone dimension but will still grow outside of it. You can speed up the larva stages by feeding it Honey Bottles which always results in growth or feed it Sugar Water Bottle which sometimes results in growth. Honey Buckets fed to this block will grow the larva to its final stage. You can use a Dispenser with Honey Bottles or Sugar Water Bottles right next to the block to automate the growing and spawning of bees with this block! The items that can be fed to this block is controlled by `the_bumblezone:bee_feedable_items` tag.
+- The larva grows much faster in The Bumblezone dimension but will still grow outside of it. You can speed up the larva stages by feeding it Honey Bottles which always results in growth or feed it Sugar Water Bottle which sometimes results in growth. Honey Buckets fed to this block will grow the larva to its final stage. You can use a Dispenser with Honey Bottles or Sugar Water Bottles right next to the block to automate the growing and spawning of bees with this block! The items that can be fed to this block is controlled by [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. 
+
+- Feeding this block gives a chance of getting Protection of the Hive effect! Not always but there is a chance!
 
 - If you use a Glass Bottle on this block, you will get a Honey Bottle, turn this block into an Empty Honeycomb Brood Block, and you will get Wrath of the Hive effect. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into an Empty Honeycomb Brood Block.
 
@@ -686,7 +688,7 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
 - Donated to The Bumblezone from the folks who made Carrier Bees! Their texture and code has been ported to this mod. Thank you Aranaira, Alexthe666, and Nooby for allowing the new mob to have a home in The Bumblezone!
 
-- Beehemoth can be tamed with items such as Honey Buckets or Honey Bottles and other honey/sugar water stuff from the `the_bumblezone:bee_feedable_items` tag. However, they will only follow you if you hold Honey Buckets. (Any mod's honey bucket works as long as their honey bucket is also in c:items/buckets/honey tag) If you feed them, you can eventually tame them, put on a saddle, and ride them! The luring items are controlled by these item tags:<br /> `the_bumblezone:mob_luring/beehemoth`<br /> `the_bumblezone:mob_luring/beehemoth_fast_luring`
+- Beehemoth can be tamed with items such as Honey Buckets or Honey Bottles and other honey/sugar water stuff from the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, they will only follow you if you hold Honey Buckets. (Any mod's honey bucket works as long as their honey bucket is also in c:items/buckets/honey tag) If you feed them, you can eventually tame them, put on a saddle, and ride them! The luring items are controlled by these item tags:<br /> `the_bumblezone:mob_luring/beehemoth`<br /> `the_bumblezone:mob_luring/beehemoth_fast_luring`
 
 - If tamed, the Beehemoth will only follow their owner if their owner is holding a Honey Bucket as the two are now bonded! In fact, tamed Beehemoths will stop sitting and fly quickly to their owners holding Honey Buckets up to 200 blocks away even without a line of sight!
 
@@ -770,7 +772,7 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 <details>
 <summary><b>Protection of the Hive</b></summary><blockquote>
 
-- Obtained when feeding bees or Honeycomb Brood Blocks. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
+- Obtained when feeding bees or Honeycomb Brood Blocks with any item from [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
 
 - Calms all angry bees at the entity that got Protection of the hive.
 
@@ -829,7 +831,7 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
 </summary><blockquote>
 
-- Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of Wrath of the Hive and nearby Bees will attack them in The Bumblezone dimension. This can be changed by editing or overriding these entity tag files by datapack:<br /> `the_bumblezone:bee_aggression_in_dimension/always_angry_at`<br /> `the_bumblezone:bee_aggression_in_dimension/forced_calm_at`
+- Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of Wrath of the Hive and nearby Bees will attack them in The Bumblezone dimension. Many modded beetles, spiders, dragonflies, and bears will be affected. This can be changed by editing or overriding these entity tag files by datapack:<br /> `the_bumblezone:bee_aggression_in_dimension/always_angry_at`<br /> `the_bumblezone:bee_aggression_in_dimension/forced_calm_at`
 
 - Any mob or player damaging a bee in The Bumblezone dimension will get Wrath of the Hive effect and a bunch of angry bees coming after them.
 
@@ -837,13 +839,21 @@ $\textcolor{red}{\textbf{\huge{\textsf{Lastest version info (Blocks, Items, Mobs
 
 - Having Wrath of the Hive will turn the dimension's fog red, play Flight of the Bumblebee by Rimsky Korsakov, make nearby Honeycomb Brood Blocks grow and spawn bees much faster, and the dimension will spawn even more Bees a bit away from you to hunt you down! Grab your Bane of Arthropod sword!
 
-- Feeding angry bees a Sugar Water Bottle has a 7% of removing the Wrath of the Hive effect, heals the bee a bit, and calms nearby bees. Feeding the bee a Honey Bottle instead has a 30% chance of removing the effect and greatly heals the fed bee. Feeding an adult bee a Honey Bucket will fully heal the bee and put it and nearby bees into love mode. Feeding the Honey Bucket to a child bee will fully heal it and have a chance of growing it into an adult bee. You can add or remove items that can be fed to bees by overriding the the_bumblezone:bee_feeding_items tags.
+- Bees can be fed Sugar Water Bottles and various honey based foods too to heal them and have a chance of giving you Protection of the Hive effect. This protection effect will remove Wrath of the Hive effect if you have it. You can add or remove items that can be fed to bees by overriding the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tags.
 
-- When feeding a Bee, you have a chance of getting Protection of the Hive effect where nearby Bees will attack anyone who attacked you!
+  - Feeding angry bees a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
+
+  - Feeding the angry bee a Honey Bottle instead has a 30% chance of granting you Protection of the Hive effect.
+  
+  - Feeding an adult bee a Honey Bucket will fully heal the bee and put it and nearby bees into love mode (along with 80% chance of granting you Protection of the Hive effect) Feeding the Honey Bucket to a child bee will fully heal it and have a chance of growing it into an adult bee. 
+
+  - Royal Jelly Bottle and Bucket also fully heals bees, grows baby bees into adults, and will always grant you Protection of the Hive effect.
+
+- When you have Protection of the Hive effect, nearby Bees will attack anyone who attacked you!
 
 - Right clicking a pollinated bee while holding Water Bottle, Sugar Water Bottle, Water Bucket, or Wet Sponge will unpollinated the bee and drops a Pile of Pollen. (Should work with modded bees too)
 
-- While holding a Bee Stinger, right clicking a bee without a stinger will put a stinger onto the bee! (Should work with modded bees too)
+- While holding a Bee Stinger item, right clicking a bee without a stinger will put a stinger onto the bee! (Should work with modded bees too)
 
 - If you are lucky, you may find vanilla bees wearing special pajamas! Special thanks to Shy for one pajama! https://www.curseforge.com/minecraft/texture-packs/shy-trans-bee
 </blockquote></details>
