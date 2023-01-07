@@ -91,7 +91,7 @@ For more info on all the blocks and what mods Bumblezone has direct support for,
 
 - If placed inside a Honey Cocoon block alongside a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles, the Honey Cocoon will randomly at some point in time turn the Empty Honeycomb Brood Block into a filled Honeycomb Brood Block with a larva and consume the bee feeding item.
 
-- Giving this block to the Bee Queen will have her return a Honeycomb Brood Block with the large inside!
+- Giving this block to the Bee Queen will have her return a Honeycomb Brood Block with the larva inside!
 </blockquote></details>
 
 <details>
