@@ -51,7 +51,7 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 
 - When mined, this block drops itself.
 
-- If a pollinated bee touches this block, this block transforms into Filled Porous Honeycomb Block with a larva and turns the bee to be unpollinated!
+- If a pollinated bee touches this block, this block transforms into Filled Porous Honeycomb Block and turns the bee to be unpollinated!
 </blockquote></details>
 
 <details>
