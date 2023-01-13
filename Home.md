@@ -38,6 +38,8 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 - Use a Silk Touch pickaxe to drop this block. Otherwise, mining it will drop a Honeycomb and a Porous Honeycomb Block.
 
 - Attaching a Comparator to this block will always output a redstone power of 1.
+
+- Hurt Bees touching this block will be healed up to 4 points of health and this block turns into a Porous Honeycomb Block.
 </blockquote></details>
 
 <details>
@@ -724,7 +726,7 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 
 - A massive passive Bee that wants to trade! Right click while holding items or drop items in front of the Queen Bee to trade. Try trading various items to see what kind of items are possible to receive based what you give! Seriously, there's a lot of possible lists of items you can get but only when you trade certain items. You can add more trades by adding json file to this folder in a datapack: \data\the_bumblezone\bz_bee_queen_trades
 
-- The Bee Queen will also pick one item that's tradeable with it and tell any player very close by that the Queen wants that item over the next 20 minutes (This is a Super Trade system). If the player trades that item with the queen, they get 3 times the reward and xp! They can do this up to 24 times before the Queen is satisfied and the Super Trade is depleted until the 20 minutes runs out. Then the Queen picks a new item for Super Trading! (You can still trade other items with the queen for normal amount of rewards at any time)
+- The Bee Queen will also pick one item that's tradeable with it and tell any player very close by that the Queen wants that item over the next 20 minutes (This is a Super Trade system). If the player trades that item with the queen, they get 3 times the reward and xp! They can do this up to 24 times before the Queen is satisfied and the Super Trade is depleted until the 20 minutes runs out. Then the Queen picks a new item for Super Trading! (You can still trade other items with the queen for normal amount of rewards at any time. The translucent desired item rendering can be turned off with renderBeeQueenSuperTradeItem clientside config entry)
 
 - Upon the first successful trade, you will be given The Queen's Desires advancement path which gives a reward for each advancement completed. After completing the entire advancement path, visit the Bee Queen and right click to reset that advancement path to retry for the same rewards! It is like a replay-able quest! If you need to see your progress towards certain Queen Desire Advancements, run these commands in the chat (replace the x with whatever shows up in autocomplete): **\bumblezone_read_self_data queen_desire_xxxxxxxx**<br />&nbsp;For op players, you can use the **\bumblezone_read_data** commands to see the queen desire progress of other players if needed.
 
