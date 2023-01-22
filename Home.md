@@ -6,12 +6,28 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;Also, you will find bees are extremely protective of their honey in this dimension. If you mine vanilla's Honey Block, destroy or take honey from Honeycomb Brood Block, or you hit a bee, all bees around you will get many buffs and will become VERY angry at you because you now have the **Wrath of the Hive** effect! But by feeding bees or the Honeycomb Brood Blocks with the honey foods that you have, you might be able to calm them down. By feeding bees or that brood block, you get **Protection of the Hive** that makes bees defend you against anyone attacking you! *(You can nerf the bees in the config if you find them too strong or buff them if you want to die!)*
 
+<details>
+<summary>
+
+### **Current official download sources:**
+
+</summary><blockquote>
+
+- **[https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge)**
+
+- **[https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-fabric](https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-fabric)**
+
+- **[https://modrinth.com/mod/the-bumblezone](https://modrinth.com/mod/the-bumblezone)**
+
+- **[https://modrinth.com/mod/the-bumblezone-fabric](https://modrinth.com/mod/the-bumblezone-fabric)**
+</blockquote></details>
+&nbsp;
+
 ℹ️ $\textcolor{blue}{\textbf{\textsf{Note:}}}$ If you have severe trypophobia and the current Bumblezone textures are too much, you can enable the internal mod Anti-Trypophobia resourcepack by going into the resourcepack screen and move the resourcepack to the top of the right side to activate it.
 
 For more info on all the blocks and what mods Bumblezone has direct support for, just click on each collapsed section below to expand them!
 
 $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
-
 
 ***
 
