@@ -293,7 +293,7 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 <details>
 <summary><b>Crystalline Flower</b></summary><blockquote>
 
-- An uncommon flower made of magical honey crystals! Can only be placed on Glistering Honey Crystals. Spawns only in the Hanging Garden structure or in the Overgrown Flower structure.
+- An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag as of latest 1.19.2 update (1.19.3 update with this tag soon): [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.2-Forge/src/main/resources/data/the_bumblezone/tags/blocks/crystalline_flower/can_be_placed_on.json).
 
 - Right click it to open up a GUI where you can grow the plant by giving it you XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes 1453 xp to reach max tier (roughly 30 player xp levels)
 
@@ -1078,6 +1078,8 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 ### MUSIC
 
 </summary><blockquote>
+
+All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to allow better mod compat.
 
 **Honey Bee by Rat Faced Boy (also goes by AcidBurp and Gerald Tenderfly)**
 - The music will play occasionally in the dimension. It's pretty cool! You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor structure might have it too! But if you want to download the song, be sure to buy it from BandCamp here to support the musician! [https://acidburp.bandcamp.com/track/honey-bee](https://acidburp.bandcamp.com/track/honey-bee)
