@@ -1231,189 +1231,193 @@ All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to all
 
   - Throwing Pollen Puff at many of Pokecube's flower/plant Pokemon now spawn flowers or plants nearby at times! Experiment to see what Pokemon spawns what! Full list of mobs and plants can be found here: [https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json](https://github.com/TelepathicGrunt/Bumblezone/blob/latest-released-Forge/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json)
 
+- **Bovines and Buttercups** - [https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups](https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups)
+
+  - Moobloom mob → Spawn a flower nearby based on the Moobloom type!
+
 - **Buzzier Bees** - [https://www.curseforge.com/minecraft/mc-mods/buzzier-bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees)
 
-  - Moobloom mob &rarr; Buttercup flower
+  - Moobloom mob → Buttercup flower
 
 - **Friends and Foes** - [**https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge**](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge)
 
-  - Moobloom mob &rarr; Spawn a flower nearby based on the Moobloom type! (Adult Moobloom only)
+  - Moobloom mob → Spawn a flower nearby based on the Moobloom type! (Adult Moobloom only)
 
-  - Glare mob &rarr; Moss Carpet
+  - Glare mob → Moss Carpet
 
 - **Earth Mobs** - [https://www.curseforge.com/minecraft/mc-mods/earth-mobs](https://www.curseforge.com/minecraft/mc-mods/earth-mobs)
 
-  - Moolip mob &rarr; Pink Tulip flower
+  - Moolip mob → Pink Tulip flower
 
-  - Moobloom mob &rarr; Buttercup flower
+  - Moobloom mob → Buttercup flower
 
-  - Cluck Shroom mob &rarr; Red Mushroom
+  - Cluck Shroom mob → Red Mushroom
 
-  - Muddy Pig mob &rarr; Pink, Red, Orange, or White Tulips flowers
+  - Muddy Pig mob → Pink, Red, Orange, or White Tulips flowers
 
-  - Melon Golem mob &rarr; Spawns Melon Stem plant on nearby Farmland/valid blocks if Melon Golem has Melon still on its head
+  - Melon Golem mob → Spawns Melon Stem plant on nearby Farmland/valid blocks if Melon Golem has Melon still on its head
 
 - **More Babies** - [https://www.curseforge.com/minecraft/mc-mods/more-babies](https://www.curseforge.com/minecraft/mc-mods/more-babies)
 
-  - Snow Golem mob &rarr; Spawns Pumpkin Stem plant on nearby Farmland/valid blocks if Snow Golem has Pumpkin still on its head
+  - Snow Golem mob → Spawns Pumpkin Stem plant on nearby Farmland/valid blocks if Snow Golem has Pumpkin still on its head
 
 - **Melon Golem** - [https://www.curseforge.com/minecraft/mc-mods/melon-golem](https://www.curseforge.com/minecraft/mc-mods/melon-golem)
 
-  - Melon Golem mob &rarr; Spawns Melon Stem plant on nearby Farmland/valid blocks
+  - Melon Golem mob → Spawns Melon Stem plant on nearby Farmland/valid blocks
 
 - **Extra Golems** - [https://www.curseforge.com/minecraft/mc-mods/extra-golems](https://www.curseforge.com/minecraft/mc-mods/extra-golems)
 
-  - Mushroom Golems mob &rarr; Spawn Red or Brown Mushrooms based on golem's texture
+  - Mushroom Golems mob → Spawn Red or Brown Mushrooms based on golem's texture
 
-  - Log Golems mob &rarr; Spawn vanilla Saplings based on golem's texture
+  - Log Golems mob → Spawn vanilla Saplings based on golem's texture
 
-  - Leaves Golems mob &rarr; Oak Saplings plant
+  - Leaves Golems mob → Oak Saplings plant
 
-  - (Crimson/Warped) Stem Golems mob &rarr; Spawns Crimson or Warped Fungus based on golem's texture
+  - (Crimson/Warped) Stem Golems mob → Spawns Crimson or Warped Fungus based on golem's texture
 
-  - Nether Wart Golems mob &rarr; Crimson Roots or Nether Wart
+  - Nether Wart Golems mob → Crimson Roots or Nether Wart
 
-  - Warped Wart Golems mob &rarr; Warped Roots or Nether Sprouts
+  - Warped Wart Golems mob → Warped Roots or Nether Sprouts
 
-  - Moss Golems mob &rarr; Spawn Red or Brown Mushrooms based on golem's texture
+  - Moss Golems mob → Spawn Red or Brown Mushrooms based on golem's texture
 
-  - Hay Golems mob &rarr; Wheat plant on nearby Farmland/valid blocks
+  - Hay Golems mob → Wheat plant on nearby Farmland/valid blocks
 
-  - Melon Golems mob &rarr; Melon Stem plant on nearby Farmland/valid blocks
+  - Melon Golems mob → Melon Stem plant on nearby Farmland/valid blocks
 
 - **Just Enough Golems** - [https://www.curseforge.com/minecraft/mc-mods/just-enough-golems](https://www.curseforge.com/minecraft/mc-mods/just-enough-golems)
 
-  - Plant Golem mob &rarr; Moss Carpet or Oak Saplings plant
+  - Plant Golem mob → Moss Carpet or Oak Saplings plant
 
 - **It Takes a Pillage** - [https://www.curseforge.com/minecraft/mc-mods/it-takes-a-pillage](https://www.curseforge.com/minecraft/mc-mods/it-takes-a-pillage)
 
-  - Clay Golem mob &rarr; Vine plant on nearby walls
+  - Clay Golem mob → Vine plant on nearby walls
 
 - **Creeper Overhaul** - [https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul](https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul)
 
-  - Jungle Creeper mob &rarr; Poppy, Dandelion, or Grass plant
+  - Jungle Creeper mob → Poppy, Dandelion, or Grass plant
 
-  - Bamboo Creeper mob &rarr; Bamboo Sapling plant
+  - Bamboo Creeper mob → Bamboo Sapling plant
 
-  - Spruce Creeper mob &rarr; Brown Mushroom
+  - Spruce Creeper mob → Brown Mushroom
 
-  - Dark Oak Creeper mob &rarr; Brown Mushroom, Red Mushroom, or Vine plant (Vine on nearby walls)
+  - Dark Oak Creeper mob → Brown Mushroom, Red Mushroom, or Vine plant (Vine on nearby walls)
 
-  - Swamp Creeper mob &rarr; Lily Pad plant on nearby water
+  - Swamp Creeper mob → Lily Pad plant on nearby water
 
-  - Mushroom Creeper mob &rarr; Red Mushroom
+  - Mushroom Creeper mob → Red Mushroom
 
-  - Hills Creeper mob &rarr; Grass plant
+  - Hills Creeper mob → Grass plant
 
-  - Badlands Creeper mob &rarr; Tiny Cactus plant
+  - Badlands Creeper mob → Tiny Cactus plant
 
-  - Desert Creeper mob &rarr; Tiny Cactus plant
+  - Desert Creeper mob → Tiny Cactus plant
 
 - **Infernal Expansion** - [https://www.curseforge.com/minecraft/mc-mods/infernal-expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion)
 
-  - Shroomloin mob &rarr; Spawn certain mushrooms nearby based on the Shroomloin's type! Pizza Shroomloin spawns nothing though lol.
+  - Shroomloin mob → Spawn certain mushrooms nearby based on the Shroomloin's type! Pizza Shroomloin spawns nothing though lol.
 
 - **Shroom Dealers** - [https://www.curseforge.com/minecraft/mc-mods/shroom-dealers](https://www.curseforge.com/minecraft/mc-mods/shroom-dealers)
 
-  - Toodstool Dealer mob &rarr; Red Mushroom
+  - Toodstool Dealer mob → Red Mushroom
 
-  - Champignon Dealer mob &rarr; Brown Mushroom
+  - Champignon Dealer mob → Brown Mushroom
 
-  - Bay Bolete Dealer mob &rarr; Brown Mushroom
+  - Bay Bolete Dealer mob → Brown Mushroom
 
 - **Stalwart Dungeons** - [https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons](https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons)
 
-  - Nether Keeper mob &rarr; Nether Wart plant
+  - Nether Keeper mob → Nether Wart plant
 
-  - Nether Wart Cocoon mob &rarr; Nether Wart plant
+  - Nether Wart Cocoon mob → Nether Wart plant
 
 - **Ars Nouveau** - [https://www.curseforge.com/minecraft/mc-mods/ars-nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau)
 
-  - Blazing Weald Walker mob &rarr; Blazing Archwood Sapling
+  - Blazing Weald Walker mob → Blazing Archwood Sapling
 
-  - Florishing Weald Walker mob &rarr; Florishing Archwood Sapling
+  - Florishing Weald Walker mob → Florishing Archwood Sapling
 
-  - Cascading Weald Walker mob &rarr; Cascading Archwood Sapling
+  - Cascading Weald Walker mob → Cascading Archwood Sapling
 
-  - Vexing Weald Walker mob &rarr; Vexing Archwood Sapling
+  - Vexing Weald Walker mob → Vexing Archwood Sapling
 
 - **Ars Elemental** - [https://www.curseforge.com/minecraft/mc-mods/ars-elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental)
 
-  - Flashing Weald Walker mob &rarr; Flashing Archwood Sapling
+  - Flashing Weald Walker mob → Flashing Archwood Sapling
 
 - **Blue Skies** - [https://www.curseforge.com/minecraft/mc-mods/blue-skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies)
 
-  - Shrumpty mob &rarr; Snowcap Pinhead mushroom
+  - Shrumpty mob → Snowcap Pinhead mushroom
 
 - **Creatures and Beasts** - [https://www.curseforge.com/minecraft/mc-mods/creatures-and-beasts](https://www.curseforge.com/minecraft/mc-mods/creatures-and-beasts)
 
-  - Lilytad mob &rarr; Lily Pad plant on nearby water
+  - Lilytad mob → Lily Pad plant on nearby water
 
-  - Minipad mob &rarr; Lily Pad plant on nearby water
+  - Minipad mob → Lily Pad plant on nearby water
 
-  - Cactem mob &rarr; Cactus plant
+  - Cactem mob → Cactus plant
 
-  - Sporelings mob &rarr; Spawns a Red Mushroom or Brown Mushroom nearby based on the Sporelings's type
+  - Sporelings mob → Spawns a Red Mushroom or Brown Mushroom nearby based on the Sporelings's type
 
 - **The Twilight Forest** - [https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 
-  - Minoshroom mob &rarr; Red Mushroom
+  - Minoshroom mob → Red Mushroom
 
-  - Skeleton Druid mob &rarr; Moss Carpet
+  - Skeleton Druid mob → Moss Carpet
 
 - **Alchemist's Garden [Forge]** - [https://www.curseforge.com/minecraft/mc-mods/alchemists-garden](https://www.curseforge.com/minecraft/mc-mods/alchemists-garden)
 
-  - Red Shroom mob &rarr; Red Mushroom
+  - Red Shroom mob → Red Mushroom
 
-  - Brown Shroom mob &rarr; Brown Mushroom
+  - Brown Shroom mob → Brown Mushroom
 
-  - Alpha Shroom mob &rarr; Red and Brown Mushroom
+  - Alpha Shroom mob → Red and Brown Mushroom
 
 - **Biome Makeover** - [https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge](https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge)
 
-  - Mushroom Trader mob &rarr; Green Glowshroom mushroom
+  - Mushroom Trader mob → Green Glowshroom mushroom
 
-  - Blightbat mob &rarr; Purple Glowshroom mushroom
+  - Blightbat mob → Purple Glowshroom mushroom
 
-  - Decayed mob &rarr; Vine plant on nearby walls
+  - Decayed mob → Vine plant on nearby walls
 
 - **Alex's Mobs** - [https://www.curseforge.com/minecraft/mc-mods/alexs-mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
 
-  - Flutter mob &rarr; Azalea, Flowering Azalea, or Spore Blossom plant nearby (Spore Blossom on nearby low ceilings)
+  - Flutter mob → Azalea, Flowering Azalea, or Spore Blossom plant nearby (Spore Blossom on nearby low ceilings)
 
-  - Bunfungus mob &rarr; Red Mushroom
+  - Bunfungus mob → Red Mushroom
 
 - **Dungeon's Content** - [https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content](https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content)
 
-  - Jungle Abomination mob &rarr; Blossom, Vine, Large Jungle Plant, and Pink Jungle Plant
+  - Jungle Abomination mob → Blossom, Vine, Large Jungle Plant, and Pink Jungle Plant
 
-  - Mini Jungle Abomination mob &rarr; Oak Sapling and Allium flower
+  - Mini Jungle Abomination mob → Oak Sapling and Allium flower
 
-  - Leaper mob &rarr; Blossom, Vine, Moss Carpet, Large Jungle Plant, and Pink Jungle Plant
+  - Leaper mob → Blossom, Vine, Moss Carpet, Large Jungle Plant, and Pink Jungle Plant
 
-  - Quick Growing Vine mob &rarr; Vine plant on nearby walls
+  - Quick Growing Vine mob → Vine plant on nearby walls
 
-  - Poison Quill Vine mob &rarr; Blossom, Vine, Moss Carpet, Large Jungle Plant, and Pink Jungle Plant
+  - Poison Quill Vine mob → Blossom, Vine, Moss Carpet, Large Jungle Plant, and Pink Jungle Plant
 
-  - Whisperer mob &rarr; Vine and Allium flower
+  - Whisperer mob → Vine and Allium flower
 
-  - Jungle Zombie mob &rarr; Vine plant on nearby walls
+  - Jungle Zombie mob → Vine plant on nearby walls
 
 - **Rotten Creatures** - [https://www.curseforge.com/minecraft/mc-mods/rotten-creatures](https://www.curseforge.com/minecraft/mc-mods/rotten-creatures)
 
-  - Swampy mob &rarr; Vine plant on nearby walls
+  - Swampy mob → Vine plant on nearby walls
 
 - **Cave Enhancements** - [https://www.curseforge.com/minecraft/mc-mods/cave-enhancements-forge](https://www.curseforge.com/minecraft/mc-mods/cave-enhancements-forge)
 
-  - Cruncher mob &rarr; Moss Carpet
+  - Cruncher mob → Moss Carpet
 
 - **What Did You Vote For? 2021 mob vote: Glare, Allay and Copper Golem!** - [https://www.curseforge.com/minecraft/mc-mods/what-are-you-voting-for](https://www.curseforge.com/minecraft/mc-mods/what-are-you-voting-for)
 
-  - Sniffer mob &rarr; Moss Carpet
+  - Sniffer mob → Moss Carpet
 
 - **Extended Mushrooms** - [https://www.curseforge.com/minecraft/mc-mods/extended-mushrooms](https://www.curseforge.com/minecraft/mc-mods/extended-mushrooms)
 
-  - Mushroom Sheep mob &rarr; Spawn a Red or Brown Mushrooms based on the Mushroom Sheep's type
+  - Mushroom Sheep mob → Spawn a Red or Brown Mushrooms based on the Mushroom Sheep's type
 </blockquote></details>
 
 <details>
@@ -1482,6 +1486,10 @@ All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to all
 
 <details>
 <summary><b>Plants that Pollen Puff can spawn when hitting certain modded mobs:</b></summary><blockquote>
+
+- **Bovines and Buttercups** - [https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups](https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups)
+
+  - Moobloom mob → Spawn a flower nearby based on the Moobloom type!
 
 - **Friends and Foes** - [https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt)
 
