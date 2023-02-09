@@ -413,7 +413,7 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 <details>
 <summary><b>Sugar Water Bucket</b></summary><blockquote>
 
-- Obtained by using a Bucket on Sugar Water source block or crafting Water Bucket with Sugar. Can be used to move the water around.
+- Obtained by using a Bucket on Sugar Water source block or crafting a Water Bucket with 1 Sugar. Can be used to move the water around.
 
 - Works with Dispensers too! The Dispenser can place the Sugar Water like any other buck of fluid.
 </blockquote></details>
@@ -421,7 +421,7 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 <details>
 <summary><b>Honey Bucket</b></summary><blockquote>
 
-- A sticky delicious fluid that can be crafted from 1 Empty Bucket + 4 Honey Bottles and when doing 1 Honey Bucket + 4 Glass Bottles, it can be crafted back into 4 Honey Bottles.
+- A sticky delicious fluid that can be crafted from 1 Empty Bucket + 4 Honey Bottles. Can also be reversed by crafting 1 Honey Bucket + 4 Glass Bottle together back into 4 Honey Bottles.
 
 - Can place Honey Fluid anywhere and can also be obtained by using a Empty Bucket on a Honey Fluid source block. (Works with Dispensers too)
 
@@ -453,7 +453,7 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 <details>
 <summary><b>Royal Jelly Bucket</b></summary><blockquote>
 
-- Obtained by using a Bucket on Royal Jelly Fluid source block or crafting 4 Royal Jelly Bottles together.
+- Obtained by using a Bucket on Royal Jelly Fluid source block or crafting 4 Royal Jelly Bottles together. Can also be crafted back into 4 Royal Jelly Bottles by crafting a Royal Jelly Bucket with 4 Glass Bottles.
 
 - Can be fed to bees to give extremely high and insanely long lived Beenergized effect (and also turns Beehemoths straight into Queen Behemoths).
 
