@@ -1275,6 +1275,8 @@ All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to all
 
 - **Honey Bucket** - [https://www.curseforge.com/minecraft/mc-mods/honey-bucket](https://www.curseforge.com/minecraft/mc-mods/honey-bucket)
 
+  - Moobloom mob → Spawn a Golden Bloom flower nearby
+
   - Coarse mob → Spawn a Glow Shroom nearby
 
   - Unsheared Glow Snail mob → Spawn a Glow Shroom nearby
@@ -1286,6 +1288,8 @@ All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to all
   - Unsheared Warped Snail mob → Spawn a Warped Fungus nearby
 
   - Unsheared Crimson Snail mob → Spawn a Crimson Fungus nearby
+
+  - Unsheared Sculk Snail mob → Spawn a Echoshroom nearby
 
 - **More Babies** - [https://www.curseforge.com/minecraft/mc-mods/more-babies](https://www.curseforge.com/minecraft/mc-mods/more-babies)
 
