@@ -732,7 +732,9 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 
 - These cool giant bees can be found rarely in the Bumblezone from natural mob spawning but Honey Cave Rooms structures in Pollinated Pillar biomes always has 2 Beehemoths that won't despawn.
 
-- Note: crouch right click to put the tamed Beehemoth into sitting mode (where it stays still in midair). Crouch right click a sitting Beehemoth with an empty hand to remove the saddle if it has one. Otherwise, crouch right clicking a sitting Beehemoth will make it be no longer sitting.
+- Immune to Sweet berry Bush thorn damaging/slowness just like regular Bees.
+
+- Note: Crouch right click to put the tamed Beehemoth into sitting mode (where it stays still in midair). Crouch right click a sitting Beehemoth with an empty hand to remove the saddle if it has one. Otherwise, crouch right clicking a sitting Beehemoth will make it be no longer sitting.
 
 - If you find a mod that has an item that is supposed to do a behavior on entities but does not work with Beehemoth, please let me know so I can add dedicated mod compat with that mod.
 </blockquote></details>
@@ -751,6 +753,8 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 - Cannot be pushed by entities and is calm until hit. When angered, it spawns bees over time to attack and has a very short melee attack. Guess all that honey made it too lethargic to be a menace!
 
 - Note: the first time a Bee Queen is pushed out of Bumblezone to teleport out, it will be put at 0,0 center of the Overworld at top solid block. This is where all mobs that initially spawned in Bumblezone will teleport to when exiting Bumblezone. After that, they get the normal teleporting location mechanics. 
+
+- Immune to Sweet berry Bush thorn damaging just like regular Bees.
 </blockquote></details>
 </blockquote></details>
 
