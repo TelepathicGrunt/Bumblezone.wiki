@@ -2,10 +2,6 @@
 
 ## **🐝 WHAT IS THE BUMBLEZONE? 🐝**
 
-&nbsp;&nbsp;&nbsp;&nbsp;**The Bumblezone** is a bee dimension filled with many brand new bee-related blocks! There's even quite a few structures to explore and a unique bee armor you can obtain! If you are lucky, you may find a special Throne-Locating Honey Compasses from certain structures that leads you to a **Bee Queen**! The dimension itself is modeled after the inside of beehives but with many unique twists such as pollen-filled areas or valleys of honey crystals! Check the **Bumblezone advancements tab** for how to enter dimension and what to do!
-
-&nbsp;&nbsp;&nbsp;&nbsp;Also, you will find bees are extremely protective of their honey in this dimension. If you mine vanilla's Honey Block, destroy or take honey from Honeycomb Brood Block, or you hit a bee, all bees around you will get many buffs and will become VERY angry at you because you now have the **Wrath of the Hive** effect! But by feeding bees or the Honeycomb Brood Blocks with [the honey foods](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) that you have, you might be able to calm them down. By feeding bees or that brood block, you get **Protection of the Hive** that makes bees defend you against anyone attacking you! *(You can nerf the bees in the config if you find them too strong!)*
-
 <details>
 <summary>
 
@@ -22,6 +18,10 @@
 - **[https://modrinth.com/mod/the-bumblezone-fabric](https://modrinth.com/mod/the-bumblezone-fabric)**
 </blockquote></details>
 &nbsp;
+
+&nbsp;&nbsp;&nbsp;&nbsp;**The Bumblezone** is a bee dimension filled with many brand new bee-related blocks! There's even quite a few structures to explore and a unique bee armor you can obtain! If you are lucky, you may find a special Throne-Locating Honey Compasses from certain structures that leads you to a **Bee Queen**! The dimension itself is modeled after the inside of beehives but with many unique twists such as pollen-filled areas or valleys of honey crystals! Check the **Bumblezone advancements tab** for how to enter dimension and what to do!
+
+&nbsp;&nbsp;&nbsp;&nbsp;Also, you will find bees are extremely protective of their honey in this dimension. If you mine vanilla's Honey Block, destroy or take honey from Honeycomb Brood Block, or you hit a bee, all bees around you will get many buffs and will become VERY angry at you because you now have the **Wrath of the Hive** effect! But by feeding bees or the Honeycomb Brood Blocks with [the honey foods](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) that you have, you might be able to calm them down. By feeding bees or that brood block, you get **Protection of the Hive** that makes bees defend you against anyone attacking you! *(You can nerf the bees in the config if you find them too strong!)*
 
 ℹ️ $\textcolor{blue}{\textbf{\textsf{Note:}}}$ If you have severe trypophobia and the current Bumblezone textures are too much, you can enable the internal mod Anti-Trypophobia resourcepack by going into the resourcepack screen and move the resourcepack to the top of the right side to activate it.
 
