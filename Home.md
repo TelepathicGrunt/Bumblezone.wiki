@@ -1385,6 +1385,10 @@ All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to all
 
   - Flashing Weald Walker mob → Flashing Archwood Sapling
 
+- **From Spores** - [https://www.curseforge.com/minecraft/mc-mods/from-spores](https://www.curseforge.com/minecraft/mc-mods/from-spores)
+
+  - Craver → Warped Fungus
+
 - **Blue Skies** - [https://www.curseforge.com/minecraft/mc-mods/blue-skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies)
 
   - Shrumpty mob → Snowcap Pinhead mushroom
