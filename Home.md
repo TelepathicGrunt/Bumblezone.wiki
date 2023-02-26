@@ -1605,6 +1605,8 @@ All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to all
 
 - [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)'s Enderian ability to throw Ender Pearls at Beehive/Bee Nest block or tagged entity
 
+- [Staff of Traveling](https://www.curseforge.com/minecraft/mc-mods/staff-of-traveling)'s Travel Staff when crouched right clicked on Beehive/Bee Nest. Same with their Teleportation enchantment on any tool. Also requires crouch right click.
+
 - [Xtra Arrows](https://www.curseforge.com/minecraft/mc-mods/xtra-arrows)'s Ender Arrow variants when shot at Beehive/Bee Nest block or tagged entity
 
 - [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)'s Ender Bow but only when it shoots another entity tagged for allowing teleportation into Bumblezone such as Llamarama's Bumble Llama or Dreamland Biomes's Bumble Beast
