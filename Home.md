@@ -1276,6 +1276,8 @@ All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to all
 
 - [Dreamland Biomes](https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes)'s Bumble Beast when its top half is hit with a tagged projectile will teleport the thrower!
 
+- [Dungeons Gear](https://www.curseforge.com/minecraft/mc-mods/dungeons-gear)'s Beehive Armor and Bee Nest Armor when worn by an entity will teleport anyone that throws a tagged projectile at the armor wearer. (Also works with Armor Stands)
+
 - [Dungeon's Content](https://www.curseforge.com/minecraft/mc-mods/mcda)'s Bee Armor when worn by an entity will teleport anyone that throws a tagged projectile at the armor wearer. (Also works with Armor Stands) And throwing an tagged projectile at a Bee Hive mob will teleport players to Bumblezone dimension! 
 
 - [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)'s Bee Helmet when worn by an entity will teleport anyone that throws a tagged projectile at the top half of the armor wearer. (Also works with Armor Stands) And throwing an tagged projectile at a Bee Hive mob will teleport players to Bumblezone dimension! 
