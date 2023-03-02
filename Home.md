@@ -515,7 +515,7 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 
 - A common gift from the Queen Bee! But can also be found uncommonly in some Honey Cocoons in Bumblezone.
 
-- Can be used as low-damage ammo for Bows and Crossbows. When fired, it has a chance of inflicting poison, weakness, slowness, or paralysis effects on non-undead mobs. Poison is inflicted first. If it hits mob with poison, it has chance of inflicting weakness. And chance of slowness if mob has weakness. And finally, chance of paralysis if the mob still has slowness. Basically the effects stack up but only if the mob has the previous effects still active. So fire quickly!
+- Can be used as low-damage ammo for Bows, Crossbows, or any modded weapon that takes `minecraft:arrows` tagged items. When fired, it has a chance of inflicting poison, weakness, slowness, or paralysis effects on non-undead mobs. Poison is inflicted first. If it hits mob with poison, it has chance of inflicting weakness. And chance of slowness if mob has weakness. And finally, chance of paralysis if the mob still has slowness. Basically the effects stack up but only if the mob has the previous effects still active. So fire quickly!
 
 - Can be right clicked on stinger-less bees to put a stinger back onto them.
 
