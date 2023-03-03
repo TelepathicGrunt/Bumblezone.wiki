@@ -3,6 +3,8 @@
 <details>
 <summary><b>Sugar Water Bottle</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222827810-a8b173e2-5d53-4d8d-bba3-305e4dc03b0d.png" width="200" />
+
 - Obtainable by using a Glass Bottle on a Sugar Water source block.
 
 - Drinking this will give you half a bar of hunger and the Haste 1 effect for a short period of time. Sugar rush!
@@ -17,6 +19,8 @@
 <details>
 <summary><b>Sugar Water Bucket</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222827946-aa8abf0f-d1a4-439d-b42f-4d96a3b5d185.png" width="200" />
+
 - Obtained by using a Bucket on Sugar Water source block or crafting a Water Bucket with 1 Sugar. Can be used to move the water around.
 
 - Works with Dispensers too! The Dispenser can place the Sugar Water like any other buck of fluid.
@@ -24,6 +28,8 @@
 
 <details>
 <summary><b>Honey Bucket</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222828002-5e82d487-1308-4610-aca4-77185b231cf1.png" width="200" />
 
 - A sticky delicious fluid that can be crafted from 1 Empty Bucket + 4 Honey Bottles. Can also be reversed by crafting 1 Honey Bucket + 4 Glass Bottle together back into 4 Honey Bottles.
 
@@ -43,6 +49,8 @@
 <details>
 <summary><b>Royal Jelly Bottle</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222828067-16b499fa-3d17-4173-a304-fc4f26f82c80.png" width="200" />
+
 - Obtainable by completing The Queen's Desire advancements you get from the Bee Queen.
 
 - Drinking this item will restore huge amounts of Hunger and gives Speed Boost 2, Jump Boost 4, Slow Falling 1, and Beenergized 2!
@@ -57,6 +65,8 @@
 <details>
 <summary><b>Royal Jelly Bucket</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222828112-94069f87-b816-46de-b8cb-01b5555952f2.png" width="200" />
+
 - Obtained by using a Bucket on Royal Jelly Fluid source block or crafting 4 Royal Jelly Bottles together. Can also be crafted back into 4 Royal Jelly Bottles by crafting a Royal Jelly Bucket with 4 Glass Bottles.
 
 - Can be fed to bees to give extremely high and insanely long lived Beenergized effect (and also turns Beehemoths straight into Queen Behemoths).
@@ -68,6 +78,8 @@
 
 <details>
 <summary><b>Pollen Puff</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222828236-eebde328-491f-4514-8e01-964f82c515c4.png" width="200" />
 
 - A ball of pollen that can be thrown like a snowball but will not deal any damage or pushback. (Dispensers can fire the Pollen Puff too)
 
@@ -89,6 +101,8 @@
 <details>
 <summary><b>Bee Bread</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222828281-b897c197-c5ae-423b-aa04-8dfda24e4dbb.png" width="200" />
+
 - A gross-looking food item that is a pellet of fermented pollen and honey mixed together. When consumed, it gives a lot of nutrition, Beenergized effect for 5 minutes, and a few seconds of Nausea.
 
 - If fed to Bees or Beehemoth, it gives 5 minutes of Beenergized effect to the bee along with healing the bee a bit. You can keep feeding the bee to stack up the Beenergized effect to level 3. This special effect makes the bee move even faster so higher level means more speed!
@@ -98,6 +112,8 @@
 
 <details>
 <summary><b>Honey Crystal Shards</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222829004-61c5522a-f39d-49f4-8364-5f9eb540f999.png" width="200" />
 
 - Obtained by mining or breaking Honey Crystal blocks or Glistering Honey Crystal blocks without Silk Touch. Enchanting books with Crystalline Flower will also drop Honey Crystal Shards as a side reward.
 
@@ -113,6 +129,8 @@
 <details>
 <summary><b>Bee Stinger</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222829052-b0310689-0677-43cf-8968-ef124579a704.png" width="200" />
+
 - A common gift from the Queen Bee! But can also be found uncommonly in some Honey Cocoons in Bumblezone.
 
 - Can be used as low-damage ammo for Bows, Crossbows, or any modded weapon that takes `minecraft:arrows` tagged items. When fired, it has a chance of inflicting poison, weakness, slowness, or paralysis effects on non-undead mobs. Poison is inflicted first. If it hits mob with poison, it has chance of inflicting weakness. And chance of slowness if mob has weakness. And finally, chance of paralysis if the mob still has slowness. Basically the effects stack up but only if the mob has the previous effects still active. So fire quickly!
@@ -124,6 +142,8 @@
 
 <details>
 <summary><b>Honey Crystal Shield</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222829742-3c20562d-4653-4928-9baf-d4d277b7c568.png" width="350" />
 
 - A shield that starts off super weak but becomes much stronger the more you repair it to the point it has about double the durability of vanilla's Shield! But beware, trying to block fire damage and explosive damage with the shield will destroy the shield very quickly! Yes, Fireballs and Fireworks will also greatly damage the shield so be careful!
 
@@ -141,6 +161,8 @@
 <details>
 <summary><b>Stinger Spear</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222829976-8db08b10-929c-42a1-bf35-caa908085983.png" width="350" />
+
 - They are rare throwable weapons found in Cell Maze structure or rarely in any Honey Cocoon block in various Bumblezone dungeons and structures.
 
 - Can be crafted from 1 Bee Stinger and 2 Sticks in a line in any direction in Crafting Table
@@ -154,6 +176,8 @@
 
 <details>
 <summary><b>Stingless Bee Helmet</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222830256-35ae48d5-06ec-46f3-bf19-b1b03efd106b.png" width="350" />
 
 - Found in Cell Maze structure and comes in 2 variants.
 
@@ -175,6 +199,8 @@
 <details>
 <summary><b>Bumble Bee Chestplate</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222831343-8e1404d8-a09e-45af-a3a9-1afda4776d86.png" width="350" />
+
 - Found in Cell Maze structure and comes in 4 variants (2 default and 2 trans themed).
 
 - This clothing lets you be able to fly for a short period of time by holding the jump button anytime after jumping!
@@ -192,6 +218,8 @@
 
 <details>
 <summary><b>Honey Bee Leggings</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222830801-764125b6-1dbf-4e64-a2ae-ee3a7353e9f2.png" width="350" />
 
 - Found in Cell Maze structure and comes in 2 variants.
 
@@ -211,6 +239,8 @@
 <details>
 <summary><b>Carpenter Bee Boots</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222831011-cd7eef3a-191b-4bfe-8644-dcd42ddada4f.png" width="350" />
+
 - Found in Cell Maze structure and comes in 2 variants.
 
 - These boots will automine many kinds of wood, beehive, honeycomb blocks that you are standing on when you look down and hold crouch while standing in center of the block! (What blocks the boots can mine is controlled by the [the_bumblezone:carpenter_bee_boots/mineables](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/carpenter_bee_boots/mineables.json) block tag)
@@ -229,6 +259,8 @@
 <details>
 <summary><b>Honey Compass</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222829229-3d6148dc-4bc3-49c1-a9fd-f50bb86aaae3.png" width="200" />
+
 - A neat compass that when right clicked on beehives/bee nests, it will keep track of the block's position! When you right click the air in Bumblezone dimension, it will point to the closest Cell maze structure.
 
 - Can be switched between block tracking mode and structure tracking mode by doing the right click action for the other mode. (If the compass has enchantment glint look, the compass is "locked" and cannot switch modes nor locate any other structure)
@@ -244,6 +276,8 @@
 
 <details>
 <summary><b>Bee Cannon</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222831343-8e1404d8-a09e-45af-a3a9-1afda4776d86.png" width="350" />
 
 - This cannon lets you store bees you right click into the item up to 3 bees! If you hold right button and then release, you fire the bees! Any non-bee mob you are looking at will be attacked by the bees!
 
@@ -268,6 +302,8 @@
 
 <details>
 <summary><b>Essence of the Bees</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222829434-6ba2ee04-785a-4f9b-a012-277c36461467.png" width="200" />
 
 - An end game item to get for Bumblezone! Obtained by completing The Queen's Desire advancement tree from the Bee Queen. When consumed, you get the following bonus permanently (can be changed with keepEssenceOfTheBeesOnRespawning config option):
 
