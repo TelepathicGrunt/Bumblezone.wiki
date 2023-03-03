@@ -3,6 +3,8 @@
 <details>
 <summary><b>Filled Porous Honeycomb Block</b></summary><blockquote>
 
+![image](https://user-images.githubusercontent.com/40846040/222809911-ecbd771f-9e9f-4f53-bda5-22975d3d6238.png)
+
 - Use Glass Bottle on this block to obtain a Honey Bottle and turn this block into a Porous Honeycomb Block. However, you will get a Wrath of the Hive effect if you do this. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into a regular Porous Honeycomb Block.
 
 - You walk 10% slower on this block but barely noticable.
