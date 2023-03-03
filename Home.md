@@ -25,9 +25,9 @@
 
 &nbsp;
 
-ℹ️ $\textcolor{blue}{\textbf{\textsf{Note:}}}$ If you have severe trypophobia and the current Bumblezone textures are too much, you can enable the internal mod Anti-Trypophobia resourcepack by going into the resourcepack screen and move the resourcepack to the top of the right side to activate it.
+ℹ️ **Note:** If you have severe trypophobia and the current Bumblezone textures are too much, you can enable the internal mod Anti-Trypophobia resourcepack by going into the resourcepack screen and move the resourcepack to the top of the right side to activate it.
 
-$\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
+**You may ship this mod in a modpack!**
 
 ***
 
