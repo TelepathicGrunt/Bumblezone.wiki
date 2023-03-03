@@ -1,8 +1,16 @@
 # Entering and exiting Bumblezone dimension! 🟠🏃‍♀️🔵
 
-- The Bumblezone dimension is entered by throwing Enderpearl at a Bee Hive/Beenest or by being squished into a Bee Hive/Beenest by a piston. Any vehicle or mount you are riding will also be teleported with you to the dimension! There are lots of options to configure this behavior in the config files including requiring a specific block under the Beehives/Bee Nests to work. 
+- The Bumblezone dimension is entered by throwing Enderpearl at a Bee Hive/Beenest or by being squished into a Bee Hive/Beenest by a Piston. Any vehicle or mount you are riding when Piston-pushed into a hive will also be teleported with you to the dimension! There are lots of options to configure this behavior in the config files including requiring a specific block under the Beehives/Bee Nests to work. 
 
-- You can exit the dimension by digging below y = 0 or digging above y = 255 in the dimension! Also works with any entity and you can be riding any vehicle too. You will be held at the spot safely while the game loads the destination spot out of the dimension. The mod will try to put the mob or player back in the original spot and original dimension they were at when they attempted to enter the Bumblezone dimension. If a mob that originated in Bumblezone tries to exit, they will be placed at 0,0 spot in Overworld so you can find them.
+- You can exit the dimension by digging below y = 0 or digging above y = 255 in the dimension! Also works with any entity and you can be riding any vehicle too. You will be held at the spot safely while the game loads the destination spot out of the dimension. The mod will try to put the mob or player back in the original spot and original dimension they were at when they attempted to enter the Bumblezone dimension. If a mob that originated in Bumblezone tries to exit, they will be placed at 0, 0 spot in Overworld so you can still find them.
+
+![Picture showing how to enter The Bumblezone by a player throwing an Enderpearl at a Bee Nest](https://user-images.githubusercontent.com/40846040/211060520-b5ab8526-1134-4f74-bc64-3940079228e9.jpg)
+
+- Dimension itself contains only 6 biomes: Hive Wall, Hive Pillar, Sugar Water Floor, Crystal Canyon, Pollinated Fields, and Pollinated Pillar biomes. Hive Wall Biome creates the flat walls of the dimension. Hive Pillar biome creates the large support columns that upholds the space. Sugar Water Floor takes up the rest of the space with low land and filled with Sugar Water. Crystal Canyon is a wax filled canyon filled with massibe crystals everywhere! Pollinated Fields create a flat pollen covered area around Pollinated Pillar biome.
+
+- Spawns Bees at a high rate, Beehemoths rarely, and Honey Slime uncommonly too. Will also spawn Spiders, Cave Spiders, Endermen, and Phantoms at a very low rate (with Phantoms be rarest) and regular Slime if below y = 40 in a slime chunk.
+
+- Vanilla maps can record the terrain in this dimension too! Use maps for exploration!
 
 - **Mod Compat Bonus:** Enderpearls thrown at entities/Armor Stands wearing certain mod's Bee Nest/Beehive armor or thrown at mobs that have Bee Nests in their model can also teleport you into Bumblezone dimension! There's some compat with other mod's teleporting projectiles, teleporting enchantments, and teleporting item right click behaviors so check out the Mod Compat section on the sidebar for what mod teleportation methods is known to work to send you to Bumblezone! This behavior is controlled by the following tags which you can configure to work with more mod's items or projectiles:
 
@@ -43,8 +51,3 @@
  
 [the_bumblezone:dimension_teleportation/enchant_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/enchant_special_dedicated_compat.json) - Enchantment tag
 
-- Dimension itself contains only 6 biomes: Hive Wall, Hive Pillar, Sugar Water Floor, Crystal Canyon, Pollinated Fields, and Pollinated Pillar biomes. Hive Wall Biome creates the flat walls of the dimension. Hive Pillar biome creates the large support columns that upholds the space. Sugar Water Floor takes up the rest of the space with low land and filled with Sugar Water. Crystal Canyon is a wax filled canyon filled with massibe crystals everywhere! Pollinated Fields create a flat pollen covered area around Pollinated Pillar biome.
-
-- Spawns Bees at a high rate, Beehemoths rarely, and Honey Slime uncommonly too. Will also spawn Spiders, Cave Spiders, Endermen, and Phantoms at a very low rate (with Phantoms be rarest) and regular Slime if below y = 40 in a slime chunk.
-
-- Vanilla maps can record the terrain in this dimension too! Use maps for exploration!
