@@ -3,6 +3,8 @@
 <details>
 <summary><b>Honey Slime</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222836269-6deaade7-0b20-4a6d-9ac2-8c82bd2826a6.png" width="300" />
+
 - Donated to The Bumblezone from the folks who made Buzzier Bees! Their texture and code has been ported to this mod. Thank you Bagel!
 
 - Honey Slimes will spawn throughout The Bumblezone and sometimes from Honeycomb Brood Blocks.
@@ -24,6 +26,8 @@
 
 <details>
 <summary><b>Beehemoth</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222837509-e334efaa-52eb-473f-9e5b-1bd506e8c36f.png" width="300" />
 
 - Donated to The Bumblezone from the folks who made Carrier Bees! Their texture and code has been ported to this mod. Thank you Aranaira, Alexthe666, and Nooby for allowing the new mob to have a home in The Bumblezone!
 
@@ -50,6 +54,8 @@
 
 <details>
 <summary><b>Bee Queen</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222837791-3902ae12-d4a6-4525-ba9f-4a11ad5fb452.png" width="300" />
 
 - A massive passive Bee that wants to trade! Right click while holding items or drop items in front of the Queen Bee to trade. Try trading various items to see what kind of items are possible to receive based what you give! Seriously, there's a lot of possible lists of items you can get but only when you trade certain items. You can add more trades by adding json file to this folder in a datapack: \data\the_bumblezone\bz_bee_queen_trades
 
