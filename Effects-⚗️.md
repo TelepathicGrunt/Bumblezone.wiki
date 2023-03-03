@@ -1,0 +1,65 @@
+# Status effects available ⚗️
+
+<details>
+<summary><b>Protection of the Hive</b></summary><blockquote>
+
+- Obtained when feeding bees or Honeycomb Brood Blocks with any item from [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
+
+  - Feeding bees or brood blocks a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
+
+  - Feeding bees or brood blocks a Honey Bottle instead has a 30% chance of granting you Protection of the Hive effect.
+  
+  - Feeding bees or brood blocks a Honey Bucket has a 80% chance of giving you Protection of the Hive.
+
+  - Feeding bees or brood blocks a Royal Jelly Bottle or Royal Jelly Bucket will always grant you Protection of the Hive effect.
+
+  - Other tagged bee feedable items will have a 10% chance unless they have "honey" in the name, then they have 20% chance of giving the Protection of the Hive effect.
+
+- This effect calms all angry bees at the entity that got Protection of the Hive.
+
+- If a protected entity is hit by another mob, all bees will attack the attacker.
+
+- Allows players to mine Honey Blocks and also take honey from Filled Honeycomb Blocks without triggering Wrath of the Hive effect. And prevents Cell Maze structure from inflicting Wrath of the Hive on the protected player.
+</blockquote></details>
+
+<details>
+<summary><b>Wrath of the Hive</b></summary><blockquote>
+
+- Obtained when hurting a bee, taking honey from Filled Porous Honeycomb Blocks, killing a Honeycomb Brood Block, or mining a Honey Block. Entering Cell Maze without Protection of the Hive effect will give you Wrath of the Hive effect.
+
+- Wrath of the Hive will not apply if you have Protection of the Hive when taking honey from Filled Porous Honeycomb Blocks, mining a Honey Block, or entering Cell Maze structure.
+
+- Will make all nearby bees angry at the entity and gives the bees many effects that makes them stronger and nastier!
+
+- The Bumblezone Dimension will turn red and Flight of the Bumblebee by Rimsky Korsakov will begin playing!
+
+- Nearby Honeycomb Brood Blocks will begin to have accelerated growth and spawn bees quicker!
+</blockquote></details>
+
+<details>
+<summary><b>Beenergized</b></summary><blockquote>
+
+- Obtained when consuming Bee Bread or when you have used an Essence of the Bees and then go into Royal Jelly Fluid.
+
+- Will increase the flight speed of flying mobs it is applied to.
+
+- Players with Bumble Bee Chestplate will get increased flying speed and flight duration.
+</blockquote></details>
+
+<details>
+<summary><b>Hidden</b></summary><blockquote>
+
+- The effect is given when hiding in deep Piles of Pollen blocks. It is essentially Invisibility effect with mob detection without making the mob invisible.
+
+- When the Pile of Pollen is covering up to just below the mob's eye, they get Hidden 1 which makes them not detectable by other mobs until those other mobs are hit or touched. (Or hidden mob was previously seen)
+
+- When the Pile of Pollen covers the mob's eyes, they get Hidden 2 which now also will make swarms of angry bees lose track of where the hidden mob went!
+</blockquote></details>
+
+<details>
+<summary><b>Paralyzed</b></summary><blockquote>
+
+- Obtained when hit by a weapon that has Neurotoxins Enchantment.
+
+- Sets the mob to be immobile which will usually disable the mob's AI and movements. Some mobs may still be able to resist the effect and do actions such as Witches drinking potions.
+</blockquote></details>
