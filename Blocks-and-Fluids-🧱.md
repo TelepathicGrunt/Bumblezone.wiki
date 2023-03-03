@@ -1,4 +1,4 @@
-# New blocks and fluids with lots of functionalities and uses! 🧱
+# New blocks and fluids with lots of uses! 🧱
 
 <details>
 <summary><b>Filled Porous Honeycomb Block</b></summary><blockquote>
