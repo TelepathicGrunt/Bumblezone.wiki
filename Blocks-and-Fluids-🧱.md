@@ -3,7 +3,7 @@
 <details>
 <summary><b>Filled Porous Honeycomb Block</b></summary><blockquote>
 
-![image](https://user-images.githubusercontent.com/40846040/222809911-ecbd771f-9e9f-4f53-bda5-22975d3d6238.png)
+<img src="https://user-images.githubusercontent.com/40846040/222809911-ecbd771f-9e9f-4f53-bda5-22975d3d6238.png" width="300" />
 
 - Use Glass Bottle on this block to obtain a Honey Bottle and turn this block into a Porous Honeycomb Block. However, you will get a Wrath of the Hive effect if you do this. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into a regular Porous Honeycomb Block.
 
@@ -19,6 +19,8 @@
 <details>
 <summary><b>Porous Honeycomb Block</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222810103-bb786a45-89f2-4f93-840c-84a3b586d9a2.png" width="300" />
+
 - Use a Honey Bottle on this block to turn this block into a Filled Porous Honeycomb Block.
 
 - Use a Honey Bucket on this block to turn this block and 2 neighboring Porous Honeycomb Block into Filled Porous Honeycomb Block.
@@ -30,6 +32,8 @@
 
 <details>
 <summary><b>Honeycomb Brood Block</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222810346-9f5ead2d-9b5c-4270-81ec-db6863af52ae.png" width="500" />
 
 - Watch the larva inside grow through 4 stages over time! When at the 4th stage and this block gets ticked, it will spawn a Bee only if the hole in front isn't blocked off and there is less than 10 bees within 50 blocks of the block. After the bee is spawned, the block then resets back to having a stage 1 of the larva. Sometime, a Honey Slime will spawn too with the Bee!
 
@@ -61,6 +65,8 @@
 <details>
 <summary><b>Empty Honeycomb Brood Block</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222810412-09de170b-7996-4d34-9322-bab8c4e7fa63.png" width="300" />
+
 - Does nothing by itself. Merely a decorative block unless certain other mods are on.
 
 - If a pollinated bee touches this block, this block transforms into filled Honeycomb Brood Block with a larva and turns the bee to be unpollinated!
@@ -72,6 +78,10 @@
 
 <details>
 <summary><b>Honey Cocoon</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222810571-0577a89d-c47a-4cd1-8f66-59d89a390006.png" height="200" />
+
+<img src="https://user-images.githubusercontent.com/40846040/222810647-2d98a99a-9ac9-4800-a3f0-3263207882bb.png" height="200" />
 
 - A storage block found in Cell Maze structure, Honeycomb Cave structure, and Bee Dungeons. They are often filled with loot!
 
@@ -91,6 +101,8 @@
 <details>
 <summary><b>Honey Crystal</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222811451-7256221e-1dc6-41ba-ba73-05d7cc81de01.png" width="300" />
+
 - A pretty translucent crystallized honey block that can face any direction and can only be placed on solid sides of blocks.
 
 - This block can be waterlogged but will transform any water liquid placed into it into Sugar Water instead. 
@@ -103,6 +115,8 @@
 <details>
 <summary><b>Glistering Honey Crystal</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222811604-4ecdfb42-ccb0-4b56-b7eb-2039ea8ef812.png" width="300" />
+
 - A glowing light source of crystallized honey. Great for decor or lighting! Found only in Crystal Canyon biome in Bumblezone.
 
 - Gives a high amount of Honey Crystal Shards when mined which can be increased by Fortune enchantment. Silk Touch enchantment is needed to drop this block itself.
@@ -114,6 +128,8 @@
 
 <details>
 <summary><b>Sticky Honey Residue</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222811974-4ec1d481-0a35-4e50-8bb5-c112c36f8516.png" width="400" />
 
 - A very sticky block that can be placed on multiple solid surfaces at once and is created by smelting the following in a Furnace: Honey Crystal blocks, Honey Crystal Shards items, Honey Crystal Shields, or vanilla's Honey blocks. Breaking this block will drop nothing.
 
@@ -129,6 +145,8 @@
 <details>
 <summary><b>Sticky Honey Redstone</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222812358-e2c4de19-d034-4d72-beb3-8a07fd44e58d.png" width="400" />
+
 - This block does everything Sticky Honey Residue can do and can be created by crafting 1 Sticky Honey Residue with 1 Redstone.
 
 - When an entity gets stuck on this block, this block outputs a redstone signal of 1 which is pretty useful for Redstone contraptions! (Also will give off a light level of 1 when powered)
@@ -138,6 +156,8 @@
 
 <details>
 <summary><b>Honey Web</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222812827-2fa1f218-c3db-4584-a143-edf973a11e96.png" width="400" />
 
 - Also a very sticky block that can be placed anywhere and does not need to be attached to a block! Can be crafted from 3 Sticky Honey Residues in a vertical row. Breaking this block will drop nothing.
 
@@ -153,6 +173,8 @@
 <details>
 <summary><b>Redstone Honey Web</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222814176-e630e33c-2fea-4cb2-9c4a-bc30a8f0afb9.png" width="400" />
+
 - This block does everything Honey Web can do and can be created by crafting 1 Honey Web with 1 Redstone. It can also be crafted from 3 Sticky honey Redstones in a vertical row.
 
 - When an entity gets stuck on this block, this block outputs a redstone signal of 15! (Also will give off a light level of 1 or 2 when powered depending on its power)
@@ -162,6 +184,8 @@
 
 <details>
 <summary><b>Sugar Infused Stone</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222814352-958461c7-6502-4ac0-aa75-4b296846fdc6.png" width="300" />
 
 - Can be found in some Bumblezone structure or created when Lava touches a source block Sugar Water fluid.
 
@@ -174,6 +198,8 @@
 
 <details>
 <summary><b>Sugar Infused Cobblestone</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222814419-f45d9917-96d8-47a1-b30a-0e4664e3a2da.png" width="300" />
 
 - Can be found in some Bumblezone structure or created when Lava touches a NON-source block Sugar Water fluid. (Flowing Sugar Water. Not the source block)
 
