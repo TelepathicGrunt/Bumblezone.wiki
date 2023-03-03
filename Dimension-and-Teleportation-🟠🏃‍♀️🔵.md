@@ -1,4 +1,4 @@
-# DIMENSION & TELEPORTATION 🟠🏃‍♀️🔵
+# Entering and exiting Bumblezone dimension! 🟠🏃‍♀️🔵
 
 - The Bumblezone dimension is entered by throwing Enderpearl at a Bee Hive/Beenest or by being squished into a Bee Hive/Beenest by a piston. Any vehicle or mount you are riding will also be teleported with you to the dimension! There are lots of options to configure this behavior in the config files including requiring a specific block under the Beehives/Bee Nests to work. 
 
