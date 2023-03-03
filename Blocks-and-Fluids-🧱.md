@@ -1,0 +1,349 @@
+# New blocks and fluids with lots of functionalities and uses! 🧱
+
+<details>
+<summary><b>Filled Porous Honeycomb Block</b></summary><blockquote>
+
+- Use Glass Bottle on this block to obtain a Honey Bottle and turn this block into a Porous Honeycomb Block. However, you will get a Wrath of the Hive effect if you do this. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into a regular Porous Honeycomb Block.
+
+- You walk 10% slower on this block but barely noticable.
+
+- Use a Silk Touch enchantment to drop this block. Otherwise, mining it will drop a Honeycomb and a Porous Honeycomb Block. Fortune enchantment can increase Honeycomb drops as well.
+
+- Attaching a Comparator to this block will always output a redstone power of 1.
+
+- Hurt Bees touching this block will be healed up to 4 points of health and this block turns into a Porous Honeycomb Block.
+</blockquote></details>
+
+<details>
+<summary><b>Porous Honeycomb Block</b></summary><blockquote>
+
+- Use a Honey Bottle on this block to turn this block into a Filled Porous Honeycomb Block.
+
+- Use a Honey Bucket on this block to turn this block and 2 neighboring Porous Honeycomb Block into Filled Porous Honeycomb Block.
+
+- When mined, this block drops itself.
+
+- If a pollinated bee touches this block, this block transforms into Filled Porous Honeycomb Block and turns the bee to be unpollinated!
+</blockquote></details>
+
+<details>
+<summary><b>Honeycomb Brood Block</b></summary><blockquote>
+
+- Watch the larva inside grow through 4 stages over time! When at the 4th stage and this block gets ticked, it will spawn a Bee only if the hole in front isn't blocked off and there is less than 10 bees within 50 blocks of the block. After the bee is spawned, the block then resets back to having a stage 1 of the larva. Sometime, a Honey Slime will spawn too with the Bee!
+
+- The larva grows much faster in The Bumblezone dimension but will still grow outside of it. You can speed up the larva stages by feeding it Honey Bottles which always results in growth or feed it Sugar Water Bottle which sometimes results in growth. Honey Buckets fed to this block will grow the larva to its final stage. You can use a Dispenser with Honey Bottles or Sugar Water Bottles right next to the block to automate the growing and spawning of bees with this block! The items that can be fed to this block is controlled by [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. 
+
+- Feeding this block gives a chance of getting Protection of the Hive effect! Not always but there is a chance!
+
+  - Feeding brood blocks a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
+
+  - Feeding brood blocks a Honey Bottle instead has a 30% chance of granting you Protection of the Hive effect.
+  
+  - Feeding brood blocks a Honey Bucket has a 80% chance of giving you Protection of the Hive.
+
+  - Feeding brood blocks a Royal Jelly Bottle or Royal Jelly Bucket will always grant you Protection of the Hive effect.
+
+  - Other tagged bee feedable items will have a 10% chance unless they have "honey" in the name, then they have 20% chance of giving the Protection of the Hive effect.
+
+- If you use a Glass Bottle on this block, you will get a Honey Bottle, turn this block into an Empty Honeycomb Brood Block, and you will get Wrath of the Hive effect. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into an Empty Honeycomb Brood Block.
+
+- If you are near this block and you have Wrath of the Hive, this block will grow the larva and spawn bees much, much faster! Stay away from these blocks when bees are unleashing their wrath!
+
+- When mined, this block drops Empty Honeycomb Brood Block, a Honeycomb, and sometimes a Bee Bread item. Since you killed the larva by mining this block, you get Wrath of the Hive effect as well. But if you use a Silk Touch pickaxe, you can get Honeycomb Brood Block instead without angering the bee or getting the effect. Fortune enchantment can increase Honeycomb drops as well.
+
+- When feeding the Honeycomb Brood Block and the larva grows a stage, you will get a short duration of Protection of the Hive effect where nearby Bees will attack anyone who attacked you!
+
+- Attaching a Comparator to this block will output Redstone power based on what stage the larva is in the block (1 to 4 power).
+</blockquote></details>
+
+<details>
+<summary><b>Empty Honeycomb Brood Block</b></summary><blockquote>
+
+- Does nothing by itself. Merely a decorative block unless certain other mods are on.
+
+- If a pollinated bee touches this block, this block transforms into filled Honeycomb Brood Block with a larva and turns the bee to be unpollinated!
+
+- If placed inside a Honey Cocoon block alongside a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles, the Honey Cocoon will slowly turn the Empty Honeycomb Brood Block into a Honeycomb Brood Block with a larva inside and consume the bee feeding item.
+
+- Giving this block to the Bee Queen will have her return a Honeycomb Brood Block with the larva inside!
+</blockquote></details>
+
+<details>
+<summary><b>Honey Cocoon</b></summary><blockquote>
+
+- A storage block found in Cell Maze structure, Honeycomb Cave structure, and Bee Dungeons. They are often filled with loot!
+
+- This block can turn Empty Honeycomb Brood Blocks items into Honeycomb Brood Blocks with larvas inside. This process happens slowly over time if the Empty Honeycomb Brood Block is placed inside this cocoon with a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles as well which will get consumed.
+
+- If waterlogged with water above, they will pop items out to above over time. Like the items are floating out of the block!
+
+- When broken, they drop themselves and all items unless you use Silk Touch, then they keep their items inside like Shulker Boxes do. They can be named by Anvil just like any other container item as well.
+
+- Shulker Boxes and Honey Cocoons cannot be placed into each other. Honey Cocoons cannot have other cocoons placed inside either.
+
+- Honey Cocoons can stack as an item but only when they are empty. If they contain items, they cannot be stacked similar to Shulker Boxes.
+
+- When hovering over them in inventory, a tooltip appears saying what items are inside the Honey Cocoon item!
+</blockquote></details>
+
+<details>
+<summary><b>Honey Crystal</b></summary><blockquote>
+
+- A pretty translucent crystallized honey block that can face any direction and can only be placed on solid sides of blocks.
+
+- This block can be waterlogged but will transform any water liquid placed into it into Sugar Water instead. 
+
+- Can be found underwater or in caves in The Bumblezone dimension. This is a non-renewable resource so treasure them! They are most common in Hive Wall biome and lest common in Sugar Water biome.
+
+- When mined, this block drops Honey Crystal Shards (works with Fortune enchantment to increase drops). If you mine with Silk Touch, this block drops itself instead.
+</blockquote></details>
+
+<details>
+<summary><b>Glistering Honey Crystal</b></summary><blockquote>
+
+- A glowing light source of crystallized honey. Great for decor or lighting! Found only in Crystal Canyon biome in Bumblezone.
+
+- Gives a high amount of Honey Crystal Shards when mined which can be increased by Fortune enchantment. Silk Touch enchantment is needed to drop this block itself.
+
+- Can be smelted into a ton of Sticky Honey Residue in a Furnance. Also transform neighboring water source blocks into sugar water.
+
+- If combined with an Awkward Potion in a Brewing Stand, it will create a Potion of Luck! The most common benefit of Luck status is it may improve the loot drops of certain datapack/modded loot tables.
+</blockquote></details>
+
+<details>
+<summary><b>Sticky Honey Residue</b></summary><blockquote>
+
+- A very sticky block that can be placed on multiple solid surfaces at once and is created by smelting the following in a Furnace: Honey Crystal blocks, Honey Crystal Shards items, Honey Crystal Shields, or vanilla's Honey blocks. Breaking this block will drop nothing.
+
+- When any entity touches this block, they move extremely lowly. This block can also be climbed if it is on a wall.
+
+- You can quickly delete this block by right clicking it with water bucket, sugar water bottle, bottle of water, or a wet sponge in your hand as if you are washing away the stickiness.
+
+- Flowing fluids and pushing pistons will break this block as well.
+
+- Spawns as patches on surfaces in the Bumblezone dimension.
+</blockquote></details>
+
+<details>
+<summary><b>Sticky Honey Redstone</b></summary><blockquote>
+
+- This block does everything Sticky Honey Residue can do and can be created by crafting 1 Sticky Honey Residue with 1 Redstone.
+
+- When an entity gets stuck on this block, this block outputs a redstone signal of 1 which is pretty useful for Redstone contraptions! (Also will give off a light level of 1 when powered)
+
+- When activated, this block will power whatever block it is attached to and also power through that block as well like turning off a Redstone Torch on the other side. If Sticky Honey Residue is attached to the floor, it will power any adjacent blocks attached to it as well such as Redstone dust on the floor.
+</blockquote></details>
+
+<details>
+<summary><b>Honey Web</b></summary><blockquote>
+
+- Also a very sticky block that can be placed anywhere and does not need to be attached to a block! Can be crafted from 3 Sticky Honey Residues in a vertical row. Breaking this block will drop nothing.
+
+- When any entity touches this block, they move extremely lowly. Bees can fly through without slowness. This block can also be climbed if it is on a wall.
+
+- You can quickly delete this block by right clicking it with water bucket, sugar water bottle, bottle of water, or a wet sponge in your hand as if you are washing away the stickiness.
+
+- Flowing fluids and pushing pistons will break this block as well.
+
+- Spawns as large blocking walls in the caves of the Bumblezone dimension.
+</blockquote></details>
+
+<details>
+<summary><b>Redstone Honey Web</b></summary><blockquote>
+
+- This block does everything Honey Web can do and can be created by crafting 1 Honey Web with 1 Redstone. It can also be crafted from 3 Sticky honey Redstones in a vertical row.
+
+- When an entity gets stuck on this block, this block outputs a redstone signal of 15! (Also will give off a light level of 1 or 2 when powered depending on its power)
+
+- When activated, this block will power whatever block it is attached to and spread the power to neighboring attached Redstone Honey Webs as well like it is Redstone Dust. The catch is, this block cannot receive Redstone power from any block except for other Redstone Honey Webs. So it can give off and spread power to neighboring Redstone receiving blocks but it cannot be used as a full replacement for Redstone Dust.
+</blockquote></details>
+
+<details>
+<summary><b>Sugar Infused Stone</b></summary><blockquote>
+
+- Can be found in some Bumblezone structure or created when Lava touches a source block Sugar Water fluid.
+
+- If placed in a Furnace, the sugar can be quickly burned off for some quick cheap XP.
+
+- If you are playing v6.2.10 or newer Bumblezone, mining this block will drop itself. If you are using an older version of Bumblezone, you need to use Silk Touch to make this block drop itself. Otherwise, this block drops Sugar and Cobblestone in older Bumblezone.
+
+- This is an ingredient needed to craft or repair Bee Cannon item.
+</blockquote></details>
+
+<details>
+<summary><b>Sugar Infused Cobblestone</b></summary><blockquote>
+
+- Can be found in some Bumblezone structure or created when Lava touches a NON-source block Sugar Water fluid. (Flowing Sugar Water. Not the source block)
+
+- If placed in a Furnace, the sugar can be quickly burned off for some quick cheap XP.
+
+- If you are playing v6.2.10 or newer Bumblezone, mining this block will drop itself. If you are using an older version of Bumblezone, you need to use Silk Touch to make this block drop itself. Otherwise, this block drops Sugar and Cobblestone in older Bumblezone.
+
+- This is an ingredient needed to craft or repair Bee Cannon item.
+</blockquote></details>
+
+<details>
+<summary><b>Beehive Beeswax</b></summary><blockquote>
+
+- Merely a decorative block that can be found forming the ceiling and floor boundaries of The Bumblezone Dimension.
+
+- Can be used to craft Bee Nests Blocks by placing 8 Beehive Beeswax blocks in a circle with a Honeycomb in the center at a Crafting Table! The crafting shape is the following with **B** being Beehive Beeswax and **H** being Honeycomb item. <br /> **B B B** <br /> **B H B** <br /> **B B B**
+
+- Can be smelted down into Carvable Wax
+</blockquote></details>
+
+<details>
+<summary><b>Carvable Wax</b></summary><blockquote>
+
+- A neat wax block that spawns in Crystal Canyon biome that when you right click with a Sword or Shear, it will change its pattern! Very useful for decor!
+
+- Can be made from smelting Beehive Beeswax or by crafting 9 Honeycombs together in Crafting Table.
+
+- Some patterns will face a different direction depending on how you place it. Mining this block will drop the item form of its pattern!
+</blockquote></details>
+
+<details>
+<summary><b>String Curtain</b></summary><blockquote>
+
+- An awesome decorative block that also blocks flying insects from being able to pass through it! All other mobs and entities can walk through the curtain without issue.
+
+- To craft a String Curtain, the crafting shape is the following with **T** being Sticks, **S** being String, **G** being Glass, and **D** being an optional Dye. The dye determines the curtain color. No dye makes white curtains. <br /> **T T T** <br /> **S G S** <br /> **S D S**
+
+- The curtain can be placed on the sides or underside of a block and when right clicked with a String in hand, the curtain will be extended. Breaking the extended parts will return String back to you while breaking the base block will return the curtain item.
+
+- The tags this curtain uses for controlling what mob it blocks is handled in the [the_bumblezone:string_curtains/blocks_pathfinding_for_non_bee_mob](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/string_curtains/blocks_pathfinding_for_non_bee_mob.json) entity type tag. You can also use the [the_bumblezone:string_curtains/force_allow_pathfinding](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/string_curtains/force_allow_pathfinding.json) to override that tag and base behavior to force allow bees to be able to move through this block.
+</blockquote></details>
+
+<details>
+<summary><b>Super Candle</b></summary><blockquote>
+
+- A massive decorative bulky candle that gives off a ton of light! Can be dyed various colors through crafting (requires the uncolored candle plus 2 of the same dye color to dye the candle). To create the uncolored Super Candle, the crafting shape is the following with **S** being String and **C** being Carvable Wax. <br /> &nbsp; **S** <br /> &nbsp; **C** <br /> &nbsp; **C**
+
+- Can be lit and waterlogged the same way as regular Minecraft Candles. Also can be lit by flaming projectile hits as well or by Dispensers with Flint and Steel. Fun fact, lightning hitting the wick's space of this candle will light the wick. If the lightning hits the body of the candle, it'll destroy the candle!
+
+- When lit, any mob in the flame will be set on fire while taking low damage (Can be turned off with superCandlesBurnsMobs config option). Projectiles like arrows shot through the lit wick will also be set on fire!
+
+- Super Candles can be stacked and if Soul Sand/Soul Soil is placed under, it gets a soul flame that scares away Piglins!
+
+- If a Comparator is facing the Super Candle Base, it gets a power of 5 when lit. If Comparator is facing the Super Candle Wick, it will get a power of 3 when it is a soul flame and 5 when it is a normal flame.
+</blockquote></details>
+
+<details>
+<summary><b>Incense Candle</b></summary><blockquote>
+
+- A powerful magical candle that radiates its effects to nearby entities! On the surface, this candle has all the same behaviors as the regular Super Candles. Except these powerful Incense Candles can be imbued with different status effects to grant nearby entities based on what potions are used to craft the Incense Candle.
+
+- To craft an Incense Candle, the crafting shape is the following with **S** being String, **C** being Carvable Wax, **R** being Royal Jelly Bottle, **P** being a Potion with a status effect. (Note, you can use 1 to 5 potions in the recipe. The potion and Royal Jelly Bottles can be anywhere in the grid. Only the **S** and **C** ingredients needs to be in that shape in any column) <br /> **R S P** <br /> **P C P** <br /> **P C P**
+
+- Incense Candles can also be crafted with a Super Candle + Royal Jelly Bottle + potions in any pattern as well.
+
+- The potions used in the crafting recipe will be analyzed to determine what the stats and effect will be for the resultant Incense Candle. Splash and Lingering potions have special boosts they give to certain stats too! Since multiple potions used will have their stats blended together, you should experiment to see how to make the best candle possible for a certain effect!
+
+&nbsp;
+
+- These Candles can only have 1 status effect they can be imbued with. If multiple potions are being used and there&rsquo;s more than 1 kind of effect, 1 will be chosen at random for the resultant candle. You can pick up and put down an ingredient to try and reroll for a different status effect for the output candle.
+
+- When the Incense Candle's power runs out, the candle will become unlit. Relighting the candle will restart its status effects it gives. See what kind of Incense Candles you can make based on different potion combinations!
+
+- You can disallow certain effects so Incense Candles cannot be created with that effect. To disallow an effect, override the [the_bumblezone:incense_candle/disallowed_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/incense_candle/disallowed_effects.json) mob_effect tag. And in that tag file, list the mob effects you don't want able to be put into Incense Candles. Example, `["minecraft:night_vision", "minecraft:fire_resistance"]`
+</blockquote></details>
+
+<details>
+<summary><b>Crystalline Flower</b></summary><blockquote>
+
+- An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag as of latest 1.19.2 update (1.19.3 update with this tag soon): [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/crystalline_flower/can_be_placed_on.json).
+
+- Right click it to open up a GUI where you can grow the plant by giving it you XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes 1453 xp to reach max tier (roughly 30 player xp levels)
+
+<img src="https://user-images.githubusercontent.com/40846040/211131171-bd58666c-d101-4c92-8490-5b55c0568e14.png" width="270" height="300" />
+
+- Put a Book or Enchanted Book into the enchantment side and you can select what enchantment you want to add to it! This will cost some tiers depending on the enchantment and its level. More and stronger enchantments are available the higher the block's tier! But you cannot add more enchantments to books that have 3 or more enchantments already.
+
+- When enchanting, the flower will decrease in size (tiers). When that happens, it drops Honey Crystal Shards with higher tiers dropping more!
+
+- Entities inside this block will take damage when they move. Use this to your advantage!
+
+- Breaking this block will break the entire plant but drops the flower as an item. Replanting the flower will make it go back to its original tier and xp progress! Take the flower with you on the go!
+
+- Comparators will output Redstone power equal to the flower's tier/height as well. Can be utilized to make a machine for the Crystalline Flower!
+
+- You can blacklist items from consumption, blacklist what enchantments are available, or change what items can be enchanted by the following tags:<br /> [the_bumblezone:crystalline_flower/cannot_consume](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/cannot_consume.json) (item tag)<br /> [the_bumblezone:crystalline_flower/can_be_enchanted](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/can_be_enchanted.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_2_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_2_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_5_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_5_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_25_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_25_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_100_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_100_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/disallowed_enchantments](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/crystalline_flower/disallowed_enchantments.json) (enchantment tag)<br /> [the_bumblezone:crystalline_flower/forced_allowed_enchantments](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/crystalline_flower/forced_allowed_enchantments.json) (enchantment tag)
+
+- There are 4 config options as well to turn off item entity consuming, experience orb consuming, UI item consuming button, and UI experience consuming button. Letting you control exactly how to grow the plant.
+
+- There is also another 3 config option called **crystallineFlowerEnchantingPowerAllowedPerTier**, **crystallineFlowerExtraXpNeededForTiers**, and **crystallineFlowerExtraTierCost**. The **crystallineFlowerEnchantingPowerAllowedPerTier** sets the "enchanting power" of the flower per tier. Think of this like how Enchanting Tables only shows stronger or rarer enchantments when you have more bookshelves. Except here, the flower's tier times this config value is used as the threshold to know what enchantment and level to show. Default is 8 so any enchantment that requires an enchanting power of 57 or more will not show up as a selectable option for this flower at max tier. Increase this config to show other mod's super ultra strong enchantments that requires more power or lower this if you want to see less or weaker enchantments only. The other two config options are more self-explanatory as you use the flower.
+</blockquote></details>
+
+<details>
+<summary><b>Pile of Pollen</b></summary><blockquote>
+
+- Is a falling block that can be used to blind players or to hide (entities inside gets the Hidden status effect. See Hidden effect in Effects section below for more info).
+
+- Cannot be crafted and is only created when Pollen Puff item is thrown and hits a block.
+
+- Gives off pollen particles when any entity walks through it and slows down the entity based on how high the pile is.
+
+- Unpollinated bees will become pollinated when they touch the block which decrease the pile by 1 layer. (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated).
+
+- Pandas in the block will sneeze significantly more often.
+
+- Breaking the block gives a little bit of Pollen Puff item but Fortune increases the drops. Shovels is the best tool for this block.
+
+- Redstone Comparators can measure the amount of layers this block has for contraptions.
+</blockquote></details>
+
+<details>
+<summary><b>Royal Jelly Block</b></summary><blockquote>
+
+- A solidified storage form of Royal Jelly! Can be crafted from 4 Royal Jelly Bottles in a square. This block plus 4 Glass Bottles will craft 4 Royal Jelly Bottles again.
+
+- It behaves similar to vanilla's Honey Block except for the fact that it can only be "pulled" by pistons and not pushed! Give it some thought and see what kind of awesome moving redstone builds you can do with this!
+</blockquote></details>
+
+<details>
+<summary><b>Honey Fluid</b></summary><blockquote>
+
+- Flows slowly in a cool unique way downwards but does not renew itself like Water does.
+
+- Heals bees that touch source Honey Fluid while slowing all mobs in it.
+
+- Non-player mobs, fishing bobbers, and boats sink in the honey fluid making it a nasty tasty trap!
+
+- Reacts with lava to create Sugar Infused Stone/Sugar Infused Cobblestone.
+
+- Turns Water source blocks into Sugar Infused Water when water touches Honey Fluid.
+
+- Source blocks can be picked up by bucket or turned into a non-source block by using a glass bottle on it. (Dispensers with bucket and glass bottles can pick it up too)
+</blockquote></details>
+
+<details>
+<summary><b>Royal Jelly Fluid</b></summary><blockquote>
+
+- Flows slowly in a cool unique way downwards but does not renew itself like Water does.
+
+- Heal any hurt bee that flies into the fluid and give them a Beenergized and Regenerative effect.
+
+- Non-player mobs, fishing bobbers, and boats sink in the royal jelly fluid making it a nasty tasty trap!
+
+- Reacts with lava to create Sugar Infused Stone/Sugar Infused Cobblestone.
+
+- Turns Water source blocks into Sugar Infused Water when water touches Royal Jelly Fluid.
+
+- Source blocks can be picked up by bucket or turned into a non-source block by using a glass bottle on it. (Dispensers with bucket and glass bottles can pick it up too)
+</blockquote></details>
+
+<details>
+<summary><b>Sugar Water</b></summary><blockquote>
+
+- Looks like a lighter/cloudier version of regular water and spawns at sealevel for The Bumblezone dimension..
+
+- Entities swim slower in this liquid and the liquid will slowly heal any Bee touching it when the bee isn't taking any damage at the time.
+
+- Sugar Cane placed on any block adjacent to Sugar Water will grow much faster and taller! The effect can be stacked up to 4 times (surround the block the Sugar Cane is on with 4 Sugar Water).
+
+- When the flowing form of this liquid touches Lava, Sugar Infused Cobblestone will be made. If Lava touches the source block of Sugar Water, Sugar Infused Stone will be made instead.
+
+- Source blocks can be picked up and placed with a Bucket. Using Glass Bottles on this liquid will give you Sugar Water Bottle.
+
+- Uses the water tag so that anything that checks for the water tag will work with Sugar Water. For example; keeping Coral alive or hydrating Farmland blocks. See this page for more details on what the water tagged blocks can do: [https://minecraft.gamepedia.com/Tag#Fluids](https://minecraft.gamepedia.com/Tag#Fluids)
+</blockquote></details>
