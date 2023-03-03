@@ -1,0 +1,289 @@
+# New items to collect and use! 🛠️
+
+<details>
+<summary><b>Sugar Water Bottle</b></summary><blockquote>
+
+- Obtainable by using a Glass Bottle on a Sugar Water source block.
+
+- Drinking this will give you half a bar of hunger and the Haste 1 effect for a short period of time. Sugar rush!
+
+- Can be fed to Honeycomb Brood Block by hand or Dispenser for a 30% chance of growing the larva.
+
+- Can be fed to any mob that extends BeeEntity to heal them slightly and spawn a heart particle. If fed to bees angry at you, there is a 7% chance of removing Wrath of the Hive effect off of yourself and escape a death of stingers!
+
+- When fed to a Bee, you have a chance of getting Protection of the Hive effect where nearby Bees will attack anyone who attacked you!
+</blockquote></details>
+
+<details>
+<summary><b>Sugar Water Bucket</b></summary><blockquote>
+
+- Obtained by using a Bucket on Sugar Water source block or crafting a Water Bucket with 1 Sugar. Can be used to move the water around.
+
+- Works with Dispensers too! The Dispenser can place the Sugar Water like any other buck of fluid.
+</blockquote></details>
+
+<details>
+<summary><b>Honey Bucket</b></summary><blockquote>
+
+- A sticky delicious fluid that can be crafted from 1 Empty Bucket + 4 Honey Bottles. Can also be reversed by crafting 1 Honey Bucket + 4 Glass Bottle together back into 4 Honey Bottles.
+
+- Can place Honey Fluid anywhere and can also be obtained by using a Empty Bucket on a Honey Fluid source block. (Works with Dispensers too)
+
+- If used on an adult bee, it will fully heal the bee and set it and all bees within 10 blocks into love mode.
+
+- If used on a child bee, it fully heals the bee and has a chance of growing the child bee into an adult.
+
+- Using Honey Bucket on Porous Honeycomb block will turn it and 2 neighboring Porous Honeycomb blocks into Filled Porous Honeycomb blocks.
+
+- Using Honey Bucket on Honeycomb Brood block will fully grow the larva straight to its final stage.
+
+- This is the favorite food for Beehemoths!
+</blockquote></details>
+
+<details>
+<summary><b>Royal Jelly Bottle</b></summary><blockquote>
+
+- Obtainable by completing The Queen's Desire advancements you get from the Bee Queen.
+
+- Drinking this item will restore huge amounts of Hunger and gives Speed Boost 2, Jump Boost 4, Slow Falling 1, and Beenergized 2!
+
+- It will also remove Poison, Weakness, and Slowness status effects when drank as well.
+
+- You can trade this item back to the Bee Queen for a chance at some valuable rewards!
+
+- Can be fed to bees to give extremely high and long lived Beenergized effect (and also grants very high friendship points with Beehemoths).
+</blockquote></details>
+
+<details>
+<summary><b>Royal Jelly Bucket</b></summary><blockquote>
+
+- Obtained by using a Bucket on Royal Jelly Fluid source block or crafting 4 Royal Jelly Bottles together. Can also be crafted back into 4 Royal Jelly Bottles by crafting a Royal Jelly Bucket with 4 Glass Bottles.
+
+- Can be fed to bees to give extremely high and insanely long lived Beenergized effect (and also turns Beehemoths straight into Queen Behemoths).
+
+- Trading this back to the Bee Queen can give you a chance at extremely valuable rewards!
+
+- Can be used in Dispensers too!
+</blockquote></details>
+
+<details>
+<summary><b>Pollen Puff</b></summary><blockquote>
+
+- A ball of pollen that can be thrown like a snowball but will not deal any damage or pushback. (Dispensers can fire the Pollen Puff too)
+
+- When it hits a block, it will try to spawn a Pile of Pollen block. (If in midair, it'll turn into a falling block)
+
+- Will make pandas sneeze if thrown at them.
+
+- If it hits an unpollinated bee, it will pollinate them (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated)
+
+- If it hits a flower, the flower may reproduce! (Use [the_bumblezone:pollen_puff/multiplying_forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/pollen_puff/multiplying_forced_disallowed_flowers.json) block tag to prevent certain flowers from being able to be reproduced by pollen puff)
+
+- If it hits Mooshrooms, it may spawn small mushrooms nearby if the mushroom can be placed! Red Mooshrooms spawns Red Mushrooms and Brown Mooshrooms spawn Brown Mushrooms. More mobs that spawn plants when hit can be introduced by adding new json files to \data\the_bumblezone\bz_pollen_puff_entity_flowers\ folder in a datapack. (Also, did you know a Red Mooshroom turns into a brown Mooshroom when struck by lighting??? I sure as heck didn't lol...)
+
+- Throwing Pollen Puff at Snow Golems with Pumpkin still on will spawn Pumpkin Stem on nearby Farmland/valid blocks!
+
+- Can be obtained by mining Pile of Pollen or by right clicking a pollinated bee while holding Water Bottle, Sugar Water Bottle, Water Bucket, or Wet Sponge. The bee will become unpollinated and drops a Pile of Pollen. (Should work with modded bees too)
+</blockquote></details>
+
+<details>
+<summary><b>Bee Bread</b></summary><blockquote>
+
+- A gross-looking food item that is a pellet of fermented pollen and honey mixed together. When consumed, it gives a lot of nutrition, Beenergized effect for 5 minutes, and a few seconds of Nausea.
+
+- If fed to Bees or Beehemoth, it gives 5 minutes of Beenergized effect to the bee along with healing the bee a bit. You can keep feeding the bee to stack up the Beenergized effect to level 3. This special effect makes the bee move even faster so higher level means more speed!
+
+- Can be created by combining Pollen Puffs with Honey Bottles or Honey Buckets. Mining Honeycomb Brood Blocks have a chance of dropping a Bee Bread too.
+</blockquote></details>
+
+<details>
+<summary><b>Honey Crystal Shards</b></summary><blockquote>
+
+- Obtained by mining or breaking Honey Crystal blocks or Glistering Honey Crystal blocks without Silk Touch. Enchanting books with Crystalline Flower will also drop Honey Crystal Shards as a side reward.
+
+- When eaten, this item restores 2 hunger.
+
+- Can be smelted to create Sticky Honey Residue block.
+
+- Usable as ammo for Crystal Cannon weapon.
+
+- Can be used to craft and repair Honey Crystal Shields! The recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
+</blockquote></details>
+
+<details>
+<summary><b>Bee Stinger</b></summary><blockquote>
+
+- A common gift from the Queen Bee! But can also be found uncommonly in some Honey Cocoons in Bumblezone.
+
+- Can be used as low-damage ammo for Bows, Crossbows, or any modded weapon that takes `minecraft:arrows` tagged items. When fired, it has a chance of inflicting poison, weakness, slowness, or paralysis effects on non-undead mobs. Poison is inflicted first. If it hits mob with poison, it has chance of inflicting weakness. And chance of slowness if mob has weakness. And finally, chance of paralysis if the mob still has slowness. Basically the effects stack up but only if the mob has the previous effects still active. So fire quickly!
+
+- Can be right clicked on stinger-less bees to put a stinger back onto them.
+
+- Can craft Stinger Spear when combined with two sticks in a line. Also can repair Stinger Spears.
+</blockquote></details>
+
+<details>
+<summary><b>Honey Crystal Shield</b></summary><blockquote>
+
+- A shield that starts off super weak but becomes much stronger the more you repair it to the point it has about double the durability of vanilla's Shield! But beware, trying to block fire damage and explosive damage with the shield will destroy the shield very quickly! Yes, Fireballs and Fireworks will also greatly damage the shield so be careful!
+
+- The shield can be repaired with Honey Crystal Shards and the recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
+
+- The valid items for repairing the shield can be changed with a datapack overriding the [the_bumblezone:repair_items/honey_crystal_shield](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/honey_crystal_shield.json) item tag.
+
+- Any mob that physically hits your shield when you're blocking will apply a 8 second strong slowness effect on the mob due to the honey's stickiness!
+
+- This shield can be enchanted with Unbreaking or Curse of the Vanishing. (Mending cannot be applied as that would make the shield way too overpowered at maximum durability)
+
+- Can be smelted in a Furnace to make 5 Sticky Honey Residue.
+</blockquote></details>
+
+<details>
+<summary><b>Stinger Spear</b></summary><blockquote>
+
+- They are rare throwable weapons found in Cell Maze structure or rarely in any Honey Cocoon block in various Bumblezone dungeons and structures.
+
+- Can be crafted from 1 Bee Stinger and 2 Sticks in a line in any direction in Crafting Table
+
+- This item can be enchanted with Impaling, Loyalty, Potent Poison, Neurotoxins, Smite, Unbreaking, Mending, and Curse of the Vanishing!
+
+- Can be repaired by Bee Stinger or Flint and inflicts short weak poison on any non-undead mob it hits. The poison can be greatly boosted with the Potent Poison enchantment. (Repair items can be changed with a datapack overriding the [the_bumblezone:repair_items/stinger_spear](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/stinger_spear.json) item tag)
+
+- Has 1 dedicated enchantment for it called Neurotoxins that can paralyze non-undead mobs. See Enchantment section for more info.
+</blockquote></details>
+
+<details>
+<summary><b>Stingless Bee Helmet</b></summary><blockquote>
+
+- Found in Cell Maze structure and comes in 2 variants.
+
+- When crouching, all Bees and Beehemoths will be glowing for you. (Other players will not see the mobs glowing)
+
+- Can right click bees with an empty hand to put them on your head! The bee will leave your head if you take damage, crouch, go underwater, has Wrath of the Hive effect, or 30 seconds passes.
+
+- Nausea effect duration will also decrease twice as fast when this armor is on and Poison status effect duration will be slightly decreased.
+
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
+
+- While having all four bee armor on, the bee outlining range will be increased and will remain glowing for a brief time after standing up.
+
+- Furthermore, with the four bee armor on, Nausea and Poison effect duration will decrease much faster and bees on your head will no longer leave after 30 seconds.
+
+- Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
+</blockquote></details>
+
+<details>
+<summary><b>Bumble Bee Chestplate</b></summary><blockquote>
+
+- Found in Cell Maze structure and comes in 4 variants (2 default and 2 trans themed).
+
+- This clothing lets you be able to fly for a short period of time by holding the jump button anytime after jumping!
+
+- Getting Beenergized effect from consuming Bee Bread will improve flight speed and duration!
+
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
+
+- Flight time will be further boosted significantly if all four bee armor is on!
+
+- Can be crafted into a trans styled form by putting this armor into a crafting table with 2 cyan dye, 2 pink dye, and 1 white dye!
+
+- Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
+</blockquote></details>
+
+<details>
+<summary><b>Honey Bee Leggings</b></summary><blockquote>
+
+- Found in Cell Maze structure and comes in 2 variants.
+
+- It resists slowness from many Bumblezone blocks that cause slowness and can collect pollen when running through flowers or Pile of Pollens! (Flowers has a chance of giving pollen)
+
+- Slowness status effect duration will be slightly decreased.
+
+- Crouch to spawn a Pollen Puff when the leggings is full of pollen.
+
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
+
+- If all four bee armor is on, chance of collecting pollen from flowers is improved and Slowness effect duration will decrease twice as fast now!
+
+- Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
+</blockquote></details>
+
+<details>
+<summary><b>Carpenter Bee Boots</b></summary><blockquote>
+
+- Found in Cell Maze structure and comes in 2 variants.
+
+- These boots will automine many kinds of wood, beehive, honeycomb blocks that you are standing on when you look down and hold crouch while standing in center of the block! (What blocks the boots can mine is controlled by the [the_bumblezone:carpenter_bee_boots/mineables](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/carpenter_bee_boots/mineables.json) block tag)
+
+- The boots can be enchanted with the normal boot enchantments but can also be enchanted with Efficiency, Silk Touch, and Fortune. To go with Efficiency, the boots also mines faster when you have the full bee armor set on or have Beenergized status effect. These mining speed boosts do stack.
+
+- The boots will also let you briefly hang on walls made of wood, beehive, or honeycomb blocks allowing you to wall jump or wall run! (What blocks the boots can wallhang on is by the [the_bumblezone:carpenter_bee_boots/climbables](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/carpenter_bee_boots/climbables.json) block tag)
+
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
+
+- If all four bee armor is on, boots mining speed and wallhanging time is increased!
+
+- Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
+</blockquote></details>
+
+<details>
+<summary><b>Honey Compass</b></summary><blockquote>
+
+- A neat compass that when right clicked on beehives/bee nests, it will keep track of the block's position! When you right click the air in Bumblezone dimension, it will point to the closest Cell maze structure.
+
+- Can be switched between block tracking mode and structure tracking mode by doing the right click action for the other mode. (If the compass has enchantment glint look, the compass is "locked" and cannot switch modes nor locate any other structure)
+
+- Crafted from 1 Compass, 1 Pollen Puff, 1 Honey Bucket, and 1 Honey Crystal Shard.
+
+- Can be sometimes found in Honey Cocoons in a wide variety of structures.
+
+- A special form can be found rarely in the Honey Cocoon blocks in Cell Maze, Battle Cubes, and Honitel structures where it will only point to the closest Throne Pillar structure where a Bee Queen lives. This special compass will have the name "Honey Compass - Throne Pillar!"
+
+- In quite a few structures, a third form of this Honey Compass can be found where it will point to the closest "mystery" structure. Explore to see what that mystery structure is!
+</blockquote></details>
+
+<details>
+<summary><b>Bee Cannon</b></summary><blockquote>
+
+- This cannon lets you store bees you right click into the item up to 3 bees! If you hold right button and then release, you fire the bees! Any non-bee mob you are looking at will be attacked by the bees!
+
+- This can be crafted from Sugar Infused Stone (**s**), Sugar Infused Cobblestone (**c**), and Gunpowder (**g**) in this shape:<br />**s&nbsp;&nbsp;&nbsp;s**<br />**sgs**<br />**csc**
+
+- Can be repaired by Sugar Infused Stone and Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_cannon.json) item tag)
+
+- Can also be enchanted with Unbreaking, Mending, Curse of the Vanishing, and Quick Charge.
+</blockquote></details>
+
+<details>
+<summary><b>Crystal Cannon</b></summary><blockquote>
+
+- This high-knockback, high-damage cannon lets you store Honey Crystal Shards from your inventory into the item! If you hold right button and then release, you fire the crystals!
+
+- This can be crafted from Honey Crystal Shards (**c**), Honey Crystal (**h**), and Bee Cannon (**b**) in this shape:<br />**cbc**<br />**&nbsp;&nbsp;&nbsp;h**
+
+- Can be repaired by Honey Crystal Shards, Sugar Infused Stone, or Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/crystal_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/crystal_cannon.json) item tag)
+
+- Can also be enchanted with Quick Charge, Punch, Power, and Piercing enchantments along with Unbreaking, Curse of the Vanishing, and Mending.
+</blockquote></details>
+
+<details>
+<summary><b>Essence of the Bees</b></summary><blockquote>
+
+- An end game item to get for Bumblezone! Obtained by completing The Queen's Desire advancement tree from the Bee Queen. When consumed, you get the following bonus permanently (can be changed with keepEssenceOfTheBeesOnRespawning config option):
+
+  - Can enter Cell Maze and not get Wrath of the Hive effect anymore.
+
+  - Can enter Throne Pillar and not get Mining Fatigue when near Bee Queen.
+
+  - Entering Honey Fluid will grant Regenerative effect.
+
+  - Entering Royal Jelly Fluid will grant a short lived Beenergized effect and stronger Regenerative effect.
+
+  - Beehive/Bee Nests can be mined, honey taken by bottle, or sheared for honeycombs without angering the bees. No campfire needed!
+
+  - Can take honey from Filled Porous Honeycomb Blocks safely without getting Wrath of the Hive Effect.
+
+  - Honey Slime will not get angry at you when you take its honey.
+
+- If you forget if you have this essence active, do this command in the chat: **\bumblezone_read_self_data is_bee_essenced**<br />&nbsp;For op players, you can use the **\bumblezone_read_data** and **\bumblezone_modify_data** commands to see or change the essence data of other players.
+</blockquote></details>
