@@ -213,6 +213,8 @@
 <details>
 <summary><b>Beehive Beeswax</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222814791-ae39210e-e56f-4aab-9aa6-8bf468c1ede8.png" width="300" />
+
 - Merely a decorative block that can be found forming the ceiling and floor boundaries of The Bumblezone Dimension.
 
 - Can be used to craft Bee Nests Blocks by placing 8 Beehive Beeswax blocks in a circle with a Honeycomb in the center at a Crafting Table! The crafting shape is the following with **B** being Beehive Beeswax and **H** being Honeycomb item. <br /> **B B B** <br /> **B H B** <br /> **B B B**
@@ -223,6 +225,8 @@
 <details>
 <summary><b>Carvable Wax</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222814892-7d396c6a-e055-4388-a130-7190c16ae717.png" width="400" />
+
 - A neat wax block that spawns in Crystal Canyon biome that when you right click with a Sword or Shear, it will change its pattern! Very useful for decor!
 
 - Can be made from smelting Beehive Beeswax or by crafting 9 Honeycombs together in Crafting Table.
@@ -232,6 +236,8 @@
 
 <details>
 <summary><b>String Curtain</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222815601-d06090b0-08a5-4d50-8c15-c4e7bd03efa1.png" width="500" />
 
 - An awesome decorative block that also blocks flying insects from being able to pass through it! All other mobs and entities can walk through the curtain without issue.
 
@@ -244,6 +250,8 @@
 
 <details>
 <summary><b>Super Candle</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222816544-64d7cc5d-124d-4d28-89cd-39fb7a05c9d4.png" width="500" />
 
 - A massive decorative bulky candle that gives off a ton of light! Can be dyed various colors through crafting (requires the uncolored candle plus 2 of the same dye color to dye the candle). To create the uncolored Super Candle, the crafting shape is the following with **S** being String and **C** being Carvable Wax. <br /> &nbsp; **S** <br /> &nbsp; **C** <br /> &nbsp; **C**
 
@@ -258,6 +266,8 @@
 
 <details>
 <summary><b>Incense Candle</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222818343-2cdaa62b-3090-486c-9c49-ed6ef17e2b49.png" width="400" />
 
 - A powerful magical candle that radiates its effects to nearby entities! On the surface, this candle has all the same behaviors as the regular Super Candles. Except these powerful Incense Candles can be imbued with different status effects to grant nearby entities based on what potions are used to craft the Incense Candle.
 
@@ -278,6 +288,8 @@
 
 <details>
 <summary><b>Crystalline Flower</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222824542-a9276568-eb11-4c4f-a08e-f6bebf1aa1e2.png" height="350" />
 
 - An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag as of latest 1.19.2 update (1.19.3 update with this tag soon): [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/crystalline_flower/can_be_placed_on.json).
 
@@ -305,6 +317,8 @@
 <details>
 <summary><b>Pile of Pollen</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222824983-2aeaa244-99be-4b9e-a73e-2aa9b36cd8c7.png" width="400" />
+
 - Is a falling block that can be used to blind players or to hide (entities inside gets the Hidden status effect. See Hidden effect in Effects section below for more info).
 
 - Cannot be crafted and is only created when Pollen Puff item is thrown and hits a block.
@@ -323,6 +337,8 @@
 <details>
 <summary><b>Royal Jelly Block</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222825245-8a646c26-526f-481e-b8e8-01ac61a50cad.png" width="400" />
+
 - A solidified storage form of Royal Jelly! Can be crafted from 4 Royal Jelly Bottles in a square. This block plus 4 Glass Bottles will craft 4 Royal Jelly Bottles again.
 
 - It behaves similar to vanilla's Honey Block except for the fact that it can only be "pulled" by pistons and not pushed! Give it some thought and see what kind of awesome moving redstone builds you can do with this!
@@ -330,6 +346,8 @@
 
 <details>
 <summary><b>Honey Fluid</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222825768-5b533e34-0ff2-4d8f-80ac-12be77bad546.png" width="400" />
 
 - Flows slowly in a cool unique way downwards but does not renew itself like Water does.
 
@@ -347,6 +365,8 @@
 <details>
 <summary><b>Royal Jelly Fluid</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222826101-a4677f75-1862-4765-b007-12cc98e653f3.png" width="400" />
+
 - Flows slowly in a cool unique way downwards but does not renew itself like Water does.
 
 - Heal any hurt bee that flies into the fluid and give them a Beenergized and Regenerative effect.
@@ -362,6 +382,8 @@
 
 <details>
 <summary><b>Sugar Water</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222826233-039d1ac4-205a-4804-b77c-b06041dfb0d7.png" width="400" />
 
 - Looks like a lighter/cloudier version of regular water and spawns at sealevel for The Bumblezone dimension..
 
