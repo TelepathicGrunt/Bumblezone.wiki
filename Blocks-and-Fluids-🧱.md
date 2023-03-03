@@ -3,7 +3,7 @@
 <details>
 <summary><b>Filled Porous Honeycomb Block</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222809911-ecbd771f-9e9f-4f53-bda5-22975d3d6238.png" width="300" />
+<img src="https://user-images.githubusercontent.com/40846040/222809911-ecbd771f-9e9f-4f53-bda5-22975d3d6238.png" width="260" />
 
 - Use Glass Bottle on this block to obtain a Honey Bottle and turn this block into a Porous Honeycomb Block. However, you will get a Wrath of the Hive effect if you do this. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into a regular Porous Honeycomb Block.
 
@@ -19,7 +19,7 @@
 <details>
 <summary><b>Porous Honeycomb Block</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222810103-bb786a45-89f2-4f93-840c-84a3b586d9a2.png" width="300" />
+<img src="https://user-images.githubusercontent.com/40846040/222810103-bb786a45-89f2-4f93-840c-84a3b586d9a2.png" width="260" />
 
 - Use a Honey Bottle on this block to turn this block into a Filled Porous Honeycomb Block.
 
@@ -115,7 +115,7 @@
 <details>
 <summary><b>Glistering Honey Crystal</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222811604-4ecdfb42-ccb0-4b56-b7eb-2039ea8ef812.png" width="300" />
+<img src="https://user-images.githubusercontent.com/40846040/222811604-4ecdfb42-ccb0-4b56-b7eb-2039ea8ef812.png" width="260" />
 
 - A glowing light source of crystallized honey. Great for decor or lighting! Found only in Crystal Canyon biome in Bumblezone.
 
@@ -185,7 +185,7 @@
 <details>
 <summary><b>Sugar Infused Stone</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222814352-958461c7-6502-4ac0-aa75-4b296846fdc6.png" width="300" />
+<img src="https://user-images.githubusercontent.com/40846040/222814352-958461c7-6502-4ac0-aa75-4b296846fdc6.png" width="260" />
 
 - Can be found in some Bumblezone structure or created when Lava touches a source block Sugar Water fluid.
 
@@ -199,7 +199,7 @@
 <details>
 <summary><b>Sugar Infused Cobblestone</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222814419-f45d9917-96d8-47a1-b30a-0e4664e3a2da.png" width="300" />
+<img src="https://user-images.githubusercontent.com/40846040/222814419-f45d9917-96d8-47a1-b30a-0e4664e3a2da.png" width="260" />
 
 - Can be found in some Bumblezone structure or created when Lava touches a NON-source block Sugar Water fluid. (Flowing Sugar Water. Not the source block)
 
@@ -213,7 +213,7 @@
 <details>
 <summary><b>Beehive Beeswax</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222814791-ae39210e-e56f-4aab-9aa6-8bf468c1ede8.png" width="300" />
+<img src="https://user-images.githubusercontent.com/40846040/222814791-ae39210e-e56f-4aab-9aa6-8bf468c1ede8.png" width="260" />
 
 - Merely a decorative block that can be found forming the ceiling and floor boundaries of The Bumblezone Dimension.
 
