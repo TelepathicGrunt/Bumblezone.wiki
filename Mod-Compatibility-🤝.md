@@ -1,0 +1,636 @@
+# Compatibility between Bumblezone and other mods! 🤝
+
+<details>
+<summary><b>Forge 1.19.2 & 1.19.3 MC</b></summary><blockquote>
+<details>
+<summary><b>🟠🏃‍♀️🔵 Dimension teleportation compatibility with other mods:</b></summary><blockquote>
+
+- [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) when using a spell with **Blink**. **Projectile + Blink** will work. **Orbit + Sensitive + Blink** will work. **Touch + Blink** will work if crouch clicking Beehive/Bee Nest. **Underfoot + Blink** will also work if standing on Beehive/Bee Nest. The projectiles are controlled by [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) entity type tag. Touch and Underfoot are controlled by [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) item tag only if player is holding the tagged spell books.
+
+- [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental) when using spells with **Blink**. **Arc Projectile + Blink** will work. **Homing Projectile + Blink** will work. The projectiles are controlled by [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) entity type tag.
+
+- [Origins (Forge)](https://www.curseforge.com/minecraft/mc-mods/origins-forge)'s Enderian ability to throw Ender Pearls at Beehive/Bee Nest block or tagged entity
+
+- [Nock Enough Arrows](https://www.curseforge.com/minecraft/mc-mods/nock-enough-arrows)'s Teleportation Arrow when shot at Beehive/Bee Nest block or tagged entity
+
+- [Travel Anchors](https://www.curseforge.com/minecraft/mc-mods/travel-anchors)'s Travel Staff when crouched right clicked on Beehive/Bee Nest. Same with their Teleportation enchantment on any tool. Also requires crouch right click.
+
+- [Xtra Arrows](https://www.curseforge.com/minecraft/mc-mods/xtra-arrows)'s Ender Arrow variants when shot at Beehive/Bee Nest block or tagged entity
+
+- [Evilcraft](https://www.curseforge.com/minecraft/mc-mods/evilcraft)'s Blood Pearl of Teleportation projectile thrown at Beehive/Bee Nest block or tagged entity
+
+- [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)'s Ender Bow but only when it shoots another entity tagged for allowing teleportation into Bumblezone such as Llamarama's Bumble Llama or Dreamland Biomes's Bumble Beast
+
+- [Unusual End](https://www.curseforge.com/minecraft/mc-mods/unusual-end)'s Wandering Pearls thrown at Beehive/Bee Nest block or tagged entity
+
+- [Amethyst Imbuement](https://www.curseforge.com/minecraft/mc-mods/amethyst-imbuement)'s spell casted Ender Pearls thrown at Beehive/Bee Nest block or tagged entity
+
+- [AdventureZ](https://www.curseforge.com/minecraft/mc-mods/adventurez)'s Prime Eye thrown at Beehive/Bee Nest block or tagged entity
+
+- [Dragon Enchants](https://www.curseforge.com/minecraft/mc-mods/dragon-enchants)'s End Step bow/crossbow enchantment will work if shooting at Beehive/Bee Nest. (Note: Update Dragon Enchant to v1.0.5 version for this compat)
+
+- [Dreamland Biomes](https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes)'s Bumble Beast when its top half is hit with a tagged projectile will teleport the thrower!
+
+- [Dungeons Gear](https://www.curseforge.com/minecraft/mc-mods/dungeons-gear)'s Beehive Armor and Bee Nest Armor when worn by an entity will teleport anyone that throws a tagged projectile at the armor wearer. (Also works with Armor Stands)
+
+- [Dungeon's Content](https://www.curseforge.com/minecraft/mc-mods/mcda)'s Bee Armor when worn by an entity will teleport anyone that throws a tagged projectile at the armor wearer. (Also works with Armor Stands) And throwing an tagged projectile at a Bee Hive mob will teleport players to Bumblezone dimension! 
+
+- [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)'s Bee Helmet when worn by an entity will teleport anyone that throws a tagged projectile at the top half of the armor wearer. (Also works with Armor Stands) And throwing an tagged projectile at a Bee Hive mob will teleport players to Bumblezone dimension! 
+
+- [Pokecube](https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi)'s Combee and lower half of Vespiquen when hit with a tagged projectile will teleport thrower to Bumblezone dimension!
+
+<details>
+<summary><b>These mod compat behavior is controlled by the following tags which you can configure to work with more mod's items or projectiles:</b></summary><blockquote>
+
+- [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) - Entity tag
+
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere.json) - Entity tag
+
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_high.json) - Entity tag
+ 
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_low](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_low.json) - Entity tag
+ 
+- [the_bumblezone:dimension_teleportation/target_armor_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_armor_hit_by_teleport_projectile.json) - Item tag
+ 
+- [the_bumblezone:dimension_teleportation/target_with_held_item_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_with_held_item_hit_by_teleport_projectile.json) - Item tag
+
+- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) - Item tag
+  
+- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive_crouching.json) - Item tag
+ 
+- [the_bumblezone:dimension_teleportation/do_item_right_click_check_earlier](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/do_item_right_click_check_earlier.json) - Item tag
+
+- [the_bumblezone:dimension_teleportation/item_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_special_dedicated_compat.json) - Item tag
+
+- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant.json) - Enchantment tag
+  
+- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching.json) - Enchantment tag
+  
+- [the_bumblezone:dimension_teleportation/enchant_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/enchant_special_dedicated_compat.json) - Enchantment tag
+</blockquote></details>
+</blockquote></details>
+
+
+<details>
+<summary><b>🌸 Plants that Pollen Puff can spawn when hitting certain modded mobs:</b></summary><blockquote>
+
+- **Pokecube** - [https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi](https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi)
+
+  - Throwing Pollen Puff at many of Pokecube's flower/plant Pokemon now spawn flowers or plants nearby at times! Experiment to see what Pokemon spawns what! Full list of mobs and plants can be found here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json)
+
+- **Bovines and Buttercups** - [https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups](https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups)
+
+  - Moobloom mob → Spawn a flower nearby based on the Moobloom type!
+
+- **Buzzier Bees** - [https://www.curseforge.com/minecraft/mc-mods/buzzier-bees](https://www.curseforge.com/minecraft/mc-mods/buzzier-bees)
+
+  - Moobloom mob → Buttercup flower
+
+- **Moobloom's (FlowerCow)** - [https://www.curseforge.com/minecraft/mc-mods/mooblooms-flowercow](https://www.curseforge.com/minecraft/mc-mods/mooblooms-flowercow)
+
+  - Moobloom mob → Spawn a vanilla flower nearby based on the Moobloom type! (Adult Moobloom only)
+
+- **Friends and Foes** - [**https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge**](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge)
+
+  - Moobloom mob → Spawn a flower nearby based on the Moobloom type! (Adult Moobloom only)
+
+  - Glare mob → Moss Carpet
+
+- **Earth Mobs** - [https://www.curseforge.com/minecraft/mc-mods/earth-mobs](https://www.curseforge.com/minecraft/mc-mods/earth-mobs)
+
+  - Moolip mob → Pink Tulip flower
+
+  - Moobloom mob → Buttercup flower
+
+  - Cluck Shroom mob → Red Mushroom
+
+  - Muddy Pig mob → Pink, Red, Orange, or White Tulips flowers
+
+  - Melon Golem mob → Spawns Melon Stem plant on nearby Farmland/valid blocks if Melon Golem has Melon still on its head
+
+- **Honey Bucket** - [https://www.curseforge.com/minecraft/mc-mods/honey-bucket](https://www.curseforge.com/minecraft/mc-mods/honey-bucket)
+
+  - Moobloom mob → Spawn a Golden Bloom flower nearby
+
+  - Coarse mob → Spawn a Glow Shroom nearby
+
+  - Unsheared Glow Snail mob → Spawn a Glow Shroom nearby
+
+  - Unsheared Pixie Snail mob → Spawn a Red Mushroom nearby
+
+  - Unsheared Sturdy Snail mob → Spawn a Brown Mushroom nearby
+
+  - Unsheared Warped Snail mob → Spawn a Warped Fungus nearby
+
+  - Unsheared Crimson Snail mob → Spawn a Crimson Fungus nearby
+
+  - Unsheared Sculk Snail mob → Spawn a Echoshroom nearby
+
+- **More Babies** - [https://www.curseforge.com/minecraft/mc-mods/more-babies](https://www.curseforge.com/minecraft/mc-mods/more-babies)
+
+  - Snow Golem mob → Spawns Pumpkin Stem plant on nearby Farmland/valid blocks if Snow Golem has Pumpkin still on its head
+
+- **Melon Golem** - [https://www.curseforge.com/minecraft/mc-mods/melon-golem](https://www.curseforge.com/minecraft/mc-mods/melon-golem)
+
+  - Melon Golem mob → Spawns Melon Stem plant on nearby Farmland/valid blocks
+
+- **Extra Golems** - [https://www.curseforge.com/minecraft/mc-mods/extra-golems](https://www.curseforge.com/minecraft/mc-mods/extra-golems)
+
+  - Mushroom Golems mob → Spawn Red or Brown Mushrooms based on golem's texture
+
+  - Log Golems mob → Spawn vanilla Saplings based on golem's texture
+
+  - Leaves Golems mob → Oak Saplings plant
+
+  - (Crimson/Warped) Stem Golems mob → Spawns Crimson or Warped Fungus based on golem's texture
+
+  - Nether Wart Golems mob → Crimson Roots or Nether Wart
+
+  - Warped Wart Golems mob → Warped Roots or Nether Sprouts
+
+  - Moss Golems mob → Spawn Red or Brown Mushrooms based on golem's texture
+
+  - Hay Golems mob → Wheat plant on nearby Farmland/valid blocks
+
+  - Melon Golems mob → Melon Stem plant on nearby Farmland/valid blocks
+
+- **Just Enough Golems** - [https://www.curseforge.com/minecraft/mc-mods/just-enough-golems](https://www.curseforge.com/minecraft/mc-mods/just-enough-golems)
+
+  - Plant Golem mob → Moss Carpet or Oak Saplings plant
+
+- **It Takes a Pillage** - [https://www.curseforge.com/minecraft/mc-mods/it-takes-a-pillage](https://www.curseforge.com/minecraft/mc-mods/it-takes-a-pillage)
+
+  - Clay Golem mob → Vine plant on nearby walls
+
+- **Creeper Overhaul** - [https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul](https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul)
+
+  - Jungle Creeper mob → Poppy, Dandelion, or Grass plant
+
+  - Bamboo Creeper mob → Bamboo Sapling plant
+
+  - Spruce Creeper mob → Brown Mushroom
+
+  - Dark Oak Creeper mob → Brown Mushroom, Red Mushroom, or Vine plant (Vine on nearby walls)
+
+  - Swamp Creeper mob → Lily Pad plant on nearby water
+
+  - Mushroom Creeper mob → Red Mushroom
+
+  - Hills Creeper mob → Grass plant
+
+  - Badlands Creeper mob → Tiny Cactus plant
+
+  - Desert Creeper mob → Tiny Cactus plant
+
+- **Infernal Expansion** - [https://www.curseforge.com/minecraft/mc-mods/infernal-expansion](https://www.curseforge.com/minecraft/mc-mods/infernal-expansion)
+
+  - Shroomloin mob → Spawn certain mushrooms nearby based on the Shroomloin's type! Pizza Shroomloin spawns nothing though lol.
+
+- **Shroom Dealers** - [https://www.curseforge.com/minecraft/mc-mods/shroom-dealers](https://www.curseforge.com/minecraft/mc-mods/shroom-dealers)
+
+  - Toodstool Dealer mob → Red Mushroom
+
+  - Champignon Dealer mob → Brown Mushroom
+
+  - Bay Bolete Dealer mob → Brown Mushroom
+
+- **Stalwart Dungeons** - [https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons](https://www.curseforge.com/minecraft/mc-mods/stalwart-dungeons)
+
+  - Nether Keeper mob → Nether Wart plant
+
+  - Nether Wart Cocoon mob → Nether Wart plant
+
+- **Ars Nouveau** - [https://www.curseforge.com/minecraft/mc-mods/ars-nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau)
+
+  - Blazing Weald Walker mob → Blazing Archwood Sapling
+
+  - Florishing Weald Walker mob → Florishing Archwood Sapling
+
+  - Cascading Weald Walker mob → Cascading Archwood Sapling
+
+  - Vexing Weald Walker mob → Vexing Archwood Sapling
+
+- **Ars Elemental** - [https://www.curseforge.com/minecraft/mc-mods/ars-elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental)
+
+  - Flashing Weald Walker mob → Flashing Archwood Sapling
+
+- **From Spores** - [https://www.curseforge.com/minecraft/mc-mods/from-spores](https://www.curseforge.com/minecraft/mc-mods/from-spores)
+
+  - Craver → Warped Fungus
+
+- **Blue Skies** - [https://www.curseforge.com/minecraft/mc-mods/blue-skies](https://www.curseforge.com/minecraft/mc-mods/blue-skies)
+
+  - Shrumpty mob → Snowcap Pinhead mushroom
+
+- **Creatures and Beasts** - [https://www.curseforge.com/minecraft/mc-mods/creatures-and-beasts](https://www.curseforge.com/minecraft/mc-mods/creatures-and-beasts)
+
+  - Lilytad mob → Lily Pad plant on nearby water
+
+  - Minipad mob → Lily Pad plant on nearby water
+
+  - Cactem mob → Cactus plant
+
+  - Sporelings mob → Spawns a Red Mushroom or Brown Mushroom nearby based on the Sporelings's type
+
+- **The Twilight Forest** - [https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
+
+  - Minoshroom mob → Red Mushroom
+
+  - Skeleton Druid mob → Moss Carpet
+
+- **Alchemist's Garden [Forge]** - [https://www.curseforge.com/minecraft/mc-mods/alchemists-garden](https://www.curseforge.com/minecraft/mc-mods/alchemists-garden)
+
+  - Red Shroom mob → Red Mushroom
+
+  - Brown Shroom mob → Brown Mushroom
+
+  - Alpha Shroom mob → Red and Brown Mushroom
+
+- **Biome Makeover** - [https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge](https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge)
+
+  - Mushroom Trader mob → Green Glowshroom mushroom
+
+  - Blightbat mob → Purple Glowshroom mushroom
+
+  - Decayed mob → Vine plant on nearby walls
+
+- **Alex's Mobs** - [https://www.curseforge.com/minecraft/mc-mods/alexs-mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
+
+  - Flutter mob → Azalea, Flowering Azalea, or Spore Blossom plant nearby (Spore Blossom on nearby low ceilings)
+
+  - Bunfungus mob → Red Mushroom
+
+- **Dungeon's Content** - [https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content](https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content)
+
+  - Jungle Abomination mob → Blossom, Vine, Large Jungle Plant, and Pink Jungle Plant
+
+  - Mini Jungle Abomination mob → Oak Sapling and Allium flower
+
+  - Leaper mob → Blossom, Vine, Moss Carpet, Large Jungle Plant, and Pink Jungle Plant
+
+  - Quick Growing Vine mob → Vine plant on nearby walls
+
+  - Poison Quill Vine mob → Blossom, Vine, Moss Carpet, Large Jungle Plant, and Pink Jungle Plant
+
+  - Whisperer mob → Vine and Allium flower
+
+  - Jungle Zombie mob → Vine plant on nearby walls
+
+- **Rotten Creatures** - [https://www.curseforge.com/minecraft/mc-mods/rotten-creatures](https://www.curseforge.com/minecraft/mc-mods/rotten-creatures)
+
+  - Swampy mob → Vine plant on nearby walls
+
+- **Cave Enhancements** - [https://www.curseforge.com/minecraft/mc-mods/cave-enhancements-forge](https://www.curseforge.com/minecraft/mc-mods/cave-enhancements-forge)
+
+  - Cruncher mob → Moss Carpet
+
+- **What Did You Vote For? 2021 mob vote: Glare, Allay and Copper Golem!** - [https://www.curseforge.com/minecraft/mc-mods/what-are-you-voting-for](https://www.curseforge.com/minecraft/mc-mods/what-are-you-voting-for)
+
+  - Sniffer mob → Moss Carpet
+
+- **Extended Mushrooms** - [https://www.curseforge.com/minecraft/mc-mods/extended-mushrooms](https://www.curseforge.com/minecraft/mc-mods/extended-mushrooms)
+
+  - Mushroom Sheep mob → Spawn a Red or Brown Mushrooms based on the Mushroom Sheep's type
+</blockquote></details>
+
+<details>
+<summary><b>🐞 Modded mobs that can spawn in the Hanging Garden structure in the dimension:</b></summary><blockquote>
+
+- Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
+
+- This is controlled by a entity tag called 
+[the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
+</blockquote></details>
+
+<details>
+<summary><b>Friends and Foes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></summary><blockquote>
+
+- Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
+</blockquote></details>
+
+<details>
+<summary><b>Buzzier Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/buzzier-bees">https://www.curseforge.com/minecraft/mc-mods/buzzier-bees</a></summary><blockquote>
+
+- When right-clicking on Empty Honeycomb Brood Block with Bee Bottle in hand, the empty brood block will turn into a regular Honeycomb Brood Block with a larva! Also works with Dispensers
+
+- Buzzier Bees's Crystallized Honey and Honeycomb Tiles blocks will spawn throughout Bumblezone.
+
+- Bee Queen will trade for lots of Buzzier Bees's items.
+</blockquote></details>
+
+<details>
+<summary><b>Beekeeper</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/beekeeper">https://www.curseforge.com/minecraft/mc-mods/beekeeper</a></summary><blockquote>
+
+- Bumblezone items will now appear in Beekeeper's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
+</blockquote></details>
+
+<details>
+<summary><b>Productive Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/productivebees">https://www.curseforge.com/minecraft/mc-mods/productivebees</a></summary><blockquote>
+
+- Enderpearls thrown at their hive blocks or their Expansion Boxes attached to a hive will now teleport you to The Bumblezone!
+
+- Enderpearls hitting top hitbox portion of players/mobs wearing Productive Bees's Bee Nest Helmets will teleport players to Bumblezone dimension! Works with Armor Stands too!
+
+- Productive Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. All of their types of bees have equal chances of spawning.
+
+- Productive Bees' Honey Treat item has a 40% chance of removing the Wrath of the Hive effect from you when you feed the treats to bees unlike the Honey Bottle's 30% chance. The treat will also heal bees a lot more too!
+
+- The Honey Treat can also be fed to Honeycomb Brood Blocks to grow the larva! In fact, there's a 20% chance the larva may grow two stages at a time instead of 1 when fed this item.
+
+- Productive Bees's many Honeycomb variants will spawn in The Bumblezone dimension!
+
+- Some honeycomb variants can only spawn in Spider Infested Bee Dungeons.
+
+- See config for changing what Productive Bee's bees and combs that can spawn in The Bumblezone and their rates!
+
+- See Bumblezone's mod compat config file to configure what Productive Bees mob and combs can spawn naturally in Bumblezone.
+
+- Bee Queen will trade for lots of Productive Bees's items.
+</blockquote></details>
+
+<details>
+<summary><b>Resourceful Bees (Alpha jar)</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/resourceful-bees">https://www.curseforge.com/minecraft/mc-mods/resourceful-bees</a></summary><blockquote>
+
+- Enderpearls thrown at their hive blocks or their Tier 1-4 Apairy will teleport you to The Bumblezone!
+
+- Resourceful Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. The spawnrates or complete disabling of this feature can be done in Bumblezone's config file. The types of bees that can spawn is controlled by these two entity tags:<br />[the_bumblezone:resourcefulbees/spawnable_from_chunk_creation](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_chunk_creation.json)<br /> [the_bumblezone:resourcefulbees/spawnable_from_brood_block](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_brood_block.json)
+
+- Resourceful Bees's many Honeycomb variants will spawn in The Bumblezone dimension! Some combs spawn at different height ranges and rarity so explore around! The kinds of comb veins that can spawn are controlled by this worldgen placedfeature tag:<br /> [the_bumblezone:resourceful_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/resourceful_bees_combs.json)
+
+- Bee Dungeons can spawn many bright colored combs and some honeycomb variants can only spawn in Spider Infested Bee Dungeons! These combs are controlled by these block tags:<br /> [the_bumblezone:resourcefulbees/spawns_in_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_bee_dungeons.json)<br /> [the_bumblezone:resourcefulbees/spawns_in_spider_infested_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_spider_infested_bee_dungeons.json)
+
+- See config for changing rates and broad disabling of these comb and bee spawning features.
+
+- Bee Queen will trade for lots of Resourceful Bees's items.
+</blockquote></details>
+
+<details>
+<summary><b>Potion of Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/potion-of-bees">https://www.curseforge.com/minecraft/mc-mods/potion-of-bees</a></summary><blockquote>
+
+- Bee potions can be used to revive Empty Honeycomb Brood Blocks into the living larva form! Can be done by hand or with dispensers.
+
+- Splash will revive brood blocks in a 3x3x3 area. Lingering will revive brood blocks in a 7x7x7 area.
+</blockquote></details>
+
+<details>
+<summary><b>Quark</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/quark">https://www.curseforge.com/minecraft/mc-mods/quark</a></summary><blockquote>
+
+- Bumblezone's Honey Crystal Shield, Crystal Cannon, Stinger Spear, and Bee Armors will show up in Quark's Enchantment Tooltip when hovering over an Enchanted Book that can be applied to one of Bumblezone's tool!
+</blockquote></details>
+
+<details>
+<summary><b>SlimyBoyos</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></summary><blockquote>
+
+- Honey Slime will now pickup and hold an item until death!
+</blockquote></details>
+
+<details>
+<summary><b>Supplementaries</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/supplementaries">https://www.curseforge.com/minecraft/mc-mods/supplementaries</a></summary><blockquote>
+
+- Supplementaries's Sugar Block will transform any source water fluid that it touches into Bumblezone's Sugar Water fluid!
+
+- Honey Slime can be lured and bred with Sugar Block.
+
+- Bee Queen will randomize trade with many of Supplementaries's dyable items!
+</blockquote></details>
+
+<details>
+<summary><b>Dreamland Biomes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes">https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes</a></summary><blockquote>
+
+- Throwing an Enderpearl at the top portion of the Bumble Beast mob will teleport players to Bumblezone dimension!
+&nbsp;Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
+
+- Bee Queen will trade for the Bumble Block from Dreamland Biomes.
+</blockquote></details>
+
+<details>
+<summary><b>Token Enchanter</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/token-enchanter">https://www.curseforge.com/minecraft/mc-mods/token-enchanter</a></summary><blockquote>
+
+- Bumblezone's Enchantments can be crafted from tokens! See this file for what the recipe ingredients json are: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.3-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.3-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token)
+
+- Comb Cutter is crafted from Gold Token + 5 honeycomb tagged items (not the block) + 1 Blaze Powder
+
+- Comb Cutter is crafted from Gold Token + 8 Poisonous Potatoes + 16 Spider Eyes
+
+- Comb Cutter is crafted from Gold Token + 16 Fermented Spider Eye + 6 Pufferfish + 4 Lightning Rod + 4 Suspicious Stew
+</blockquote></details>
+</blockquote></details>
+
+
+
+<details>
+<summary><b>Fabric/Quilt 1.19.2 & 1.19.3 MC</b></summary><blockquote>
+
+<details>
+<summary><b>🟠🏃‍♀️🔵 Dimension teleportation compatibility with other mods:</b></summary><blockquote>
+
+- [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)'s Enderian ability to throw Ender Pearls at Beehive/Bee Nest block or tagged entity
+
+- [Staff of Traveling](https://www.curseforge.com/minecraft/mc-mods/staff-of-traveling)'s Travel Staff when crouched right clicked on Beehive/Bee Nest. Same with their Teleportation enchantment on any tool. Also requires crouch right click.
+
+- [Xtra Arrows](https://www.curseforge.com/minecraft/mc-mods/xtra-arrows)'s Ender Arrow variants when shot at Beehive/Bee Nest block or tagged entity
+
+- [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)'s Ender Bow but only when it shoots another entity tagged for allowing teleportation into Bumblezone such as Llamarama's Bumble Llama or Dreamland Biomes's Bumble Beast
+
+- [Amethyst Imbuement](https://www.curseforge.com/minecraft/mc-mods/amethyst-imbuement)'s spell casted Ender Pearls thrown at Beehive/Bee Nest block or tagged entity
+
+- [AdventureZ](https://www.curseforge.com/minecraft/mc-mods/adventurez)'s Prime Eye thrown at Beehive/Bee Nest block or tagged entity
+
+- [Llamarama](https://www.curseforge.com/minecraft/mc-mods/llamarama)'s Bumble Llama when hit with a tagged projectile will teleport the thrower!
+
+- [MC Dungeons Armors](https://www.curseforge.com/minecraft/mc-mods/mcda)'s Bee Armor when worn by an entity will teleport anyone that throws a tagged projectile at the armor wearer. (Also works with Armor Stands)
+
+<details>
+<summary><b>These mod compat behavior is controlled by the following tags which you can configure to work with more mod's items or projectiles:</b></summary><blockquote>
+
+- [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) - Entity tag
+
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere.json) - Entity tag
+
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_high.json) - Entity tag
+ 
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_low](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_low.json) - Entity tag
+ 
+- [the_bumblezone:dimension_teleportation/target_armor_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_armor_hit_by_teleport_projectile.json) - Item tag
+ 
+- [the_bumblezone:dimension_teleportation/target_with_held_item_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_with_held_item_hit_by_teleport_projectile.json) - Item tag
+
+- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) - Item tag
+  
+- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive_crouching.json) - Item tag
+ 
+- [the_bumblezone:dimension_teleportation/do_item_right_click_check_earlier](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/do_item_right_click_check_earlier.json) - Item tag
+
+- [the_bumblezone:dimension_teleportation/item_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_special_dedicated_compat.json) - Item tag
+
+- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant.json) - Enchantment tag
+  
+- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching.json) - Enchantment tag
+  
+- [the_bumblezone:dimension_teleportation/enchant_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/enchant_special_dedicated_compat.json) - Enchantment tag
+</blockquote></details>
+</blockquote></details>
+
+<details>
+<summary><b>🌸 Plants that Pollen Puff can spawn when hitting certain modded mobs:</b></summary><blockquote>
+
+- **Bovines and Buttercups** - [https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups](https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups)
+
+  - Moobloom mob → Spawn a flower nearby based on the Moobloom type!
+
+- **Friends and Foes** - [https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt)
+
+  - Moobloom mob → Spawn a flower nearby based on the Moobloom type! (Adult Moobloom only)
+
+  - Glare mob → Moss Carpet 
+
+- **Earth2Java** - [https://www.curseforge.com/minecraft/mc-mods/earth2java-fabric](https://www.curseforge.com/minecraft/mc-mods/earth2java-fabric)
+
+  - Moolip mob → Pink Tulip flower
+
+  - Moobloom mob → Buttercup flower
+
+  - Cluck Shroom mob → Red Mushroom
+
+  - Muddy Pig mob → Poppy flowers
+
+- **Charm** - [https://www.curseforge.com/minecraft/mc-mods/charm](https://www.curseforge.com/minecraft/mc-mods/charm)
+
+  - Moobloom mob → Spawn a vanilla flower nearby based on the Moobloom type! (Adult Moobloom only)
+
+- **Moobloom's (FlowerCow)** - [https://www.curseforge.com/minecraft/mc-mods/mooblooms-flowercow](https://www.curseforge.com/minecraft/mc-mods/mooblooms-flowercow)
+
+  - Moobloom mob → Spawn a vanilla flower nearby based on the Moobloom type! (Adult Moobloom only)
+
+- **Flowers and Mooblooms** - [https://www.curseforge.com/minecraft/mc-mods/flowers-and-mooblooms](https://www.curseforge.com/minecraft/mc-mods/flowers-and-mooblooms)
+
+  - Moobloom mob → Spawn a vanilla flower nearby based on the Moobloom type! (Adult Moobloom with fully grown flower on its back only)
+
+- **Llamarama** - [https://www.curseforge.com/minecraft/mc-mods/llamarama](https://www.curseforge.com/minecraft/mc-mods/llamarama)
+
+  - Bumble Llama mob → Poppy, Dandelion, Cornflower, or Pink Tulip flower
+
+  - Mossy Llama mob → Moss Carpet, Azalea, Flowering Azalea, or Blossom
+
+- **More Babies** - [https://www.curseforge.com/minecraft/mc-mods/more-babies](https://www.curseforge.com/minecraft/mc-mods/more-babies)
+
+  - Snow Golem mob → Spawns Pumpkin Stem plant on nearby Farmland/valid blocks if Snow Golem has Pumpkin still on its head
+
+- **Straw Golem Rebaled** - [https://www.curseforge.com/minecraft/mc-mods/straw-golem-reborn](https://www.curseforge.com/minecraft/mc-mods/straw-golem-reborn)
+
+  - Straw Golems mob → Wheat plant on nearby Farmland/valid blocks
+
+  - Strawng Golems mob → Wheat plant on nearby Farmland/valid blocks
+
+- **Mob Scarecrows** - [https://www.curseforge.com/minecraft/mc-mods/mob-scarecrows](https://www.curseforge.com/minecraft/mc-mods/mob-scarecrows)
+
+  - Default Scarecrow mob → Spawns Pumpkin Stem plant on nearby Farmland/valid blocks
+
+- **Mob Vote 2022 [Fabric] - Sniffer, Rascal, Tuff Golem** - [https://www.curseforge.com/minecraft/mc-mods/mob-vote-2022](https://www.curseforge.com/minecraft/mc-mods/mob-vote-2022)
+
+  - Sniffer mob → Moss Carpet 
+
+- **Probably Chests** - [https://www.curseforge.com/minecraft/mc-mods/probably-chests](https://www.curseforge.com/minecraft/mc-mods/probably-chests)
+
+  - Lush Mimic Chests mob → Azalea or Flowering Azalea
+
+- **Promenade** - [https://www.curseforge.com/minecraft/mc-mods/promenade](https://www.curseforge.com/minecraft/mc-mods/promenade)
+
+  - Lush Creeper mob → Azalea, Flowering Azalea, or Moss Carpet 
+
+- **Rotten Creatures** - [https://www.curseforge.com/minecraft/mc-mods/rotten-creatures](https://www.curseforge.com/minecraft/mc-mods/rotten-creatures)
+
+  - Swampy mob → Vine plant on nearby walls
+
+- **Adventurez** - [https://www.curseforge.com/minecraft/mc-mods/Adventurez](https://www.curseforge.com/minecraft/mc-mods/Adventurez)
+
+  - Red Fungus mob → Red Mushroom
+
+  - Brown Fungus mob → Brown Mushroom
+
+- **The Twilight Forest** - [https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
+
+  - Minoshroom mob → Red Mushroom
+
+  - Skeleton Druid mob → Moss Carpet
+
+- **Biome Makeover** - [https://www.curseforge.com/minecraft/mc-mods/biome-makeover](https://www.curseforge.com/minecraft/mc-mods/biome-makeover)
+
+  - Mushroom Trader mob → Green Glowshroom mushroom
+
+  - Blightbat mob → Purple Glowshroom mushroom
+
+  - Decayed mob → Vine plant on nearby walls
+
+- **Bosses of Mass Destruction** - [https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction)
+
+  - Void Blossom mob → Spore Blossom plant (Spore Blossom on nearby low ceilings)
+
+- **Better End** - [https://www.curseforge.com/minecraft/mc-mods/betterend](https://www.curseforge.com/minecraft/mc-mods/betterend)
+
+  - End Slime mob → Chorus Grass plant
+
+- **Better Nether** - [https://www.curseforge.com/minecraft/mc-mods/betternether](https://www.curseforge.com/minecraft/mc-mods/betternether)
+
+  - Jungle Skeleton mob → Jungle Plant from Better Nether
+</blockquote></details>
+
+<details>
+<summary><b>🐞 Modded mobs that can spawn in the Hanging Garden structure in the dimension:</summary></b><blockquote>
+
+- Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
+
+- This is controlled by a entity tag called 
+[the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
+</blockquote></details>
+
+<details>
+<summary><b>Friends and Foes - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt</a></b></summary><blockquote>
+
+- Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
+</blockquote></details>
+
+<details>
+<summary><b>Llamarama - <a href="https://www.curseforge.com/minecraft/mc-mods/llamarama">https://www.curseforge.com/minecraft/mc-mods/llamarama</a></b></summary><blockquote>
+
+- Throwing an Enderpearl that hits the top portion of Llamarama's Bumble Llama's hitbox will teleport players to Bumblezone dimension!
+
+- Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
+</blockquote></details>
+
+<details>
+<summary><b>Charm - <a href="https://www.curseforge.com/minecraft/mc-mods/charm">https://www.curseforge.com/minecraft/mc-mods/charm</a></b></summary><blockquote>
+
+- Honey Slime can be lured and bred with Sugar Block.
+</blockquote></details>
+
+<details>
+<summary><b>SlimyBoyos - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></b></summary><blockquote>
+
+- Honey Slime will now pickup and hold an item until death!
+</blockquote></details>
+
+<details>
+<summary><b>Supplementaries - <a href="https://www.curseforge.com/minecraft/mc-mods/supplementaries">https://www.curseforge.com/minecraft/mc-mods/supplementaries</a></b></summary><blockquote>
+
+- Supplementaries's Sugar Block will transform any source water fluid that it touches into Bumblezone's Sugar Water fluid!
+
+- Honey Slime can be lured and bred with Sugar Block.
+
+- Bee Queen will randomize trade with many of Supplementaries's dyable items!
+</blockquote></details>
+
+<details>
+<summary><b>MC Dungeons Weapons - <a href="https://www.curseforge.com/minecraft/mc-mods/mcdw">https://www.curseforge.com/minecraft/mc-mods/mcdw</a></b></summary><blockquote>
+
+- Bee Stinger from MC Dungeons Weapons mod can be used to craft and repair Bumblezone's Bee Stinger!
+</blockquote></details>
+
+<details>
+<summary><b>MC Dungeons Armors - <a href="https://www.curseforge.com/minecraft/mc-mods/mcda">https://www.curseforge.com/minecraft/mc-mods/mcda</a></b></summary><blockquote>
+
+- Throwing Enderpearl at a mob or armor stand wearing MC Dungeons Armors's Bee Nest/Beehive will teleport the thrower into Bumblezone dimension! Just be sure to hit where the armor actually is!
+
+- Controlled by this item tag: [the_bumblezone:enderpearl_teleporting/target_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/enderpearl_teleporting/target_armor.json)
+</blockquote></details>
+</blockquote></details>
