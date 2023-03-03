@@ -987,7 +987,7 @@ $\textcolor{red}{\textbf{\textsf{You may ship this mod in a modpack!}}}$
 <details>
 <summary><b>Hive Temple</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222785121-8dc7c3fc-a18a-4d0d-aae6-f6de3198dd15.png" width="525" height="285" />
+<img src="https://user-images.githubusercontent.com/40846040/222801159-d3121332-1623-4fe2-933f-e287d1a40029.png" width="525" height="285" />
 
 - A small common structure that spawns throughout Bumblezone! Though its small size makes it difficult to actually find. In it, you will find some Honey Slimes hopping around and a few low-loot Honey Cocoons. The cocoons may have a Honey Compass pointing to a mystery structure nearby. Or might have a map!
 </blockquote></details>
