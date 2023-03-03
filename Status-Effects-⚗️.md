@@ -3,6 +3,8 @@
 <details>
 <summary><b>Protection of the Hive</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222838541-5b3773d2-170c-479b-acd5-2c4c6d7fa3d3.png" width="400" />
+
 - Obtained when feeding bees or Honeycomb Brood Blocks with any item from [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
 
   - Feeding bees or brood blocks a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
@@ -25,6 +27,8 @@
 <details>
 <summary><b>Wrath of the Hive</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222838480-cd4b4b37-37f9-4196-8067-724e052aa382.png" width="400" />
+
 - Obtained when hurting a bee, taking honey from Filled Porous Honeycomb Blocks, killing a Honeycomb Brood Block, or mining a Honey Block. Entering Cell Maze without Protection of the Hive effect will give you Wrath of the Hive effect.
 
 - Wrath of the Hive will not apply if you have Protection of the Hive when taking honey from Filled Porous Honeycomb Blocks, mining a Honey Block, or entering Cell Maze structure.
@@ -39,6 +43,8 @@
 <details>
 <summary><b>Beenergized</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222837940-b4a315f6-db6c-4a26-aec9-5ddbef1ab6d0.png" width="400" />
+
 - Obtained when consuming Bee Bread or when you have used an Essence of the Bees and then go into Royal Jelly Fluid.
 
 - Will increase the flight speed of flying mobs it is applied to.
@@ -49,6 +55,8 @@
 <details>
 <summary><b>Hidden</b></summary><blockquote>
 
+<img src="https://user-images.githubusercontent.com/40846040/222838123-93436a2b-8f6c-45d7-91cf-e6c48f30f039.png" width="400" />
+
 - The effect is given when hiding in deep Piles of Pollen blocks. It is essentially Invisibility effect with mob detection without making the mob invisible.
 
 - When the Pile of Pollen is covering up to just below the mob's eye, they get Hidden 1 which makes them not detectable by other mobs until those other mobs are hit or touched. (Or hidden mob was previously seen)
@@ -58,6 +66,8 @@
 
 <details>
 <summary><b>Paralyzed</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222838054-01081bbf-3148-4bdc-8241-43e05308b264.png" width="400" />
 
 - Obtained when hit by a weapon that has Neurotoxins Enchantment.
 
