@@ -1,0 +1,182 @@
+# Structures in Bumblezone! 🏰
+
+<details>
+<summary><b>Cell Maze</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222780938-b0623682-13e0-4796-a499-bc6f164157c1.png" width="525" height="285" />
+
+- Cell Maze structure can be found throughout the dimension just above sealevel and is easily located by right clicking the air with a Honey Compass that does not have the enchanted glint look. This structure is filled with many of Bumblezone's blocks and items along with tons of loot-filled Honey Cocoon blocks! Hidden in this structure are new bee armor with special effect!
+
+- If you enter the structure without Protection of the Hive effect on or you have not yet consumed an Essence of the Bees in the past, then the structure will inflict Wrath of the Hive effect on you. Gotta keep feeding bees and brood blocks to keep the protection effect on!
+
+- Hidden in the Honey Cocoon block in Cell Maze structure is a special Honey Compass that can locate the closest Throne Pillar structure! This special compass will have the name "Honey Compass - Throne Pillar!" The Honey Cocoons usually have a very low chance of having this special compass except for the armor stand rooms which makes the cocoons have a fairly decent chance of having the compass.
+</blockquote></details>
+
+<details>
+<summary><b>Throne Pillar</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222781617-3eb0c7a2-cb30-4f34-83fc-b6e4a3660f42.png" width="525" height="285" />
+<img src="https://user-images.githubusercontent.com/40846040/222781603-f2f9c3b9-38b5-4b4e-ab6e-6f52709df49e.png" width="525" height="285" />
+
+- Throne Pillar structure spawns rarely throughout the dimension but can be located with a special Honey Compass you find in Cell maze structure. This special compass will have the name "Honey Compass - Throne Pillar!"
+
+- Within this Throne Pillar structure is a Bee Queen! Ready to do the pleasure of trading with you!
+
+- Entering this structure while being near a Bee Queen will give you Mining fatigue unless you consumed an Essence of the Bees.
+</blockquote></details>
+
+<details>
+<summary><b>Hanging Garden</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222781722-7080599a-ebd2-4ed4-9552-fdbb45a693eb.png" width="525" height="285" />
+
+- Hanging Gardens can be found throughout Bumblezone hanging around y = 128. These are a large structure that you can't miss when looking up! Some other structures might have a compass to this structure so keep your eyes peeled!
+
+- The garden is made of several platforms filled with flowers and some birch trees. In the center of the large platforms is Crystalline Flower block. This is the only source for that flower.
+
+- You may also find modded flowers spawning in this garden too! Most of the modded flowers are from the `minecraft:small_flowers` and `minecraft:tall_flowers` block tags. Sometimes you may even find modded leaves and logs in this structure! The tags that controls what blocks to use for the structures are:<br />[the_bumblezone:hanging_garden/allowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_flowers.json)<br />[the_bumblezone:hanging_garden/allowed_tall_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_tall_flowers.json) <br />[the_bumblezone:hanging_garden/allowed_leaves](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_leaves.json)<br />[the_bumblezone:hanging_garden/allowed_logs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_logs.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_flowers.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_tall_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_tall_flowers.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_leaves](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_leaves.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_logs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_logs.json)
+
+- Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug. This controlled by a entity tag called: [the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_garden/initial_spawn_entities.json) which you can use a datapack to add more mobs to!
+</blockquote></details>
+
+<details>
+<summary><b>Battle Cubes</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222781794-615c0504-83ad-4d4f-9b5f-7de1972a4e29.png" width="525" height="285" />
+<img src="https://user-images.githubusercontent.com/40846040/222781856-b4fc95a4-7fed-45fc-8358-5362a281c6d8.png" width="525" height="285" />
+
+- Beware, this structure has become infested by spiders heavily to the point it is now a nest! But hidden through inside is decent loot! And if you are lucky, you might find a Throne Compass to a Throne Pillar structure!
+
+- Only found along sealevel in open spaces. Some other structures might have a compass to this structure!
+</blockquote></details>
+
+<details>
+<summary><b>Honitel</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222781900-d6e4b729-0322-4277-85b5-3aea21e9e238.png" width="525" height="285" />
+
+- Need a rest? Come by this tall bee hotel! Inside you will find many bees enjoying their stay at this fancy hotel. If you ruffle through their belongings, you might get lucky and find a Throne Compass to a Throne Pillar structure!
+
+- Only found along sealevel in open spaces. Some other structures might have a compass to this structure!
+</blockquote></details>
+
+<details>
+<summary><b>Overgrown Flower</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222781964-25465e49-03a8-4664-8545-ec8ea6465626.png" width="525" height="285" />
+
+- A very pretty but giant flower made of Glistering Honey Crystals with some honey fluid in the center. On the tips of the petals is a Crystalline Flower for a total of 8! Begin your RNG-free enchanting journey here!
+
+- Only found in large Crystal Canyon areas. Some other structures might have a compass to this structure!
+</blockquote></details>
+
+<details>
+<summary><b>Hive Temple</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222801159-d3121332-1623-4fe2-933f-e287d1a40029.png" width="525" height="285" />
+
+- A small common structure that spawns throughout Bumblezone! Though its small size makes it difficult to actually find. In it, you will find some Honey Slimes hopping around and a few low-loot Honey Cocoons. The cocoons may have a Honey Compass pointing to a mystery structure nearby. Or might have a map!
+</blockquote></details>
+
+<details>
+<summary><b>Pollinated Streams</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222785023-47280b32-e15b-4bac-ad6a-f8f11ef53f6b.png" width="525" height="285" />
+
+- A common structure that spawns on the surface of Pollinated Fields and Pollinated Pillar biomes. It is a raised platform of small pollen-filled tunnels with flowing Sugar Water. Rarely it may have a Cave Spider spawner room. Otherwise, nothing too crazy and mainly just a small pretty decor structure.
+</blockquote></details>
+
+<details>
+<summary><b>Bee House</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222782197-0cf65178-987d-4142-999e-e4e31476f0b6.png" width="525" height="285" />
+
+- A cute bee shaped house of wool with a bee resident inside. The bee even has a bed and crafting table for the tired travelers. Stop by and say hi!
+</blockquote></details>
+
+<details>
+<summary><b>Candle Parkour</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222783253-73605f06-b827-46ff-ab8a-46bc1e255852.png" width="525" height="285" />
+
+- Uncommon but a neat structure where you can put your parkour skills to the test and a get a small bit of loot! Found along sea level of the dimension.
+</blockquote></details>
+
+<details>
+<summary><b>Stinger Spear Shrine</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222783164-2b44e820-8300-4d18-9038-c60d1a2f8520.png" width="525" height="285" />
+
+- A tiny shrine with a collectable Stinger Spear in center that has a tiny bit of lore. Also has Smite 5 enchantment!
+</blockquote></details>
+
+<details>
+<summary><b>Ice Monolith</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222785172-61c9b4c7-7b31-4fa6-b798-ed205623bd6a.png" width="525" height="285" />
+
+- A strange oddity in this hive dimension. 3 bees and 3 Beehemoths are trapped frozen in ice! Free them!
+</blockquote></details>
+
+<details>
+<summary><b>Pirate Ship</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222783107-7b9a6b7d-27d6-4629-82a2-9053dd94acdc.png" width="525" height="285" />
+
+- ARRR!!! Hijack this ship and collect the loot! The bees here all have pirate names. Some real names. Some fictional names from a popular pirate movie. But in the captain's quarters, you'll find they have a very nice small stash of gold! And in the belly of the ship is a Honey Compass that points to another structure!
+
+- Can only be found in the Sugar Water Canal biome
+</blockquote></details>
+
+<details>
+<summary><b>Dance Floor</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222783038-dccfaea4-f6ab-4767-96a5-70dfc906c13b.png" width="525" height="285" />
+
+- A tiny stage ready for some grooving to happen! You will find a Bumblezone exclusive Music Disc next to a Jukebox on the DJ platform. And don't forget to check out the wardrobe behind you for a good costume to wear during the party!
+</blockquote></details>
+
+<details>
+<summary><b>Cannon Range</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222782951-e658b8c7-fec6-4d41-b837-42bfa168c772.png" width="525" height="285" />
+
+- Scattered rarely around sealevel for the dimension, you may stumble across this range for testing your aim with the Crystal Cannon or Bow with Stingers ammo. If your aim is true, you might get a nice small surprise!
+</blockquote></details>
+
+<details>
+<summary><b>Honey Fountain</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222785211-de4dd829-c0f6-4a85-8d5d-063939cdd0a5.png" width="525" height="285" />
+
+- Make a wish for this small fountain that spawns around sealevel for the dimension! Peer into the fountain and you might see something shine!
+</blockquote></details>
+
+<details>
+<summary><b>Honey Cave Room</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222782669-0cc07c5d-e5e0-46e8-a05a-3e0ac960f15d.png" width="525" height="285" />
+
+- A difficult to find but common tiny structure that spawns in all Bumblezone biomes. It is a medium sized cave-like room with 2 Beehemoths in it, some Honey Cocoons, and some Honey Fluid. Otherwise, nothing too crazy and mainly just a hidden small decor structure.
+</blockquote></details>
+
+<details>
+<summary><b>Bee Dungeons</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222782613-58c7bfe3-0384-43d4-8df1-a9d8c8b9da8a.png" width="525" height="285" />
+
+- Not technically a structure (it is a feature like vanilla dungeons) but can be found in caves throughout Bumblezone
+
+- They are filled with Honey Crystal Blocks, Sugar Water, and lit Candles! It also has lots of Honeycomb Brood Blocks and may have a Honey Cocoon block with items inside!
+</blockquote></details>
+
+<details>
+<summary><b>Spider Infested Bee Dungeons</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222782529-52b9aeed-72d5-43bd-94a6-92439b7def6d.png" width="525" height="285" />
+
+- Not technically a structure (it is a feature like vanilla dungeons) but can rarely be found in caves throughout Bumblezone. Much harder to find that regular Bee Dungeons
+
+- They are filled with Honey Crystal Blocks, unlit Candles, Empty Honeycomb Brood Blocks, Cobwebs, Spider Spawner, and Cave Spider Spawners. Also may have a Honey Cocoon block with items inside. These dungeons can make a great XP, Spider Eyes, and String farm!
+</blockquote></details>
+</blockquote></details>
