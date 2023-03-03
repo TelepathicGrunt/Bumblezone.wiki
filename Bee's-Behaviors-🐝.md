@@ -26,4 +26,4 @@
 
 - While holding a Bee Stinger item, right clicking a bee without a stinger will put a stinger onto the bee! (Should work with modded bees too)
 
-- If you are lucky, you may find vanilla bees wearing special pajamas! Special thanks to Shy for one pajama! https://www.curseforge.com/minecraft/texture-packs/shy-trans-bee
+- If you are lucky, you may find vanilla bees wearing special pajamas! Special thanks to Shy for making some pajamas! https://www.curseforge.com/minecraft/texture-packs/shy-trans-bee
