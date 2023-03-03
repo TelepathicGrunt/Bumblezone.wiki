@@ -277,7 +277,7 @@
 <details>
 <summary><b>Bee Cannon</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222831343-8e1404d8-a09e-45af-a3a9-1afda4776d86.png" width="350" />
+<img src="https://user-images.githubusercontent.com/40846040/222834809-6795341b-9b05-4752-9d64-5ae24a28cb55.png" width="350" />
 
 - This cannon lets you store bees you right click into the item up to 3 bees! If you hold right button and then release, you fire the bees! Any non-bee mob you are looking at will be attacked by the bees!
 
@@ -290,6 +290,8 @@
 
 <details>
 <summary><b>Crystal Cannon</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222835666-3ec97cfd-6137-4caf-9037-5e298356efc5.png" width="350" />
 
 - This high-knockback, high-damage cannon lets you store Honey Crystal Shards from your inventory into the item! If you hold right button and then release, you fire the crystals!
 
