@@ -1,4 +1,4 @@
-# Status effects available ⚗️
+# Status effects that you might get with this mod ⚗️
 
 <details>
 <summary><b>Protection of the Hive</b></summary><blockquote>
