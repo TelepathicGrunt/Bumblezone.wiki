@@ -1,6 +1,10 @@
 # Behaviors of Bees within Bumblezone dimension! 🐝
 
-- Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of Wrath of the Hive and nearby Bees will attack them in The Bumblezone dimension. Many modded beetles, spiders, dragonflies, and bears will be affected. This can be changed by editing or overriding these entity tag files by datapack:<br /> [the_bumblezone:bee_aggression_in_dimension/always_angry_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/always_angry_at.json)<br /> [the_bumblezone:bee_aggression_in_dimension/forced_calm_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/forced_calm_at.json)
+- Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of Wrath of the Hive and nearby Bees will attack them in The Bumblezone dimension. Many modded beetles, spiders, dragonflies, and bears will be affected. This can be changed by editing or overriding these entity tag files by datapack:
+
+  - [the_bumblezone:bee_aggression_in_dimension/always_angry_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/always_angry_at.json)
+
+  - [the_bumblezone:bee_aggression_in_dimension/forced_calm_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/forced_calm_at.json)
 
 - Any mob or player damaging a bee in The Bumblezone dimension will get Wrath of the Hive effect and a bunch of angry bees coming after them.
 
