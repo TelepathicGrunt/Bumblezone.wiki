@@ -59,7 +59,7 @@
 
 - The effect is given when hiding in deep Piles of Pollen blocks. It is essentially Invisibility effect with mob detection without making the mob invisible.
 
-- When the Pile of Pollen is covering up to just below the mob's eye, they get Hidden 1 which makes them not detectable by other mobs until those other mobs are hit or touched. (Or hidden mob was previously seen)
+- When the Pile of Pollen is covering up to just below the mob's eye, they get Hidden 1 which makes them not detectable by other mobs until those other mobs are hit or touched. (If the hidden mob/player was already previously seen by a mob, the viewing mobs will still attack the hiding mob/player)
 
 - When the Pile of Pollen covers the mob's eyes, they get Hidden 2 which now also will make swarms of angry bees lose track of where the hidden mob went!
 </blockquote></details>
