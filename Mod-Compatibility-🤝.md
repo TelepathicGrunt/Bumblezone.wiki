@@ -349,7 +349,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Resourceful Bees (Alpha jar)</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/resourceful-bees">https://www.curseforge.com/minecraft/mc-mods/resourceful-bees</a></summary><blockquote>
+<summary><b>Resourceful Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/resourceful-bees">https://www.curseforge.com/minecraft/mc-mods/resourceful-bees</a></summary><blockquote>
 
 - Enderpearls thrown at their hive blocks or their Tier 1-4 Apairy will teleport you to The Bumblezone!
 
