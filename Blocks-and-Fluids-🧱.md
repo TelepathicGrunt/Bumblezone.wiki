@@ -353,8 +353,6 @@
 
 - Heals bees that touch source Honey Fluid while slowing all mobs in it.
 
-- Non-player mobs, fishing bobbers, and boats sink in the honey fluid making it a nasty tasty trap!
-
 - Reacts with lava to create Sugar Infused Stone/Sugar Infused Cobblestone.
 
 - Turns Water source blocks into Sugar Infused Water when water touches Honey Fluid.
@@ -370,8 +368,6 @@
 - Flows slowly in a cool unique way downwards but does not renew itself like Water does.
 
 - Heal any hurt bee that flies into the fluid and give them a Beenergized and Regenerative effect.
-
-- Non-player mobs, fishing bobbers, and boats sink in the royal jelly fluid making it a nasty tasty trap!
 
 - Reacts with lava to create Sugar Infused Stone/Sugar Infused Cobblestone.
 
