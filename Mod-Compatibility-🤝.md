@@ -305,7 +305,8 @@
 </blockquote></details>
 
 <details>
-<summary><b>[JEI](https://www.curseforge.com/minecraft/mc-mods/jei) and [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)</b></summary><blockquote>
+<summary><b><a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a></b></summary><blockquote>
+
 - All of Bumblezone’s blocks, items, and fluids have an info page about them in both recipe viewer mods. Can see details of Bumblezone’s stuff while in-game!
 
 - Bee Queen trades are visible in both recipe viewers mods! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
@@ -594,7 +595,8 @@
 </blockquote></details>
 
 <details>
-<summary><b>[JEI](https://www.curseforge.com/minecraft/mc-mods/jei), [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items), and [EMI](https://www.curseforge.com/minecraft/mc-mods/emi)</b></summary><blockquote>
+<summary><b> <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a></b></summary><blockquote>
+
 - All of Bumblezone’s blocks, items, and fluids have an info page about them in all 3 recipe viewer mods. Can see details of Bumblezone’s stuff while in-game!
 
 - Bee Queen trades are visible in all 3 recipe viewer mods! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
