@@ -246,6 +246,8 @@
 
   - Alpha Shroom mob → Red and Brown Mushroom
 
+  - Ent mob → Oak Sapling
+
 - **Biome Makeover** - [https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge](https://www.curseforge.com/minecraft/mc-mods/biome-makeover-forge)
 
   - Mushroom Trader mob → Green Glowshroom mushroom
