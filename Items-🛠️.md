@@ -87,9 +87,9 @@
 
 - Will make pandas sneeze if thrown at them.
 
-- If it hits an unpollinated bee, it will pollinate them (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated)
+- If it hits an unpollinated bee, it will pollinate them (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated)
 
-- If it hits a flower, the flower may reproduce! (Use [the_bumblezone:pollen_puff/multiplying_forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/pollen_puff/multiplying_forced_disallowed_flowers.json) block tag to prevent certain flowers from being able to be reproduced by pollen puff)
+- If it hits a flower, the flower may reproduce! (Use [the_bumblezone:pollen_puff/multiplying_forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/pollen_puff/multiplying_forced_disallowed_flowers.json) block tag to prevent certain flowers from being able to be reproduced by pollen puff)
 
 - If it hits Mooshrooms, it may spawn small mushrooms nearby if the mushroom can be placed! Red Mooshrooms spawns Red Mushrooms and Brown Mooshrooms spawn Brown Mushrooms. More mobs that spawn plants when hit can be introduced by adding new json files to \data\the_bumblezone\bz_pollen_puff_entity_flowers\ folder in a datapack. (Also, did you know a Red Mooshroom turns into a brown Mooshroom when struck by lighting??? I sure as heck didn't lol...)
 
@@ -149,7 +149,7 @@
 
 - The shield can be repaired with Honey Crystal Shards and the recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
 
-- The valid items for repairing the shield can be changed with a datapack overriding the [the_bumblezone:repair_items/honey_crystal_shield](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/honey_crystal_shield.json) item tag.
+- The valid items for repairing the shield can be changed with a datapack overriding the [the_bumblezone:repair_items/honey_crystal_shield](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/honey_crystal_shield.json) item tag.
 
 - Any mob that physically hits your shield when you're blocking will apply a 8 second strong slowness effect on the mob due to the honey's stickiness!
 
@@ -169,7 +169,7 @@
 
 - This item can be enchanted with Impaling, Loyalty, Potent Poison, Neurotoxins, Smite, Unbreaking, Mending, and Curse of the Vanishing!
 
-- Can be repaired by Bee Stinger or Flint and inflicts short weak poison on any non-undead mob it hits. The poison can be greatly boosted with the Potent Poison enchantment. (Repair items can be changed with a datapack overriding the [the_bumblezone:repair_items/stinger_spear](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/stinger_spear.json) item tag)
+- Can be repaired by Bee Stinger or Flint and inflicts short weak poison on any non-undead mob it hits. The poison can be greatly boosted with the Potent Poison enchantment. (Repair items can be changed with a datapack overriding the [the_bumblezone:repair_items/stinger_spear](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/stinger_spear.json) item tag)
 
 - Has 1 dedicated enchantment for it called Neurotoxins that can paralyze non-undead mobs. See Enchantment section for more info.
 </blockquote></details>
@@ -187,7 +187,7 @@
 
 - Nausea effect duration will also decrease twice as fast when this armor is on and Poison status effect duration will be slightly decreased.
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
 - While having all four bee armor on, the bee outlining range will be increased and will remain glowing for a brief time after standing up.
 
@@ -207,7 +207,7 @@
 
 - Getting Beenergized effect from consuming Bee Bread will improve flight speed and duration!
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
 - Flight time will be further boosted significantly if all four bee armor is on!
 
@@ -229,7 +229,7 @@
 
 - Crouch to spawn a Pollen Puff when the leggings is full of pollen.
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
 - If all four bee armor is on, chance of collecting pollen from flowers is improved and Slowness effect duration will decrease twice as fast now!
 
@@ -243,13 +243,13 @@
 
 - Found in Cell Maze structure and comes in 2 variants.
 
-- These boots will automine many kinds of wood, beehive, honeycomb blocks that you are standing on when you look down and hold crouch while standing in center of the block! (What blocks the boots can mine is controlled by the [the_bumblezone:carpenter_bee_boots/mineables](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/carpenter_bee_boots/mineables.json) block tag)
+- These boots will automine many kinds of wood, beehive, honeycomb blocks that you are standing on when you look down and hold crouch while standing in center of the block! (What blocks the boots can mine is controlled by the [the_bumblezone:carpenter_bee_boots/mineables](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/carpenter_bee_boots/mineables.json) block tag)
 
 - The boots can be enchanted with the normal boot enchantments but can also be enchanted with Efficiency, Silk Touch, and Fortune. To go with Efficiency, the boots also mines faster when you have the full bee armor set on or have Beenergized status effect. These mining speed boosts do stack.
 
-- The boots will also let you briefly hang on walls made of wood, beehive, or honeycomb blocks allowing you to wall jump or wall run! (What blocks the boots can wallhang on is by the [the_bumblezone:carpenter_bee_boots/climbables](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/carpenter_bee_boots/climbables.json) block tag)
+- The boots will also let you briefly hang on walls made of wood, beehive, or honeycomb blocks allowing you to wall jump or wall run! (What blocks the boots can wallhang on is by the [the_bumblezone:carpenter_bee_boots/climbables](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/carpenter_bee_boots/climbables.json) block tag)
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
 - If all four bee armor is on, boots mining speed and wallhanging time is increased!
 
@@ -283,7 +283,7 @@
 
 - This can be crafted from Sugar Infused Stone (**s**), Sugar Infused Cobblestone (**c**), and Gunpowder (**g**) in this shape:<br />**s&nbsp;&nbsp;&nbsp;s**<br />**sgs**<br />**csc**
 
-- Can be repaired by Sugar Infused Stone and Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_cannon.json) item tag)
+- Can be repaired by Sugar Infused Stone and Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_cannon.json) item tag)
 
 - Can also be enchanted with Unbreaking, Mending, Curse of the Vanishing, and Quick Charge.
 </blockquote></details>
@@ -297,7 +297,7 @@
 
 - This can be crafted from Honey Crystal Shards (**c**), Honey Crystal (**h**), and Bee Cannon (**b**) in this shape:<br />**cbc**<br />**&nbsp;&nbsp;&nbsp;h**
 
-- Can be repaired by Honey Crystal Shards, Sugar Infused Stone, or Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/crystal_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/crystal_cannon.json) item tag)
+- Can be repaired by Honey Crystal Shards, Sugar Infused Stone, or Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/crystal_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/crystal_cannon.json) item tag)
 
 - Can also be enchanted with Quick Charge, Punch, Power, and Piercing enchantments along with Unbreaking, Curse of the Vanishing, and Mending.
 </blockquote></details>
