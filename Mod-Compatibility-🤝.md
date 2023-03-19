@@ -1,13 +1,13 @@
 # Compatibility between Bumblezone and other mods! 🤝
 
 <details>
-<summary><b>Forge 1.19.2 & 1.19.3 MC</b></summary><blockquote>
+<summary><b>Forge 1.19.2 & 1.19.4 MC</b></summary><blockquote>
 <details>
 <summary><b>🟠🏃‍♀️🔵 Dimension teleportation compatibility with other mods:</b></summary><blockquote>
 
-- [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) when using a spell with **Blink**. **Projectile + Blink** will work. **Orbit + Sensitive + Blink** will work. **Touch + Blink** will work if crouch clicking Beehive/Bee Nest. **Underfoot + Blink** will also work if standing on Beehive/Bee Nest. The projectiles are controlled by [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) entity type tag. Touch and Underfoot are controlled by [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) item tag only if player is holding the tagged spell books.
+- [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) when using a spell with **Blink**. **Projectile + Blink** will work. **Orbit + Sensitive + Blink** will work. **Touch + Blink** will work if crouch clicking Beehive/Bee Nest. **Underfoot + Blink** will also work if standing on Beehive/Bee Nest. The projectiles are controlled by [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) entity type tag. Touch and Underfoot are controlled by [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) item tag only if player is holding the tagged spell books.
 
-- [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental) when using spells with **Blink**. **Arc Projectile + Blink** will work. **Homing Projectile + Blink** will work. The projectiles are controlled by [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) entity type tag.
+- [Ars Elemental](https://www.curseforge.com/minecraft/mc-mods/ars-elemental) when using spells with **Blink**. **Arc Projectile + Blink** will work. **Homing Projectile + Blink** will work. The projectiles are controlled by [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) entity type tag.
 
 - [Origins (Forge)](https://www.curseforge.com/minecraft/mc-mods/origins-forge)'s Enderian ability to throw Ender Pearls at Beehive/Bee Nest block or tagged entity
 
@@ -42,31 +42,31 @@
 <details>
 <summary><b>These mod compat behavior is controlled by the following tags which you can configure to work with more mod's items or projectiles:</b></summary><blockquote>
 
-- [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) - Entity tag
+- [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) - Entity tag
 
-- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere.json) - Entity tag
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere.json) - Entity tag
 
-- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_high.json) - Entity tag
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_high.json) - Entity tag
  
-- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_low](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_low.json) - Entity tag
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_low](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_low.json) - Entity tag
  
-- [the_bumblezone:dimension_teleportation/target_armor_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_armor_hit_by_teleport_projectile.json) - Item tag
+- [the_bumblezone:dimension_teleportation/target_armor_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_armor_hit_by_teleport_projectile.json) - Item tag
  
-- [the_bumblezone:dimension_teleportation/target_with_held_item_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_with_held_item_hit_by_teleport_projectile.json) - Item tag
+- [the_bumblezone:dimension_teleportation/target_with_held_item_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_with_held_item_hit_by_teleport_projectile.json) - Item tag
 
-- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) - Item tag
+- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) - Item tag
   
-- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive_crouching.json) - Item tag
+- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive_crouching.json) - Item tag
  
-- [the_bumblezone:dimension_teleportation/do_item_right_click_check_earlier](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/do_item_right_click_check_earlier.json) - Item tag
+- [the_bumblezone:dimension_teleportation/do_item_right_click_check_earlier](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/do_item_right_click_check_earlier.json) - Item tag
 
-- [the_bumblezone:dimension_teleportation/item_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_special_dedicated_compat.json) - Item tag
+- [the_bumblezone:dimension_teleportation/item_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_special_dedicated_compat.json) - Item tag
 
-- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant.json) - Enchantment tag
+- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant.json) - Enchantment tag
   
-- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching.json) - Enchantment tag
+- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching.json) - Enchantment tag
   
-- [the_bumblezone:dimension_teleportation/enchant_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/enchant_special_dedicated_compat.json) - Enchantment tag
+- [the_bumblezone:dimension_teleportation/enchant_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/enchant_special_dedicated_compat.json) - Enchantment tag
 </blockquote></details>
 </blockquote></details>
 
@@ -76,7 +76,7 @@
 
 - **Pokecube** - [https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi](https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi)
 
-  - Throwing Pollen Puff at many of Pokecube's flower/plant Pokemon now spawn flowers or plants nearby at times! Experiment to see what Pokemon spawns what! Full list of mobs and plants can be found here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json)
+  - Throwing Pollen Puff at many of Pokecube's flower/plant Pokemon now spawn flowers or plants nearby at times! Experiment to see what Pokemon spawns what! Full list of mobs and plants can be found here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/bz_pollen_puff_entity_flowers/pokecube.json)
 
 - **Bovines and Buttercups** - [https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups](https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups)
 
@@ -299,7 +299,7 @@
 - Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
 
 - This is controlled by a entity tag called 
-[the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
+[the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
 </blockquote></details>
 
 <details>
@@ -353,11 +353,11 @@
 
 - Enderpearls thrown at their hive blocks or their Tier 1-4 Apairy will teleport you to The Bumblezone!
 
-- Resourceful Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. The spawnrates or complete disabling of this feature can be done in Bumblezone's config file. The types of bees that can spawn is controlled by these two entity tags:<br />[the_bumblezone:resourcefulbees/spawnable_from_chunk_creation](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_chunk_creation.json)<br /> [the_bumblezone:resourcefulbees/spawnable_from_brood_block](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_brood_block.json)
+- Resourceful Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. The spawnrates or complete disabling of this feature can be done in Bumblezone's config file. The types of bees that can spawn is controlled by these two entity tags:<br />[the_bumblezone:resourcefulbees/spawnable_from_chunk_creation](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_chunk_creation.json)<br /> [the_bumblezone:resourcefulbees/spawnable_from_brood_block](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_brood_block.json)
 
-- Resourceful Bees's many Honeycomb variants will spawn in The Bumblezone dimension! Some combs spawn at different height ranges and rarity so explore around! The kinds of comb veins that can spawn are controlled by this worldgen placedfeature tag:<br /> [the_bumblezone:resourceful_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/resourceful_bees_combs.json)
+- Resourceful Bees's many Honeycomb variants will spawn in The Bumblezone dimension! Some combs spawn at different height ranges and rarity so explore around! The kinds of comb veins that can spawn are controlled by this worldgen placedfeature tag:<br /> [the_bumblezone:resourceful_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/resourceful_bees_combs.json)
 
-- Bee Dungeons can spawn many bright colored combs and some honeycomb variants can only spawn in Spider Infested Bee Dungeons! These combs are controlled by these block tags:<br /> [the_bumblezone:resourcefulbees/spawns_in_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_bee_dungeons.json)<br /> [the_bumblezone:resourcefulbees/spawns_in_spider_infested_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_spider_infested_bee_dungeons.json)
+- Bee Dungeons can spawn many bright colored combs and some honeycomb variants can only spawn in Spider Infested Bee Dungeons! These combs are controlled by these block tags:<br /> [the_bumblezone:resourcefulbees/spawns_in_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_bee_dungeons.json)<br /> [the_bumblezone:resourcefulbees/spawns_in_spider_infested_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_spider_infested_bee_dungeons.json)
 
 - See config for changing rates and broad disabling of these comb and bee spawning features.
 
@@ -398,7 +398,7 @@
 <summary><b>Dreamland Biomes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes">https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes</a></summary><blockquote>
 
 - Throwing an Enderpearl at the top portion of the Bumble Beast mob will teleport players to Bumblezone dimension!
-&nbsp;Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
+&nbsp;Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
 
 - Bee Queen will trade for the Bumble Block from Dreamland Biomes.
 </blockquote></details>
@@ -406,7 +406,7 @@
 <details>
 <summary><b>Token Enchanter</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/token-enchanter">https://www.curseforge.com/minecraft/mc-mods/token-enchanter</a></summary><blockquote>
 
-- Bumblezone's Enchantments can be crafted from tokens! See this file for what the recipe ingredients json are: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.3-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.3-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token)
+- Bumblezone's Enchantments can be crafted from tokens! See this file for what the recipe ingredients json are: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token)
 
 - Comb Cutter is crafted from Gold Token + 5 honeycomb tagged items (not the block) + 1 Blaze Powder
 
@@ -419,7 +419,7 @@
 
 
 <details>
-<summary><b>Fabric/Quilt 1.19.2 & 1.19.3 MC</b></summary><blockquote>
+<summary><b>Fabric/Quilt 1.19.2 & 1.19.4 MC</b></summary><blockquote>
 
 <details>
 <summary><b>🟠🏃‍♀️🔵 Dimension teleportation compatibility with other mods:</b></summary><blockquote>
@@ -443,31 +443,31 @@
 <details>
 <summary><b>These mod compat behavior is controlled by the following tags which you can configure to work with more mod's items or projectiles:</b></summary><blockquote>
 
-- [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) - Entity tag
+- [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) - Entity tag
 
-- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere.json) - Entity tag
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere.json) - Entity tag
 
-- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_high.json) - Entity tag
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_high.json) - Entity tag
  
-- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_low](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_low.json) - Entity tag
+- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_low](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_low.json) - Entity tag
  
-- [the_bumblezone:dimension_teleportation/target_armor_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_armor_hit_by_teleport_projectile.json) - Item tag
+- [the_bumblezone:dimension_teleportation/target_armor_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_armor_hit_by_teleport_projectile.json) - Item tag
  
-- [the_bumblezone:dimension_teleportation/target_with_held_item_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_with_held_item_hit_by_teleport_projectile.json) - Item tag
+- [the_bumblezone:dimension_teleportation/target_with_held_item_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_with_held_item_hit_by_teleport_projectile.json) - Item tag
 
-- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) - Item tag
+- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) - Item tag
   
-- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive_crouching.json) - Item tag
+- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive_crouching.json) - Item tag
  
-- [the_bumblezone:dimension_teleportation/do_item_right_click_check_earlier](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/do_item_right_click_check_earlier.json) - Item tag
+- [the_bumblezone:dimension_teleportation/do_item_right_click_check_earlier](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/do_item_right_click_check_earlier.json) - Item tag
 
-- [the_bumblezone:dimension_teleportation/item_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_special_dedicated_compat.json) - Item tag
+- [the_bumblezone:dimension_teleportation/item_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_special_dedicated_compat.json) - Item tag
 
-- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant.json) - Enchantment tag
+- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant.json) - Enchantment tag
   
-- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching.json) - Enchantment tag
+- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching.json) - Enchantment tag
   
-- [the_bumblezone:dimension_teleportation/enchant_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/enchant_special_dedicated_compat.json) - Enchantment tag
+- [the_bumblezone:dimension_teleportation/enchant_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/enchant_special_dedicated_compat.json) - Enchantment tag
 </blockquote></details>
 </blockquote></details>
 
@@ -581,7 +581,7 @@
 - Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
 
 - This is controlled by a entity tag called 
-[the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
+[the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
 </blockquote></details>
 
 <details>
@@ -595,7 +595,7 @@
 
 - Throwing an Enderpearl that hits the top portion of Llamarama's Bumble Llama's hitbox will teleport players to Bumblezone dimension!
 
-- Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
+- Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
 </blockquote></details>
 
 <details>
@@ -631,6 +631,6 @@
 
 - Throwing Enderpearl at a mob or armor stand wearing MC Dungeons Armors's Bee Nest/Beehive will teleport the thrower into Bumblezone dimension! Just be sure to hit where the armor actually is!
 
-- Controlled by this item tag: [the_bumblezone:enderpearl_teleporting/target_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/enderpearl_teleporting/target_armor.json)
+- Controlled by this item tag: [the_bumblezone:enderpearl_teleporting/target_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/enderpearl_teleporting/target_armor.json)
 </blockquote></details>
 </blockquote></details>
