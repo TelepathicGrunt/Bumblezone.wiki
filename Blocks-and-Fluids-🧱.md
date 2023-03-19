@@ -357,6 +357,8 @@
 
 - Reacts with any neighboring non-honey/non-lava fluid to create Glistering Honey Crystal blocks!
 
+- Reacts with any neighboring lava fluid to create Sugar Infused Stone or Sugar Infused Cobblestone blocks
+
 - Source blocks can be picked up by bucket or turned into a non-source block by using a glass bottle on it. (Dispensers with bucket and glass bottles can pick it up too)
 </blockquote></details>
 
@@ -370,6 +372,8 @@
 - Heal any hurt bee that flies into the fluid and give them a Beenergized and Regenerative effect.
 
 - Reacts with any neighboring non-honey/non-lava fluid to create Glistering Honey Crystal blocks!
+
+- Reacts with any neighboring lava fluid to create Sugar Infused Stone or Sugar Infused Cobblestone blocks
 
 - Source blocks can be picked up by bucket or turned into a non-source block by using a glass bottle on it. (Dispensers with bucket and glass bottles can pick it up too)
 </blockquote></details>
