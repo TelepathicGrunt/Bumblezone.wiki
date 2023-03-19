@@ -9,17 +9,17 @@
 
 - Honey Slimes will spawn throughout The Bumblezone and sometimes from Honeycomb Brood Blocks.
 
-- They are passive mobs until they are hit. Then they will chase you for a bit!
+- They are passive mobs until they are hit. Then they will chase you for a bit! If killed, nearby Honey Slimes will now get aggressive towards you.
 
 - Using a Glass Bottle on Honey Slime will give you a Honey Bottle but make the Honey Slime angry! They will regain their honey state over time but can be sped up by having them move over Honey, Filled Porous Honeycomb, Sticky Honey Residue, Sticky Honey Redstone, or Honeycomb Brood blocks.
-
-- When covered in honey, they can fall from higher heights and take no or reduced damage!
-
-- They can be lured with Sugar and fed it to breed with other Honey Slime mobs.
 
 - They can be lured with Sugar and fed it to breed with other Honey Slime mobs. Some mod's raw sugar items can also be used! See or edit the [the_bumblezone:mob_luring/honey_slime](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/mob_luring/honey_slime.json) item tag that controls what items the Honey Slime loves.
 
 - Using a Honey Block or Honey Bucket on vanilla's Slime mob that are small or medium sized will turn them into passive Honey Slimes! Making the Honey Slime available outside the Bumblezone dimension! You can control what items can create Honey Slime with the [the_bumblezone:turn_slime_to_honey_slime](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/turn_slime_to_honey_slime.json) tag.
+
+- If adult is killed, it will split into 2 to 4 baby Honey Slimes! If adult had honey already harvested, then it will split into 2 to 4 tiny normal Slimes when killed. Nearby Honey Slimes will still get mad at you for splitting up the adult Honey Slime
+
+- When covered in honey, they can fall from higher heights and take no or reduced damage!
 
 - WARNING: Keep away from Frogs! Frogs will eat this poor mob!
 </blockquote></details>
