@@ -21,7 +21,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**The Bumblezone** is a bee dimension filled with many brand new bee-related blocks! There's even quite a few structures to explore and a unique bee armor you can obtain! If you are lucky, you may find a special Throne-Locating Honey Compasses from certain structures that leads you to a **Bee Queen**! The dimension itself is modeled after the inside of beehives but with many unique twists such as pollen-filled areas or valleys of honey crystals! Check the **Bumblezone advancements tab** for how to enter dimension and what to do!
 
-&nbsp;&nbsp;&nbsp;&nbsp;Also, you will find bees are extremely protective of their honey in this dimension. If you mine vanilla's Honey Block, destroy or take honey from Honeycomb Brood Block, or you hit a bee, all bees around you will get many buffs and will become VERY angry at you because you now have the **Wrath of the Hive** effect! But by feeding bees or the Honeycomb Brood Blocks with [the honey foods](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) that you have, you might be able to calm them down. By feeding bees or that brood block, you get **Protection of the Hive** that makes bees defend you against anyone attacking you! *(You can nerf the bees in the config if you find them too strong!)*
+&nbsp;&nbsp;&nbsp;&nbsp;Also, you will find bees are extremely protective of their honey in this dimension. If you mine vanilla's Honey Block, destroy or take honey from Honeycomb Brood Block, or you hit a bee, all bees around you will get many buffs and will become VERY angry at you because you now have the **Wrath of the Hive** effect! But by feeding bees or the Honeycomb Brood Blocks with [the honey foods](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) that you have, you might be able to calm them down. By feeding bees or that brood block, you get **Protection of the Hive** that makes bees defend you against anyone attacking you! *(You can nerf the bees in the config if you find them too strong!)*
 
 &nbsp;
 
@@ -32,7 +32,7 @@
 ***
 
 
-## **🐝 WHAT DOES THIS MOD ADD IN 1.19.2 & 1.19.3? 🐝**
+## **🐝 WHAT DOES THIS MOD ADD IN 1.19.2 & 1.19.4? 🐝**
 
 ![An image that organizes and shows off all of the items and blocks that The Bumblezone has added](https://user-images.githubusercontent.com/40846040/211060255-e114b6cf-1e88-42b1-9727-82c83c9d6694.png)
 
@@ -66,9 +66,9 @@
 &nbsp;  To reach **most of this mod's config files**, go into the **config** folder above the mods to find them. These config files will be applied to all worlds. 
 &nbsp;  There are several config options currently for the mod. Some affects the dimension and lets you control how bright the fog is some affect teleportation like whether exiting the dimension will always place you back at Overworld instead of previous dimension you came from. Many other configs lets you customize the Wrath of the Hive effect so you can change how long it lasts and more! Lots of options! Take a look at the configs and let me know if there's any config option that would be super helpful for you to have with this mod. :)
 
-&nbsp;  However, some of the customizations for this mod are in JSON so you just need to make a datapack to override those settings. In fact, some tags used in this mod can be used to change many behaviors of this mod like armor repair items! Or change what blocks and items anger bees! Here's the files that a datapack can override: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.3-Arch/common/src/main/resources/data/the_bumblezone](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.3-Arch/common/src/main/resources/data/the_bumblezone)
+&nbsp;  However, some of the customizations for this mod are in JSON so you just need to make a datapack to override those settings. In fact, some tags used in this mod can be used to change many behaviors of this mod like armor repair items! Or change what blocks and items anger bees! Here's the files that a datapack can override: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/common/src/main/resources/data/the_bumblezone](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/common/src/main/resources/data/the_bumblezone)
 
-The ID for the dimension is **the_bumblezone:the_bumblezone** if you need it. And if you need to see the lang file for this mod for translations, check out the [en_us.json file here](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.3-Arch/common/src/main/resources/assets/the_bumblezone/lang/en_us.json).
+The ID for the dimension is **the_bumblezone:the_bumblezone** if you need it. And if you need to see the lang file for this mod for translations, check out the [en_us.json file here](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/assets/the_bumblezone/lang/en_us.json).
 
 
 ***
