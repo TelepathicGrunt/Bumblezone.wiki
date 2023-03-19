@@ -305,6 +305,13 @@
 </blockquote></details>
 
 <details>
+<summary><b>[JEI](https://www.curseforge.com/minecraft/mc-mods/jei) and [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)</b></summary><blockquote>
+- All of Bumblezone’s blocks, items, and fluids have an info page about them in both recipe viewer mods. Can see details of Bumblezone’s stuff while in-game!
+
+- Bee Queen trades are visible in both recipe viewers mods! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
+</blockquote></details>
+
+<details>
 <summary><b>Friends and Foes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></summary><blockquote>
 
 - Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
@@ -584,6 +591,13 @@
 
 - This is controlled by a entity tag called 
 [the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
+</blockquote></details>
+
+<details>
+<summary><b>[JEI](https://www.curseforge.com/minecraft/mc-mods/jei), [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items), and [EMI](https://www.curseforge.com/minecraft/mc-mods/emi)</b></summary><blockquote>
+- All of Bumblezone’s blocks, items, and fluids have an info page about them in all 3 recipe viewer mods. Can see details of Bumblezone’s stuff while in-game!
+
+- Bee Queen trades are visible in all 3 recipe viewer mods! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
 </blockquote></details>
 
 <details>
