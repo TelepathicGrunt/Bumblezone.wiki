@@ -1,8 +1,8 @@
 # Entering and exiting Bumblezone dimension! 🟠🏃‍♀️🔵
 
-- The Bumblezone dimension is entered by throwing Enderpearl at a Bee Hive/Beenest or by being squished into a Bee Hive/Beenest by a Piston. Any vehicle or mount you are riding when Piston-pushed into a hive will also be teleported with you to the dimension! There are lots of options to configure this behavior in the config files including requiring a specific block under the Beehives/Bee Nests to work. 
+- **You can enter the dimension** by throwing Enderpearl at a Bee Hive/Beenest or by being squished into a Bee Hive/Beenest by a Piston. Any vehicle or mount you are riding when Piston-pushed into a hive will also be teleported with you to the dimension! There are lots of options to configure this behavior in the config files including requiring a specific block under the Beehives/Bee Nests to work. 
 
-- You can exit the dimension by digging below y = 0 or digging above y = 255 in the dimension! Also works with any entity and you can be riding any vehicle too. You will be held at the spot safely while the game loads the destination spot out of the dimension. The mod will try to put the mob or player back in the original spot and original dimension they were at when they attempted to enter the Bumblezone dimension. If a mob that originated in Bumblezone tries to exit, they will be placed at 0, 0 spot in Overworld so you can still find them.
+- **You can exit the dimension** by digging below y = 0 or digging above y = 255 in the dimension! Also works with any entity and you can be riding any vehicle too. You will be held at the spot safely while the game loads the destination spot out of the dimension. The mod will try to put the mob or player back in the original spot and original dimension they were at when they attempted to enter the Bumblezone dimension. If a mob that originated in Bumblezone tries to exit, they will be placed at 0, 0 spot in Overworld so you can still find them.
 
 ![Picture showing how to enter The Bumblezone by a player throwing an Enderpearl at a Bee Nest](https://user-images.githubusercontent.com/40846040/211060520-b5ab8526-1134-4f74-bc64-3940079228e9.jpg)
 
