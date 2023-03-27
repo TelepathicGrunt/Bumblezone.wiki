@@ -305,6 +305,22 @@
 </blockquote></details>
 
 <details>
+<summary><b>⛓️ Modded mobs spawners that can appear rarely in some structures in the dimension:</b></summary><blockquote>
+
+- Some of Bumblezone's structures has mob spawners that typically are Spider or Cave Spider spawners. However, with certain mods on, a small number of these spawners may become spawners for the other mod's mobs! To see what mods and mobs these few randomly chosen spawners can become, see the entity tags below! The name of the files is used for what structure can have those modded mob spawners.
+
+- [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
+
+- [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json)
+
+- [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json)
+
+- [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
+
+</blockquote></details>
+
+
+<details>
 <summary><b><a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a></b></summary><blockquote>
 
 - All of Bumblezone’s blocks, items, and fluids have an info page about them in both recipe viewer mods. Can see details of Bumblezone’s stuff while in-game!
@@ -593,6 +609,22 @@
 - This is controlled by a entity tag called 
 [the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
 </blockquote></details>
+
+<details>
+<summary><b>⛓️ Modded mobs spawners that can appear rarely in some structures in the dimension:</b></summary><blockquote>
+
+- Some of Bumblezone's structures has mob spawners that typically are Spider or Cave Spider spawners. However, with certain mods on, a small number of these spawners may become spawners for the other mod's mobs! To see what mods and mobs these few randomly chosen spawners can become, see the entity tags below! The name of the files is used for what structure can have those modded mob spawners.
+
+- [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
+
+- [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json)
+
+- [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json)
+
+- [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
+
+</blockquote></details>
+
 
 <details>
 <summary><b> <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a></b></summary><blockquote>
