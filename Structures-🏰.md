@@ -10,6 +10,8 @@
 - If you enter the structure without Protection of the Hive effect on or you have not yet consumed an Essence of the Bees in the past, then the structure will inflict Wrath of the Hive effect on you. Gotta keep feeding bees and brood blocks to keep the protection effect on!
 
 - Hidden in the Honey Cocoon block in Cell Maze structure is a special Honey Compass that can locate the closest Throne Pillar structure! This special compass will have the name "Honey Compass - Throne Pillar!" The Honey Cocoons usually have a very low chance of having this special compass except for the armor stand rooms which makes the cocoons have a fairly decent chance of having the compass.
+
+- Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json)
 </blockquote></details>
 
 <details>
@@ -48,6 +50,8 @@
 - Beware, this structure has become infested by spiders heavily to the point it is now a nest! But hidden through inside is decent loot! And if you are lucky, you might find a Throne Compass to a Throne Pillar structure!
 
 - Only found along sealevel in open spaces. Some other structures might have a compass to this structure!
+
+- Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
 </blockquote></details>
 
 <details>
@@ -83,7 +87,9 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222785023-47280b32-e15b-4bac-ad6a-f8f11ef53f6b.png" width="525" height="285" />
 
-- A common structure that spawns on the surface of Pollinated Fields and Pollinated Pillar biomes. It is a raised platform of small pollen-filled tunnels with flowing Sugar Water. Rarely it may have a Cave Spider spawner room. Otherwise, nothing too crazy and mainly just a small pretty decor structure.
+- A common structure that spawns on the surface of Pollinated Fields and Pollinated Pillar biomes. It is a raised platform of small pollen-filled tunnels with flowing Sugar Water. Rarely it may have a Cave Spider spawner pieces. Otherwise, nothing too crazy and mainly just a small pretty decor structure.
+
+- Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json)
 </blockquote></details>
 
 <details>
@@ -178,5 +184,7 @@
 - Not technically a structure (it is a feature like vanilla dungeons) but can rarely be found in caves throughout Bumblezone. Much harder to find that regular Bee Dungeons
 
 - They are filled with Honey Crystal Blocks, unlit Candles, Empty Honeycomb Brood Blocks, Cobwebs, Spider Spawner, and Cave Spider Spawners. Also may have a Honey Cocoon block with items inside. These dungeons can make a great XP, Spider Eyes, and String farm!
+
+- Some mob spawners in this feature might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/spider_infested_bee_dungeon_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/spider_infested_bee_dungeon_rare_spawner_type.json)
 </blockquote></details>
 </blockquote></details>
