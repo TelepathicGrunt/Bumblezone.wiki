@@ -295,7 +295,7 @@
 
 - An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag as of latest 1.19.2 update (1.19.4 update with this tag soon): [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/crystalline_flower/can_be_placed_on.json).
 
-- Right click it to open up a GUI where you can grow the plant by giving it you XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes 1453 xp to reach max tier (roughly 30 player xp levels)
+- Right click it to open up a GUI where you can grow the plant by giving it you XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes 1634 xp to reach max tier (roughly 32 player xp levels)
 
 <img src="https://user-images.githubusercontent.com/40846040/211131171-bd58666c-d101-4c92-8490-5b55c0568e14.png" width="270" height="300" />
 
@@ -394,4 +394,6 @@
 - Source blocks can be picked up and placed with a Bucket. Using Glass Bottles on this liquid will give you Sugar Water Bottle.
 
 - Uses the water tag so that anything that checks for the water tag will work with Sugar Water. For example; keeping Coral alive or hydrating Farmland blocks. See this page for more details on what the water tagged blocks can do: [https://minecraft.gamepedia.com/Tag#Fluids](https://minecraft.gamepedia.com/Tag#Fluids)
+
+- A number of blocks placed into this fluid will become waterlogged with vanilla Water. Some modded blocks are supported out of the box but if you find a modded block does not get waterlogged when placed into a source Sugar Water fluid block, try adding the modded block to this block tag: [the_bumblezone:sugar_water/waterloggable_blocks_when_placed_in_fluid](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/waterloggable_blocks_when_placed_in_fluid.json). The reason it is a tag is because I don't have a way to check if a modded block is being placed with a blockstate that should not also be waterlogged. Such as placing a manually tagged lit megatorch block from a mod into Sugar Water might have the megatorch be both waterlogged and lit. Which is a problem lol. Add blocks that you find are safe for getting waterlogged with Sugar Water and let me know so I can try and add them to my tag as default values for other players!
 </blockquote></details>
