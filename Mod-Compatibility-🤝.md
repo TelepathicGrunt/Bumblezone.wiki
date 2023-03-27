@@ -319,6 +319,30 @@
 
 </blockquote></details>
 
+<details>
+<summary><b>🧥 Modded armor, Curios, and Trinkets that boosts Bee Armor's effects:</b></summary><blockquote>
+
+- The 4 pieces of bee armor in Bumblezone which are:
+  - Stingless Bee Helmet
+  - Bumblebee Chestplate
+  - Honeybee Leggings
+  - Carpenter Bee Boots
+
+- These armor each have their own abilities such as flight, mining below blocks, decreasing duration of certain negative effects, and highlighting bees. Putting on more of these armor at once will strengthen the abilities to make them faster, longer, or more powerful. But some modded bee-themed armors, curios, and trinkets also will count towards improving the abilities of Bumblezone's armor! These ability-enchaning items are defined in this item tag: [the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json)
+
+  - [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack)'s Bee Backpack (Requires backpack to be in Curios/Trinkets slot. Enable Curios/Trinkets compat in Traveler's Backpack's config)
+
+  - [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)'s Bee Nest Diamond Helmet.
+
+  - [Simple Hats](https://www.curseforge.com/minecraft/mc-mods/simplehats)'s Bee Hat.
+
+  - [Dungeon Gear](https://www.curseforge.com/minecraft/mc-mods/dungeons-gear)'s Bee Nest and Beehive armor set along with their Buzzy Nest artifact.
+
+  - [Dungeons Content](https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content)'s Bee Nest and Beehive armor set.
+
+</blockquote></details>
+
+
 
 <details>
 <summary><b><a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a></b></summary><blockquote>
@@ -622,6 +646,25 @@
   - [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json)
 
   - [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
+
+</blockquote></details>
+
+<details>
+<summary><b>🧥 Modded armor, Curios, and Trinkets that boosts Bee Armor's effects:</b></summary><blockquote>
+
+- The 4 pieces of bee armor in Bumblezone which are:
+  - Stingless Bee Helmet
+  - Bumblebee Chestplate
+  - Honeybee Leggings
+  - Carpenter Bee Boots
+
+- These armor each have their own abilities such as flight, mining below blocks, decreasing duration of certain negative effects, and highlighting bees. Putting on more of these armor at once will strengthen the abilities to make them faster, longer, or more powerful. But some modded bee-themed armors, curios, and trinkets also will count towards improving the abilities of Bumblezone's armor! These ability-enchaning items are defined in this item tag: [the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json)
+
+  - [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric)'s Bee Backpack (Requires backpack to be in Curios/Trinkets slot. Enable Curios/Trinkets compat in Traveler's Backpack's config)
+
+  - [Simple Hats](https://www.curseforge.com/minecraft/mc-mods/simplehats)'s Bee Hat.
+
+  - [MC Dungeons Armors](https://www.curseforge.com/minecraft/mc-mods/mcda)'s Bee Nest and Beehive armor set.
 
 </blockquote></details>
 
