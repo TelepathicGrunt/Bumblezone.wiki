@@ -12,6 +12,8 @@
 - Hidden in the Honey Cocoon block in Cell Maze structure is a special Honey Compass that can locate the closest Throne Pillar structure! This special compass will have the name "Honey Compass - Throne Pillar!" The Honey Cocoons usually have a very low chance of having this special compass except for the armor stand rooms which makes the cocoons have a fairly decent chance of having the compass.
 
 - Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json)
+
+- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Mythical/Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
 
 <details>
@@ -25,6 +27,8 @@
 - Within this Throne Pillar structure is a Bee Queen! Ready to do the pleasure of trading with you!
 
 - Entering this structure while being near a Bee Queen will give you Mining fatigue unless you consumed an Essence of the Bees.
+
+- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Mythical/Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
 
 <details>
@@ -62,6 +66,8 @@
 - Need a rest? Come by this tall bee hotel! Inside you will find many bees enjoying their stay at this fancy hotel. If you ruffle through their belongings, you might get lucky and find a Throne Compass to a Throne Pillar structure!
 
 - Only found along sealevel in open spaces. Some other structures might have a compass to this structure!
+
+- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Mythical/Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
 
 <details>
@@ -80,6 +86,8 @@
 <img src="https://user-images.githubusercontent.com/40846040/222801159-d3121332-1623-4fe2-933f-e287d1a40029.png" width="525" height="285" />
 
 - A small common structure that spawns throughout Bumblezone! Though its small size makes it difficult to actually find. In it, you will find some Honey Slimes hopping around and a few low-loot Honey Cocoons. The cocoons may have a Honey Compass pointing to a mystery structure nearby. Or might have a map!
+
+- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Mythical/Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
 
 <details>
@@ -98,6 +106,8 @@
 <img src="https://user-images.githubusercontent.com/40846040/222782197-0cf65178-987d-4142-999e-e4e31476f0b6.png" width="525" height="285" />
 
 - A cute bee shaped house of wool with a bee resident inside. The bee even has a bed and crafting table for the tired travelers. Stop by and say hi!
+
+- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Mythical/Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
 
 <details>
@@ -164,6 +174,8 @@
 <img src="https://user-images.githubusercontent.com/40846040/222782669-0cc07c5d-e5e0-46e8-a05a-3e0ac960f15d.png" width="525" height="285" />
 
 - A difficult to find but common tiny structure that spawns in all Bumblezone biomes. It is a medium sized cave-like room with 2 Beehemoths in it, some Honey Cocoons, and some Honey Fluid. Otherwise, nothing too crazy and mainly just a hidden small decor structure.
+
+- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Mythical/Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
 
 <details>
@@ -174,6 +186,8 @@
 - Not technically a structure (it is a feature like vanilla dungeons) but can be found in caves throughout Bumblezone
 
 - They are filled with Honey Crystal Blocks, Sugar Water, and lit Candles! It also has lots of Honeycomb Brood Blocks and may have a Honey Cocoon block with items inside!
+
+- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Mythical/Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
 
 <details>
