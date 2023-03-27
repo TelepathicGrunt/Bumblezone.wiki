@@ -24,6 +24,10 @@
 - Obtained by using a Bucket on Sugar Water source block or crafting a Water Bucket with 1 Sugar. Can be used to move the water around.
 
 - Works with Dispensers too! The Dispenser can place the Sugar Water like any other buck of fluid.
+
+- Works on many waterloggable blocks to make them waterlogged with vanilla Water even if they only support vanilla Water. 
+
+- Attempting to place the Sugar Water into Nether or other dimensions that disallows Water will empty the Sugar Water Bucket and spawn a Sugar item at the spot instead of the fluid.
 </blockquote></details>
 
 <details>
@@ -189,9 +193,7 @@
 
 - Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
-- While having all four bee armor on, the bee outlining range will be increased and will remain glowing for a brief time after standing up.
-
-- Furthermore, with the four bee armor on, Nausea and Poison effect duration will decrease much faster and bees on your head will no longer leave after 30 seconds.
+- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), the bee outlining range and glowing duration will be increased, Nausea and Poison effect duration being decreased much faster, and bees on your head will stay on your head for longer.
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
 </blockquote></details>
@@ -209,7 +211,7 @@
 
 - Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
-- Flight time will be further boosted significantly if all four bee armor is on!
+- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), flight time will be increased! With tons of bee armor and related gear equiped, you can fly quite a bit!
 
 - Can be crafted into a trans styled form by putting this armor into a crafting table with 2 cyan dye, 2 pink dye, and 1 white dye!
 
@@ -231,7 +233,7 @@
 
 - Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
-- If all four bee armor is on, chance of collecting pollen from flowers is improved and Slowness effect duration will decrease twice as fast now!
+- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), the chance of collecting pollen from flowers is increased and Slowness effect duration will decrease much faster!
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
 </blockquote></details>
@@ -251,7 +253,7 @@
 
 - Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
-- If all four bee armor is on, boots mining speed and wallhanging time is increased!
+- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), the boots mining speed and wallhanging time is increased!
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
 </blockquote></details>
