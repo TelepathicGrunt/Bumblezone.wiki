@@ -19,7 +19,7 @@
 <details>
 <summary><b>Throne Pillar</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222781617-3eb0c7a2-cb30-4f34-83fc-b6e4a3660f42.png" width="525" height="285" />
+<img src="https://user-images.githubusercontent.com/40846040/228388805-6772691e-86c0-4d7a-9da1-23d549f387f4.png" width="525" height="285" />
 <img src="https://user-images.githubusercontent.com/40846040/222781603-f2f9c3b9-38b5-4b4e-ab6e-6f52709df49e.png" width="525" height="285" />
 
 - Throne Pillar structure spawns rarely throughout the dimension but can be located with a special Honey Compass you find in Cell maze structure. This special compass will have the name "Honey Compass - Throne Pillar!"
