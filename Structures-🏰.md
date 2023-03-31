@@ -3,7 +3,7 @@
 <details>
 <summary><b>Cell Maze</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222780938-b0623682-13e0-4796-a499-bc6f164157c1.png" height="285"/>
+<img src="https://user-images.githubusercontent.com/40846040/222780938-b0623682-13e0-4796-a499-bc6f164157c1.png" width="525"/>
 
 - Cell Maze structure can be found throughout the dimension just above sealevel and is easily located by right clicking the air with a Honey Compass that does not have the enchanted glint look. This structure is filled with many of Bumblezone's blocks and items along with tons of loot-filled Honey Cocoon blocks! Hidden in this structure are new bee armor with special effect!
 
