@@ -49,7 +49,7 @@
 <summary><b>Battle Cubes</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222781794-615c0504-83ad-4d4f-9b5f-7de1972a4e29.png" width="525" />
-<img src="https://user-images.githubusercontent.com/40846040/222781856-b4fc95a4-7fed-45fc-8358-5362a281c6d8.png" width="525" height="285" />
+<img src="https://user-images.githubusercontent.com/40846040/222781856-b4fc95a4-7fed-45fc-8358-5362a281c6d8.png" width="525" />
 
 - Beware, this structure has become infested by spiders heavily to the point it is now a nest! But hidden through inside is decent loot! And if you are lucky, you might find a Throne Compass to a Throne Pillar structure!
 
