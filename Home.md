@@ -63,7 +63,8 @@
 
 ## **🐝 HOW CAN I CONFIGURE THIS MOD? 🐝**
 
-&nbsp;  To reach **most of this mod's config files**, go into the **config** folder above the mods to find them. These config files will be applied to all worlds. 
+&nbsp;  To reach **most of this mod's config files**, go into the **config** folder above the mods to find them. These config files will be applied to all worlds. (Fabric/Quilt, go to the config screen in-game that is within Mod Menu to edit Bumblezone configs. On Forge, you can use Configured mod to edit configs in-game)
+
 &nbsp;  There are several config options currently for the mod. Some affects the dimension and lets you control how bright the fog is some affect teleportation like whether exiting the dimension will always place you back at Overworld instead of previous dimension you came from. Many other configs lets you customize the Wrath of the Hive effect so you can change how long it lasts and more! Lots of options! Take a look at the configs and let me know if there's any config option that would be super helpful for you to have with this mod. :)
 
 &nbsp;  However, some of the customizations for this mod are in JSON so you just need to make a datapack to override those settings. In fact, some tags used in this mod can be used to change many behaviors of this mod like armor repair items! Or change what blocks and items anger bees! Here's the files that a datapack can override: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/common/src/main/resources/data/the_bumblezone](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/common/src/main/resources/data/the_bumblezone)
