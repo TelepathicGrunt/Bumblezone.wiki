@@ -493,7 +493,7 @@
 <details>
 <summary><b>🧥 Modded armor, Curios, and Trinkets that boosts Bee Armor's effects:</b></summary><blockquote>
 
-- The 4 pieces of bee armor in Bumblezone which are:
+- There are 4 pieces of bee armor in Bumblezone. These are:
   - Stingless Bee Helmet
   - Bumblebee Chestplate
   - Honeybee Leggings
