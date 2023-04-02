@@ -1,9 +1,11 @@
 # Compatibility between Bumblezone and other mods! 🤝
 
 <details>
-<summary><b>Forge 1.19.2 & 1.19.4 MC</b></summary><blockquote>
+<summary><b>1.19.2 & 1.19.4 MC</b></summary><blockquote>
 <details>
 <summary><b>🟠🏃‍♀️🔵 Dimension teleportation compatibility with other mods:</b></summary><blockquote>
+<details>
+<summary><b>Forge mods:</b></summary><blockquote>
 
 - [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) when using a spell with **Blink**. **Projectile + Blink** will work. **Orbit + Sensitive + Blink** will work. **Touch + Blink** will work if crouch clicking Beehive/Bee Nest. **Underfoot + Blink** will also work if standing on Beehive/Bee Nest. The projectiles are controlled by [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) entity type tag. Touch and Underfoot are controlled by [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) item tag only if player is holding the tagged spell books.
 
@@ -38,6 +40,28 @@
 - [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)'s Bee Helmet when worn by an entity will teleport anyone that throws a tagged projectile at the top half of the armor wearer. (Also works with Armor Stands) And throwing an tagged projectile at a Bee Hive mob will teleport players to Bumblezone dimension! 
 
 - [Pokecube](https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi)'s Combee and lower half of Vespiquen when hit with a tagged projectile will teleport thrower to Bumblezone dimension!
+</blockquote></details>
+
+<details>
+<summary><b>Fabric mods:</b></summary><blockquote>
+
+- [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)'s Enderian ability to throw Ender Pearls at Beehive/Bee Nest block or tagged entity
+
+- [Staff of Traveling](https://www.curseforge.com/minecraft/mc-mods/staff-of-traveling)'s Travel Staff when crouched right clicked on Beehive/Bee Nest. Same with their Teleportation enchantment on any tool. Also requires crouch right click.
+
+- [Xtra Arrows](https://www.curseforge.com/minecraft/mc-mods/xtra-arrows)'s Ender Arrow variants when shot at Beehive/Bee Nest block or tagged entity
+
+- [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)'s Ender Bow but only when it shoots another entity tagged for allowing teleportation into Bumblezone such as Llamarama's Bumble Llama or Dreamland Biomes's Bumble Beast
+
+- [Amethyst Imbuement](https://www.curseforge.com/minecraft/mc-mods/amethyst-imbuement)'s spell casted Ender Pearls thrown at Beehive/Bee Nest block or tagged entity
+
+- [AdventureZ](https://www.curseforge.com/minecraft/mc-mods/adventurez)'s Prime Eye thrown at Beehive/Bee Nest block or tagged entity
+
+- [Llamarama](https://www.curseforge.com/minecraft/mc-mods/llamarama)'s Bumble Llama when hit with a tagged projectile will teleport the thrower!
+
+- [MC Dungeons Armors](https://www.curseforge.com/minecraft/mc-mods/mcda)'s Bee Armor when worn by an entity will teleport anyone that throws a tagged projectile at the armor wearer. (Also works with Armor Stands)
+
+</blockquote></details>
 
 <details>
 <summary><b>These mod compat behavior is controlled by the following tags which you can configure to work with more mod's items or projectiles:</b></summary><blockquote>
@@ -71,8 +95,19 @@
 </blockquote></details>
 
 
+
+
+
+
+
+
+
+
 <details>
 <summary><b>🌸 Plants that Pollen Puff can spawn when hitting certain modded mobs:</b></summary><blockquote>
+
+<details>
+<summary><b>Forge mods:</b></summary><blockquote>
 
 - **Pokecube** - [https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi](https://www.curseforge.com/minecraft/mc-mods/pokecube-aoi)
 
@@ -293,236 +328,10 @@
 - **Extended Mushrooms** - [https://www.curseforge.com/minecraft/mc-mods/extended-mushrooms](https://www.curseforge.com/minecraft/mc-mods/extended-mushrooms)
 
   - Mushroom Sheep mob → Spawn a Red or Brown Mushrooms based on the Mushroom Sheep's type
-</blockquote></details>
-
-<details>
-<summary><b>🐞 Modded mobs that can spawn in the Hanging Garden structure in the dimension:</b></summary><blockquote>
-
-- Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
-
-- This is controlled by a entity tag called 
-[the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
-</blockquote></details>
-
-<details>
-<summary><b>⛓️ Modded mobs spawners that can appear rarely in some structures in the dimension:</b></summary><blockquote>
-
-- Some of Bumblezone's structures has mob spawners that typically are Spider or Cave Spider spawners. However, with certain mods on, a small number of these spawners may become spawners for the other mod's mobs! To see what mods and mobs these few randomly chosen spawners can become, see the entity tags below! The name of the files is used for what structure can have those modded mob spawners.
-
-  - [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
-
-  - [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json)
-
-  - [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json)
-
-  - [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
 
 </blockquote></details>
-
 <details>
-<summary><b>🧥 Modded armor, Curios, and Trinkets that boosts Bee Armor's effects:</b></summary><blockquote>
-
-- The 4 pieces of bee armor in Bumblezone which are:
-  - Stingless Bee Helmet
-  - Bumblebee Chestplate
-  - Honeybee Leggings
-  - Carpenter Bee Boots
-
-- These armor each have their own abilities such as flight, mining below blocks, decreasing duration of certain negative effects, and highlighting bees. Putting on more of these armor at once will strengthen the abilities to make them faster, longer, or more powerful. But some modded bee-themed armors, curios, and trinkets also will count towards improving the abilities of Bumblezone's armor! These ability-enchaning items are defined in this item tag: [the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json)
-
-  - [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack)'s Bee Backpack (Requires backpack to be in Curios/Trinkets slot. Enable Curios/Trinkets compat in Traveler's Backpack's config)
-
-  - [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)'s Bee Nest Diamond Helmet.
-
-  - [Simple Hats](https://www.curseforge.com/minecraft/mc-mods/simplehats)'s Bee Hat.
-
-  - [Dungeon Gear](https://www.curseforge.com/minecraft/mc-mods/dungeons-gear)'s Bee Nest and Beehive armor set along with their Buzzy Nest artifact.
-
-  - [Dungeons Content](https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content)'s Bee Nest and Beehive armor set.
-
-</blockquote></details>
-
-
-
-<details>
-<summary><b><a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a></b></summary><blockquote>
-
-- All of Bumblezone’s blocks, items, and fluids have an info page about them in both recipe viewer mods. Can see details of Bumblezone’s stuff while in-game!
-
-- Bee Queen trades are visible in both recipe viewers mods! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
-</blockquote></details>
-
-<details>
-<summary><b>Friends and Foes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></summary><blockquote>
-
-- Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
-</blockquote></details>
-
-<details>
-<summary><b>Buzzier Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/buzzier-bees">https://www.curseforge.com/minecraft/mc-mods/buzzier-bees</a></summary><blockquote>
-
-- When right-clicking on Empty Honeycomb Brood Block with Bee Bottle in hand, the empty brood block will turn into a regular Honeycomb Brood Block with a larva! Also works with Dispensers
-
-- Buzzier Bees's Crystallized Honey and Honeycomb Tiles blocks will spawn throughout Bumblezone.
-
-- Bee Queen will trade for lots of Buzzier Bees's items.
-</blockquote></details>
-
-<details>
-<summary><b>Beekeeper</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/beekeeper">https://www.curseforge.com/minecraft/mc-mods/beekeeper</a></summary><blockquote>
-
-- Bumblezone items will now appear in Beekeeper's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
-</blockquote></details>
-
-<details>
-<summary><b>Productive Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/productivebees">https://www.curseforge.com/minecraft/mc-mods/productivebees</a></summary><blockquote>
-
-- Enderpearls thrown at their hive blocks or their Expansion Boxes attached to a hive will now teleport you to The Bumblezone!
-
-- Enderpearls hitting top hitbox portion of players/mobs wearing Productive Bees's Bee Nest Helmets will teleport players to Bumblezone dimension! Works with Armor Stands too!
-
-- Productive Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. All of their types of bees have equal chances of spawning.
-
-- Productive Bees' Honey Treat item has a 40% chance of removing the Wrath of the Hive effect from you when you feed the treats to bees unlike the Honey Bottle's 30% chance. The treat will also heal bees a lot more too!
-
-- The Honey Treat can also be fed to Honeycomb Brood Blocks to grow the larva! In fact, there's a 20% chance the larva may grow two stages at a time instead of 1 when fed this item.
-
-- Productive Bees's many Honeycomb variants will spawn in The Bumblezone dimension!
-
-- Some honeycomb variants can only spawn in Spider Infested Bee Dungeons.
-
-- See config for changing what Productive Bee's bees and combs that can spawn in The Bumblezone and their rates!
-
-- See Bumblezone's mod compat config file to configure what Productive Bees mob and combs can spawn naturally in Bumblezone.
-
-- Bee Queen will trade for lots of Productive Bees's items.
-</blockquote></details>
-
-<details>
-<summary><b>Resourceful Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/resourceful-bees">https://www.curseforge.com/minecraft/mc-mods/resourceful-bees</a></summary><blockquote>
-
-- Enderpearls thrown at their hive blocks or their Tier 1-4 Apairy will teleport you to The Bumblezone!
-
-- Resourceful Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. The spawnrates or complete disabling of this feature can be done in Bumblezone's config file. The types of bees that can spawn is controlled by these two entity tags:<br />[the_bumblezone:resourcefulbees/spawnable_from_chunk_creation](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_chunk_creation.json)<br /> [the_bumblezone:resourcefulbees/spawnable_from_brood_block](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_brood_block.json)
-
-- Resourceful Bees's many Honeycomb variants will spawn in The Bumblezone dimension! Some combs spawn at different height ranges and rarity so explore around! The kinds of comb veins that can spawn are controlled by this worldgen placedfeature tag:<br /> [the_bumblezone:resourceful_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/resourceful_bees_combs.json)
-
-- Bee Dungeons can spawn many bright colored combs and some honeycomb variants can only spawn in Spider Infested Bee Dungeons! These combs are controlled by these block tags:<br /> [the_bumblezone:resourcefulbees/spawns_in_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_bee_dungeons.json)<br /> [the_bumblezone:resourcefulbees/spawns_in_spider_infested_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_spider_infested_bee_dungeons.json)
-
-- See config for changing rates and broad disabling of these comb and bee spawning features.
-
-- Bee Queen will trade for lots of Resourceful Bees's items.
-</blockquote></details>
-
-<details>
-<summary><b>Potion of Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/potion-of-bees">https://www.curseforge.com/minecraft/mc-mods/potion-of-bees</a></summary><blockquote>
-
-- Bee potions can be used to revive Empty Honeycomb Brood Blocks into the living larva form! Can be done by hand or with dispensers.
-
-- Splash will revive brood blocks in a 3x3x3 area. Lingering will revive brood blocks in a 7x7x7 area.
-</blockquote></details>
-
-<details>
-<summary><b>Quark</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/quark">https://www.curseforge.com/minecraft/mc-mods/quark</a></summary><blockquote>
-
-- Bumblezone's Honey Crystal Shield, Crystal Cannon, Stinger Spear, and Bee Armors will show up in Quark's Enchantment Tooltip when hovering over an Enchanted Book that can be applied to one of Bumblezone's tool!
-</blockquote></details>
-
-<details>
-<summary><b>SlimyBoyos</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></summary><blockquote>
-
-- Honey Slime will now pickup and hold an item until death!
-</blockquote></details>
-
-<details>
-<summary><b>Supplementaries</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/supplementaries">https://www.curseforge.com/minecraft/mc-mods/supplementaries</a></summary><blockquote>
-
-- Supplementaries's Sugar Block will transform any source water fluid that it touches into Bumblezone's Sugar Water fluid!
-
-- Honey Slime can be lured and bred with Sugar Block.
-
-- Bee Queen will randomize trade with many of Supplementaries's dyable items!
-</blockquote></details>
-
-<details>
-<summary><b>Dreamland Biomes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes">https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes</a></summary><blockquote>
-
-- Throwing an Enderpearl at the top portion of the Bumble Beast mob will teleport players to Bumblezone dimension!
-&nbsp;Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
-
-- Bee Queen will trade for the Bumble Block from Dreamland Biomes.
-</blockquote></details>
-
-<details>
-<summary><b>Token Enchanter</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/token-enchanter">https://www.curseforge.com/minecraft/mc-mods/token-enchanter</a></summary><blockquote>
-
-- Bumblezone's Enchantments can be crafted from tokens! See this file for what the recipe ingredients json are: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token)
-
-- Comb Cutter is crafted from Gold Token + 5 honeycomb tagged items (not the block) + 1 Blaze Powder
-
-- Comb Cutter is crafted from Gold Token + 8 Poisonous Potatoes + 16 Spider Eyes
-
-- Comb Cutter is crafted from Gold Token + 16 Fermented Spider Eye + 6 Pufferfish + 4 Lightning Rod + 4 Suspicious Stew
-</blockquote></details>
-</blockquote></details>
-
-
-
-<details>
-<summary><b>Fabric/Quilt 1.19.2 & 1.19.4 MC</b></summary><blockquote>
-
-<details>
-<summary><b>🟠🏃‍♀️🔵 Dimension teleportation compatibility with other mods:</b></summary><blockquote>
-
-- [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)'s Enderian ability to throw Ender Pearls at Beehive/Bee Nest block or tagged entity
-
-- [Staff of Traveling](https://www.curseforge.com/minecraft/mc-mods/staff-of-traveling)'s Travel Staff when crouched right clicked on Beehive/Bee Nest. Same with their Teleportation enchantment on any tool. Also requires crouch right click.
-
-- [Xtra Arrows](https://www.curseforge.com/minecraft/mc-mods/xtra-arrows)'s Ender Arrow variants when shot at Beehive/Bee Nest block or tagged entity
-
-- [Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)'s Ender Bow but only when it shoots another entity tagged for allowing teleportation into Bumblezone such as Llamarama's Bumble Llama or Dreamland Biomes's Bumble Beast
-
-- [Amethyst Imbuement](https://www.curseforge.com/minecraft/mc-mods/amethyst-imbuement)'s spell casted Ender Pearls thrown at Beehive/Bee Nest block or tagged entity
-
-- [AdventureZ](https://www.curseforge.com/minecraft/mc-mods/adventurez)'s Prime Eye thrown at Beehive/Bee Nest block or tagged entity
-
-- [Llamarama](https://www.curseforge.com/minecraft/mc-mods/llamarama)'s Bumble Llama when hit with a tagged projectile will teleport the thrower!
-
-- [MC Dungeons Armors](https://www.curseforge.com/minecraft/mc-mods/mcda)'s Bee Armor when worn by an entity will teleport anyone that throws a tagged projectile at the armor wearer. (Also works with Armor Stands)
-
-<details>
-<summary><b>These mod compat behavior is controlled by the following tags which you can configure to work with more mod's items or projectiles:</b></summary><blockquote>
-
-- [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) - Entity tag
-
-- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_anywhere.json) - Entity tag
-
-- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_high.json) - Entity tag
- 
-- [the_bumblezone:dimension_teleportation/target_entity_hit_by_teleport_projectile_low](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/target_entity_hit_by_teleport_projectile_low.json) - Entity tag
- 
-- [the_bumblezone:dimension_teleportation/target_armor_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_armor_hit_by_teleport_projectile.json) - Item tag
- 
-- [the_bumblezone:dimension_teleportation/target_with_held_item_hit_by_teleport_projectile](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/target_with_held_item_hit_by_teleport_projectile.json) - Item tag
-
-- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive.json) - Item tag
-  
-- [the_bumblezone:dimension_teleportation/item_right_clicked_beehive_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_right_clicked_beehive_crouching.json) - Item tag
- 
-- [the_bumblezone:dimension_teleportation/do_item_right_click_check_earlier](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/do_item_right_click_check_earlier.json) - Item tag
-
-- [the_bumblezone:dimension_teleportation/item_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_special_dedicated_compat.json) - Item tag
-
-- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant.json) - Enchantment tag
-  
-- [the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching.json) - Enchantment tag
-  
-- [the_bumblezone:dimension_teleportation/enchant_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/enchant_special_dedicated_compat.json) - Enchantment tag
-</blockquote></details>
-</blockquote></details>
-
-<details>
-<summary><b>🌸 Plants that Pollen Puff can spawn when hitting certain modded mobs:</b></summary><blockquote>
+<summary><b>Fabric mods:</b></summary><blockquote>
 
 - **Bovines and Buttercups** - [https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups](https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups)
 
@@ -623,16 +432,38 @@
 - **Better Nether** - [https://www.curseforge.com/minecraft/mc-mods/betternether](https://www.curseforge.com/minecraft/mc-mods/betternether)
 
   - Jungle Skeleton mob → Jungle Plant from Better Nether
+
+</blockquote></details>
 </blockquote></details>
 
+
+
+
+
+
+
+
+
+
+
 <details>
-<summary><b>🐞 Modded mobs that can spawn in the Hanging Garden structure in the dimension:</summary></b><blockquote>
+<summary><b>🐞 Modded mobs that can spawn in the Hanging Garden structure in the dimension:</b></summary><blockquote>
 
 - Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug.
 
 - This is controlled by a entity tag called 
 [the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_gardens_initial_spawn_entities.json) where you can see the currently supported mobs that can spawn in the structure along with bees. You can use datapack to add more mobs to this tag.
 </blockquote></details>
+
+
+
+
+
+
+
+
+
+
 
 <details>
 <summary><b>⛓️ Modded mobs spawners that can appear rarely in some structures in the dimension:</b></summary><blockquote>
@@ -649,6 +480,16 @@
 
 </blockquote></details>
 
+
+
+
+
+
+
+
+
+
+
 <details>
 <summary><b>🧥 Modded armor, Curios, and Trinkets that boosts Bee Armor's effects:</b></summary><blockquote>
 
@@ -660,6 +501,23 @@
 
 - These armor each have their own abilities such as flight, mining below blocks, decreasing duration of certain negative effects, and highlighting bees. Putting on more of these armor at once will strengthen the abilities to make them faster, longer, or more powerful. But some modded bee-themed armors, curios, and trinkets also will count towards improving the abilities of Bumblezone's armor! These ability-enchaning items are defined in this item tag: [the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json)
 
+<details>
+<summary><b>Forge mods:</b></summary><blockquote>
+
+  - [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack)'s Bee Backpack (Requires backpack to be in Curios/Trinkets slot. Enable Curios/Trinkets compat in Traveler's Backpack's config)
+
+  - [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)'s Bee Nest Diamond Helmet.
+
+  - [Simple Hats](https://www.curseforge.com/minecraft/mc-mods/simplehats)'s Bee Hat.
+
+  - [Dungeon Gear](https://www.curseforge.com/minecraft/mc-mods/dungeons-gear)'s Bee Nest and Beehive armor set along with their Buzzy Nest artifact.
+
+  - [Dungeons Content](https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content)'s Bee Nest and Beehive armor set.
+
+</blockquote></details>
+<details>
+<summary><b>Fabric mods:</b></summary><blockquote>
+
   - [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric)'s Bee Backpack (Requires backpack to be in Curios/Trinkets slot. Enable Curios/Trinkets compat in Traveler's Backpack's config)
 
   - [Simple Hats](https://www.curseforge.com/minecraft/mc-mods/simplehats)'s Bee Hat.
@@ -667,7 +525,161 @@
   - [MC Dungeons Armors](https://www.curseforge.com/minecraft/mc-mods/mcda)'s Bee Nest and Beehive armor set.
 
 </blockquote></details>
+</blockquote></details>
 
+
+
+
+
+
+
+
+
+
+<details>
+<summary><b>General Forge mod compats:</b></summary><blockquote>
+
+<details>
+<summary><b><a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a></b></summary><blockquote>
+
+- All of Bumblezone’s blocks, items, and fluids have an info page about them in both recipe viewer mods. Can see details of Bumblezone’s stuff while in-game!
+
+- Bee Queen trades are visible in both recipe viewers mods! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
+</blockquote></details>
+
+<details>
+<summary><b>Friends and Foes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></summary><blockquote>
+
+- Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
+</blockquote></details>
+
+<details>
+<summary><b>Buzzier Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/buzzier-bees">https://www.curseforge.com/minecraft/mc-mods/buzzier-bees</a></summary><blockquote>
+
+- When right-clicking on Empty Honeycomb Brood Block with Bee Bottle in hand, the empty brood block will turn into a regular Honeycomb Brood Block with a larva! Also works with Dispensers
+
+- Buzzier Bees's Crystallized Honey and Honeycomb Tiles blocks will spawn throughout Bumblezone.
+
+- Bee Queen will trade for lots of Buzzier Bees's items.
+</blockquote></details>
+
+<details>
+<summary><b>Beekeeper</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/beekeeper">https://www.curseforge.com/minecraft/mc-mods/beekeeper</a></summary><blockquote>
+
+- Bumblezone items will now appear in Beekeeper's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
+</blockquote></details>
+
+<details>
+<summary><b>Productive Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/productivebees">https://www.curseforge.com/minecraft/mc-mods/productivebees</a></summary><blockquote>
+
+- Enderpearls thrown at their hive blocks or their Expansion Boxes attached to a hive will now teleport you to The Bumblezone!
+
+- Enderpearls hitting top hitbox portion of players/mobs wearing Productive Bees's Bee Nest Helmets will teleport players to Bumblezone dimension! Works with Armor Stands too!
+
+- Productive Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. All of their types of bees have equal chances of spawning.
+
+- Productive Bees' Honey Treat item has a 40% chance of removing the Wrath of the Hive effect from you when you feed the treats to bees unlike the Honey Bottle's 30% chance. The treat will also heal bees a lot more too!
+
+- The Honey Treat can also be fed to Honeycomb Brood Blocks to grow the larva! In fact, there's a 20% chance the larva may grow two stages at a time instead of 1 when fed this item.
+
+- Productive Bees's many Honeycomb variants will spawn in The Bumblezone dimension!
+
+- Some honeycomb variants can only spawn in Spider Infested Bee Dungeons.
+
+- See config for changing what Productive Bee's bees and combs that can spawn in The Bumblezone and their rates!
+
+- See Bumblezone's mod compat config file to configure what Productive Bees mob and combs can spawn naturally in Bumblezone.
+
+- Bee Queen will trade for lots of Productive Bees's items.
+</blockquote></details>
+
+<details>
+<summary><b>Resourceful Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/resourceful-bees">https://www.curseforge.com/minecraft/mc-mods/resourceful-bees</a></summary><blockquote>
+
+- Enderpearls thrown at their hive blocks or their Tier 1-4 Apairy will teleport you to The Bumblezone!
+
+- Resourceful Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. The spawnrates or complete disabling of this feature can be done in Bumblezone's config file. The types of bees that can spawn is controlled by these two entity tags:<br />[the_bumblezone:resourcefulbees/spawnable_from_chunk_creation](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_chunk_creation.json)<br /> [the_bumblezone:resourcefulbees/spawnable_from_brood_block](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/resourcefulbees/spawnable_from_brood_block.json)
+
+- Resourceful Bees's many Honeycomb variants will spawn in The Bumblezone dimension! Some combs spawn at different height ranges and rarity so explore around! The kinds of comb veins that can spawn are controlled by this worldgen placedfeature tag:<br /> [the_bumblezone:resourceful_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/resourceful_bees_combs.json)
+
+- Bee Dungeons can spawn many bright colored combs and some honeycomb variants can only spawn in Spider Infested Bee Dungeons! These combs are controlled by these block tags:<br /> [the_bumblezone:resourcefulbees/spawns_in_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_bee_dungeons.json)<br /> [the_bumblezone:resourcefulbees/spawns_in_spider_infested_bee_dungeons](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/resourcefulbees/spawns_in_spider_infested_bee_dungeons.json)
+
+- See config for changing rates and broad disabling of these comb and bee spawning features.
+
+- Bee Queen will trade for lots of Resourceful Bees's items.
+</blockquote></details>
+
+<details>
+<summary><b>Potion of Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/potion-of-bees">https://www.curseforge.com/minecraft/mc-mods/potion-of-bees</a></summary><blockquote>
+
+- Bee potions can be used to revive Empty Honeycomb Brood Blocks into the living larva form! Can be done by hand or with dispensers.
+
+- Splash will revive brood blocks in a 3x3x3 area. Lingering will revive brood blocks in a 7x7x7 area.
+</blockquote></details>
+
+<details>
+<summary><b>Guns Without Roses Additions</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/guns-without-roses-additions">https://www.curseforge.com/minecraft/mc-mods/guns-without-roses-additions</a></summary><blockquote>
+
+- Crafting 4 Honey Crystal Shards with 1 Gunpowder will create 32 Honey Crystal Bullets you can use for this gun mod! The bullets will inflict Wrath of the Hive effect to the shot victim. Watch them be swarmed with angry bees in Bumblezone dimension!
+</blockquote></details>
+
+<details>
+<summary><b>Quark</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/quark">https://www.curseforge.com/minecraft/mc-mods/quark</a></summary><blockquote>
+
+- Bumblezone's Honey Crystal Shield, Crystal Cannon, Stinger Spear, and Bee Armors will show up in Quark's Enchantment Tooltip when hovering over an Enchanted Book that can be applied to one of Bumblezone's tool!
+</blockquote></details>
+
+<details>
+<summary><b>SlimyBoyos</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></summary><blockquote>
+
+- Honey Slime will now pickup and hold an item until death!
+</blockquote></details>
+
+<details>
+<summary><b>Supplementaries</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/supplementaries">https://www.curseforge.com/minecraft/mc-mods/supplementaries</a></summary><blockquote>
+
+- Supplementaries's Sugar Block will transform any source water fluid that it touches into Bumblezone's Sugar Water fluid!
+
+- Honey Slime can be lured and bred with Sugar Block.
+
+- Bee Queen will randomize trade with many of Supplementaries's dyable items!
+</blockquote></details>
+
+<details>
+<summary><b>Dreamland Biomes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes">https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes</a></summary><blockquote>
+
+- Throwing an Enderpearl at the top portion of the Bumble Beast mob will teleport players to Bumblezone dimension!
+&nbsp;Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
+
+- Bee Queen will trade for the Bumble Block from Dreamland Biomes.
+</blockquote></details>
+
+<details>
+<summary><b>Token Enchanter</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/token-enchanter">https://www.curseforge.com/minecraft/mc-mods/token-enchanter</a></summary><blockquote>
+
+- Bumblezone's Enchantments can be crafted from tokens! See this file for what the recipe ingredients json are: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token)
+
+- Comb Cutter is crafted from Gold Token + 5 honeycomb tagged items (not the block) + 1 Blaze Powder
+
+- Comb Cutter is crafted from Gold Token + 8 Poisonous Potatoes + 16 Spider Eyes
+
+- Comb Cutter is crafted from Gold Token + 16 Fermented Spider Eye + 6 Pufferfish + 4 Lightning Rod + 4 Suspicious Stew
+
+</blockquote></details>
+</blockquote></details>
+
+
+
+
+
+
+
+
+
+
+
+<details>
+<summary><b>General Fabric mod compats:</b></summary><blockquote>
 
 <details>
 <summary><b> <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a></b></summary><blockquote>
@@ -725,5 +737,7 @@
 - Throwing Enderpearl at a mob or armor stand wearing MC Dungeons Armors's Bee Nest/Beehive will teleport the thrower into Bumblezone dimension! Just be sure to hit where the armor actually is!
 
 - Controlled by this item tag: [the_bumblezone:enderpearl_teleporting/target_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/enderpearl_teleporting/target_armor.json)
+
+</blockquote></details>
 </blockquote></details>
 </blockquote></details>
