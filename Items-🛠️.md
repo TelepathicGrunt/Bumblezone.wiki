@@ -27,7 +27,7 @@
 
 - Works on many waterloggable blocks to make them waterlogged with vanilla Water even if they only support vanilla Water. 
 
-- Attempting to place the Sugar Water into Nether or other dimensions that disallows Water will empty the Sugar Water Bucket and spawn a Sugar item at the spot instead of the fluid.
+- Attempting to place the Sugar Water into Nether or other dimensions that disallows Water will empty the Sugar Water Bucket and spawn a Sugar item at the spot instead of the fluid. The Sugar drop is controlled by this loot table if you want to change the drops: [the_bumblezone:fluids/sugar_water_evaporates](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/fluids/sugar_water_evaporates.json)
 </blockquote></details>
 
 <details>
@@ -137,11 +137,15 @@
 
 - A common gift from the Queen Bee! But can also be found uncommonly in some Honey Cocoons in Bumblezone.
 
+- Adult Bees with their stinger still attached will drop the stinger upon death. (Also works with many modded Bees that extends the Bee class in code). Can be turned off in config if desired. The item drop is controlled by this loot table: [the_bumblezone:entities/bee_stinger_drops](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json)
+
 - Can be used as low-damage ammo for Bows, Crossbows, or any modded weapon that takes `minecraft:arrows` tagged items. When fired, it has a chance of inflicting poison, weakness, slowness, or paralysis effects on non-undead mobs. Poison is inflicted first. If it hits mob with poison, it has chance of inflicting weakness. And chance of slowness if mob has weakness. And finally, chance of paralysis if the mob still has slowness. Basically the effects stack up but only if the mob has the previous effects still active. So fire quickly!
 
 - Can be right clicked on stinger-less bees to put a stinger back onto them.
 
 - Can craft Stinger Spear when combined with two sticks in a line. Also can repair Stinger Spears.
+
+- Can be used with Brewing Stand to create a Long Poison Potion!
 </blockquote></details>
 
 <details>
