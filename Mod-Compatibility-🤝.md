@@ -43,7 +43,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Fabric mods:</b></summary><blockquote>
+<summary><b>Fabric/Quilt mods:</b></summary><blockquote>
 
 - [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)'s Enderian ability to throw Ender Pearls at Beehive/Bee Nest block or tagged entity
 
@@ -331,7 +331,7 @@
 
 </blockquote></details>
 <details>
-<summary><b>Fabric mods:</b></summary><blockquote>
+<summary><b>Fabric/Quilt mods:</b></summary><blockquote>
 
 - **Bovines and Buttercups** - [https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups](https://www.curseforge.com/minecraft/mc-mods/bovines-and-buttercups)
 
@@ -518,7 +518,7 @@
 
 </blockquote></details>
 <details>
-<summary><b>Fabric mods:</b></summary><blockquote>
+<summary><b>Fabric/Quilt mods:</b></summary><blockquote>
 
   - [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric)'s Bee Backpack (Requires backpack to be in Curios/Trinkets slot. Enable Curios/Trinkets compat in Traveler's Backpack's config)
 
@@ -685,7 +685,7 @@
 
 
 <details>
-<summary><b>General Fabric mod compats:</b></summary><blockquote>
+<summary><b>General Fabric/Quilt mod compats:</b></summary><blockquote>
 
 <details>
 <summary><b> <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a></b></summary><blockquote>
