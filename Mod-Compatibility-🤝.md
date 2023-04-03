@@ -508,6 +508,8 @@
 
   - [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)'s Bee Nest Diamond Helmet.
 
+  - [Queen Bee](https://www.curseforge.com/minecraft/mc-mods/queen-bee)'s Bee Antenna Helmet.
+
   - [Simple Hats](https://www.curseforge.com/minecraft/mc-mods/simplehats)'s Bee Hat.
 
   - [Dungeon Gear](https://www.curseforge.com/minecraft/mc-mods/dungeons-gear)'s Bee Nest and Beehive armor set along with their Buzzy Nest artifact.
@@ -591,6 +593,8 @@
 - See Bumblezone's mod compat config file to configure what Productive Bees mob and combs can spawn naturally in Bumblezone.
 
 - Bee Queen will trade for lots of Productive Bees's items.
+
+- Adult Productive Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: (the_bumblezone:entities/bee_stinger_drops)[https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json]
 </blockquote></details>
 
 <details>
@@ -607,6 +611,8 @@
 - See config for changing rates and broad disabling of these comb and bee spawning features.
 
 - Bee Queen will trade for lots of Resourceful Bees's items.
+
+- Adult Resourceful Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: (the_bumblezone:entities/bee_stinger_drops)[https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json]
 </blockquote></details>
 
 <details>
@@ -663,7 +669,7 @@
 
 - Comb Cutter is crafted from Gold Token + 8 Poisonous Potatoes + 16 Spider Eyes
 
-- Comb Cutter is crafted from Gold Token + 16 Fermented Spider Eye + 6 Pufferfish + 4 Lightning Rod + 4 Suspicious Stew
+- Comb Cutter is crafted from Gold Token + 16 Fermented Spider Eye + 6 Pufferfish + 4 Lightning Rod + 1 Suspicious Stew
 
 </blockquote></details>
 </blockquote></details>
