@@ -594,7 +594,7 @@
 
 - Bee Queen will trade for lots of Productive Bees's items.
 
-- Adult Productive Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: (the_bumblezone:entities/bee_stinger_drops)[https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json]
+- Adult Productive Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: [the_bumblezone:entities/bee_stinger_drops](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json)
 </blockquote></details>
 
 <details>
@@ -612,7 +612,7 @@
 
 - Bee Queen will trade for lots of Resourceful Bees's items.
 
-- Adult Resourceful Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: (the_bumblezone:entities/bee_stinger_drops)[https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json]
+- Adult Resourceful Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: [the_bumblezone:entities/bee_stinger_drops](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json)
 </blockquote></details>
 
 <details>
