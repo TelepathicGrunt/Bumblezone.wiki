@@ -1008,7 +1008,8 @@
 
 - Sugar Infused Cobblestone and Sugar Infused Stone will get a slab, stairs, walls, pressure plate, and button form!
 
-![https://media.forgecdn.net/attachments/289/477/2020-04-30_16.png](https://media.forgecdn.net/attachments/289/477/2020-04-30_16.png)
+<img src="https://media.forgecdn.net/attachments/289/477/2020-04-30_16.png" width="520" />
+
 </blockquote></details>
 </blockquote></details>
 
