@@ -546,7 +546,7 @@
 
 - All of Bumblezone’s blocks, items, and fluids have an info page about them in both recipe viewer mods. Can see details of Bumblezone’s stuff while in-game!
 
-- Bee Queen trades are visible in both recipe viewers mods! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
+- Bee Queen trades are visible in both recipe viewers mods! Left click on an item to see what trades gives that item. Right click on an item to see what rewards a trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
 </blockquote></details>
 
 <details>
@@ -700,7 +700,7 @@
 
 - All of Bumblezone’s blocks, items, and fluids have an info page about them in all 3 recipe viewer mods. Can see details of Bumblezone’s stuff while in-game!
 
-- Bee Queen trades are visible in all 3 recipe viewer mods! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
+- Bee Queen trades are visible in all 3 recipe viewer mods! Left click on an item to see what trades gives that item. Right click on an item to see what rewards a trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
 </blockquote></details>
 
 <details>
@@ -1006,9 +1006,11 @@
 <details>
 <summary><b>Aurum's More Blocks (AMB) - <a href="https://www.curseforge.com/minecraft/mc-mods/amb-aurums-more-blocks">https://www.curseforge.com/minecraft/mc-mods/amb-aurums-more-blocks</a></b></summary><blockquote>
 
+<br/>
+
 - Sugar Infused Cobblestone and Sugar Infused Stone will get a slab, stairs, walls, pressure plate, and button form!
 
-<img src="https://media.forgecdn.net/attachments/289/477/2020-04-30_16.png" width="520" />
+<img src="https://user-images.githubusercontent.com/40846040/229659256-2a9726a8-09ef-495d-85c1-7a4f198c3525.png" width="520" />
 
 </blockquote></details>
 </blockquote></details>
