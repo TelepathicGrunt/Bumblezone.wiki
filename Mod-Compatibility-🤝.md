@@ -624,6 +624,14 @@
 </blockquote></details>
 
 <details>
+<summary><b>Queen Bee</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/queen-bee">https://www.curseforge.com/minecraft/mc-mods/queen-bee</a></summary><blockquote>
+
+- This Queen Bee mod's Stinger item can be used to make or repair Stinger Spear.
+
+- Their Bee Antenna Helmet item negates the effects of Wrath of the Hive by making bees not be angry at player wearing the helmet even if they have the wrath effect.
+</blockquote></details>
+
+<details>
 <summary><b>Guns Without Roses Additions</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/guns-without-roses-additions">https://www.curseforge.com/minecraft/mc-mods/guns-without-roses-additions</a></summary><blockquote>
 
 - Crafting 4 Honey Crystal Shards with 1 Gunpowder will create 32 Honey Crystal Bullets you can use for this gun mod! The bullets will inflict Wrath of the Hive effect to the shot victim. Watch them be swarmed with angry bees in Bumblezone dimension!
