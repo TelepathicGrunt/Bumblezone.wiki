@@ -638,7 +638,7 @@
 
 - Upon completing the Queen's Desire advancement line, OpenBlocks Trophies will reward you with the Bee Queen trophy right away!
 
-<img src="https://user-images.githubusercontent.com/40846040/229974610-ba69f32a-5f5a-4893-a24f-db00cc857285.png" width="660" />
+<img src="https://user-images.githubusercontent.com/40846040/229974938-25da1451-3872-49bb-924a-9a2d21414f85.png" width="660" />
 </blockquote></details>
 
 <details>
