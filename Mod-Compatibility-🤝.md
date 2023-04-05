@@ -636,7 +636,9 @@
 
 <br/>
 
-- Upon completing the Queen's Desire advancement line, OpenBlocks Trophies will reward you with the Bee Queen trophy right away!
+- When you befriend a Beehemoth so much that it becomes a Queen Beehemoth, OpenBlocks Trophies will reward you with the Queen Beehemoth trophy! You can only get this once as the advancement is not repeatable.
+
+- Upon completing the Queen's Desire advancement line, OpenBlocks Trophies will reward you with the Bee Queen trophy right away! You can get more by repeating the Queen's Desire advancement line by resetting it at the Bee Queen.
 
 <img src="https://user-images.githubusercontent.com/40846040/229974938-25da1451-3872-49bb-924a-9a2d21414f85.png" width="660" />
 </blockquote></details>
