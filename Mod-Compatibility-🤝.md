@@ -632,6 +632,16 @@
 </blockquote></details>
 
 <details>
+<summary><b>OpenBlocks Trophies</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/openblocks-trophies">https://www.curseforge.com/minecraft/mc-mods/openblocks-trophies</a></summary><blockquote>
+
+<br/>
+
+- Upon completing the Queen's Desire advancement line, OpenBlocks Trophies will reward you with the Bee Queen trophy right away!
+
+<img src="https://user-images.githubusercontent.com/40846040/229974610-ba69f32a-5f5a-4893-a24f-db00cc857285.png" width="660" />
+</blockquote></details>
+
+<details>
 <summary><b>Guns Without Roses Additions</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/guns-without-roses-additions">https://www.curseforge.com/minecraft/mc-mods/guns-without-roses-additions</a></summary><blockquote>
 
 - Crafting 4 Honey Crystal Shards with 1 Gunpowder will create 32 Honey Crystal Bullets you can use for this gun mod! The bullets will inflict Wrath of the Hive effect to the shot victim. Watch them be swarmed with angry bees in Bumblezone dimension!
