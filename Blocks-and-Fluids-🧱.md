@@ -88,7 +88,7 @@
 
 - A storage block found in Cell Maze structure, Honeycomb Cave structure, and Bee Dungeons. They are often filled with loot!
 
-- This block can turn Empty Honeycomb Brood Blocks items into Honeycomb Brood Blocks with larvas inside. This process happens slowly over time if the Empty Honeycomb Brood Block is placed inside this cocoon with a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles as well which will get consumed.
+- This block can turn Empty Honeycomb Brood Blocks items into Honeycomb Brood Blocks with larvas inside. This process happens slowly over time if the Empty Honeycomb Brood Block is placed inside this cocoon with a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles as well which will get consumed. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all feedable items in-game!
 
 - If waterlogged with water above, they will pop items out to above over time. Like the items are floating out of the block!
 
