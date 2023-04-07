@@ -197,7 +197,7 @@
 
 - Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
-- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), the bee outlining range and glowing duration will be increased, Nausea and Poison effect duration being decreased much faster, and bees on your head will stay on your head for longer.
+- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), the bee outlining range and glowing duration will be increased, Nausea and Poison effect duration being decreased much faster, and bees on your head will stay on your head for longer. Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all bee gear that can boost this armor's abilities in-game!
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
 </blockquote></details>
@@ -215,7 +215,7 @@
 
 - Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
-- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), flight time will be increased! With tons of bee armor and related gear equiped, you can fly quite a bit!
+- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), flight time will be increased! With tons of bee armor and related gear equiped, you can fly quite a bit! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all bee gear that can boost this armor's abilities in-game!
 
 - Can be crafted into a trans styled form by putting this armor into a crafting table with 2 cyan dye, 2 pink dye, and 1 white dye!
 
@@ -237,7 +237,7 @@
 
 - Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
-- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), the chance of collecting pollen from flowers is increased and Slowness effect duration will decrease much faster!
+- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), the chance of collecting pollen from flowers is increased and Slowness effect duration will decrease much faster! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all bee gear that can boost this armor's abilities in-game!
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
 </blockquote></details>
@@ -257,7 +257,7 @@
 
 - Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
-- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), the boots mining speed and wallhanging time is increased!
+- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), the boots mining speed and wallhanging time is increased! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all bee gear that can boost this armor's abilities in-game!
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
 </blockquote></details>
