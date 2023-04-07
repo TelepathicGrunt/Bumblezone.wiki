@@ -67,13 +67,16 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222810412-09de170b-7996-4d34-9322-bab8c4e7fa63.png" width="300" />
 
-- Does nothing by itself. Merely a decorative block unless certain other mods are on.
+- Mostly a decorative block but certain events can be revive this block back to being a Honeycomb Brood Block with a larva. These events are:
 
-- If a pollinated bee touches this block, this block transforms into filled Honeycomb Brood Block with a larva and turns the bee to be unpollinated!
+  - If a pollinated bee touches this block, this block transforms into filled Honeycomb Brood Block with a larva and turns the bee to be unpollinated!
 
-- If placed inside a Honey Cocoon block alongside a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles, the Honey Cocoon will slowly turn the Empty Honeycomb Brood Block into a Honeycomb Brood Block with a larva inside and consume the bee feeding item.
+  - If placed inside a Honey Cocoon block alongside a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles, the Honey Cocoon will slowly turn the Empty Honeycomb Brood Block into a Honeycomb Brood Block with a larva inside and consume the bee feeding item. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all feedable items in-game!
 
-- Giving this block to the Bee Queen will have her return a Honeycomb Brood Block with the larva inside!
+  - Giving this block to the Bee Queen will have her return a Honeycomb Brood Block with the larva inside!
+
+  - Some mod's Bottled Bee item or Potion of Bees items can revive this block back to being a Honeycomb Brood Block with a larva inside! Typically by right clicking, dispenser, or throwing the item (if throwable potion).
+
 </blockquote></details>
 
 <details>
