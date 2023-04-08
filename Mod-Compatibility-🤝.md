@@ -826,7 +826,7 @@
 
 - Potent Poison is crafted from Gold Token + 8 Poisonous Potatoes + 16 Spider Eyes
 
-- Neurotoxins is bugged as it asks for too many ingredients. Oops... You can fix this by datapack replacing this file to ask for 1 Suspicious Stew: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.18-Forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token/neurotoxins.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.18-Forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token/neurotoxins.json)
+- Neurotoxins is bugged as it asks for too many ingredients. Oops... You can fix this by datapack replacing this file to ask for 1 Suspicious Stew instead of 4: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.18-Forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token/neurotoxins.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.18-Forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token/neurotoxins.json)
 </blockquote></details>
 
 <details>
