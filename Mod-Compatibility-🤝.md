@@ -556,13 +556,13 @@
 </blockquote></details>
 
 <details>
-<summary><b>Friends and Foes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></summary><blockquote>
+<summary><b>Friends and Foes - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></b></summary><blockquote>
 
 - Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
 </blockquote></details>
 
 <details>
-<summary><b>Buzzier Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/buzzier-bees">https://www.curseforge.com/minecraft/mc-mods/buzzier-bees</a></summary><blockquote>
+<summary><b>Buzzier Bees - <a href="https://www.curseforge.com/minecraft/mc-mods/buzzier-bees">https://www.curseforge.com/minecraft/mc-mods/buzzier-bees</a></b></summary><blockquote>
 
 - When right-clicking on Empty Honeycomb Brood Block with Bee Bottle in hand, the empty brood block will turn into a regular Honeycomb Brood Block with a larva! Also works with Dispensers
 
@@ -575,13 +575,13 @@
 </blockquote></details>
 
 <details>
-<summary><b>Beekeeper</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/beekeeper">https://www.curseforge.com/minecraft/mc-mods/beekeeper</a></summary><blockquote>
+<summary><b>Beekeeper - <a href="https://www.curseforge.com/minecraft/mc-mods/beekeeper">https://www.curseforge.com/minecraft/mc-mods/beekeeper</a></b></summary><blockquote>
 
 - Bumblezone items will now appear in Beekeeper's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
 </blockquote></details>
 
 <details>
-<summary><b>Productive Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/productivebees">https://www.curseforge.com/minecraft/mc-mods/productivebees</a></summary><blockquote>
+<summary><b>Productive Bees - <a href="https://www.curseforge.com/minecraft/mc-mods/productivebees">https://www.curseforge.com/minecraft/mc-mods/productivebees</a></b></summary><blockquote>
 
 - Enderpearls thrown at their hive blocks or their Expansion Boxes attached to a hive will now teleport you to The Bumblezone!
 
@@ -629,7 +629,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Resourceful Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/resourceful-bees">https://www.curseforge.com/minecraft/mc-mods/resourceful-bees</a></summary><blockquote>
+<summary><b>Resourceful Bees - <a href="https://www.curseforge.com/minecraft/mc-mods/resourceful-bees">https://www.curseforge.com/minecraft/mc-mods/resourceful-bees</a></b></summary><blockquote>
 
 - Enderpearls thrown at their hive blocks or their Tier 1-4 Apairy will teleport you to The Bumblezone!
 
@@ -667,7 +667,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Potion of Bees</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/potion-of-bees">https://www.curseforge.com/minecraft/mc-mods/potion-of-bees</a></summary><blockquote>
+<summary><b>Potion of Bees - <a href="https://www.curseforge.com/minecraft/mc-mods/potion-of-bees">https://www.curseforge.com/minecraft/mc-mods/potion-of-bees</a></b></summary><blockquote>
 
 - Bee potions can be used to revive Empty Honeycomb Brood Blocks into the living larva form! Can be done by hand or with dispensers.
 
@@ -675,7 +675,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Queen Bee</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/queen-bee">https://www.curseforge.com/minecraft/mc-mods/queen-bee</a></summary><blockquote>
+<summary><b>Queen Bee - <a href="https://www.curseforge.com/minecraft/mc-mods/queen-bee">https://www.curseforge.com/minecraft/mc-mods/queen-bee</a></b></summary><blockquote>
 
 - This Queen Bee mod's Stinger item can be used to make or repair Stinger Spear.
 
@@ -683,7 +683,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>OpenBlocks Trophies</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/openblocks-trophies">https://www.curseforge.com/minecraft/mc-mods/openblocks-trophies</a></summary><blockquote>
+<summary><b>OpenBlocks Trophies - <a href="https://www.curseforge.com/minecraft/mc-mods/openblocks-trophies">https://www.curseforge.com/minecraft/mc-mods/openblocks-trophies</a></b></summary><blockquote>
 
 <br/>
 
@@ -695,25 +695,25 @@
 </blockquote></details>
 
 <details>
-<summary><b>Guns Without Roses Additions</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/guns-without-roses-additions">https://www.curseforge.com/minecraft/mc-mods/guns-without-roses-additions</a></summary><blockquote>
+<summary><b>Guns Without Roses Additions - <a href="https://www.curseforge.com/minecraft/mc-mods/guns-without-roses-additions">https://www.curseforge.com/minecraft/mc-mods/guns-without-roses-additions</a></b></summary><blockquote>
 
 - Crafting 4 Honey Crystal Shards with 1 Gunpowder will create 32 Honey Crystal Bullets you can use for this gun mod! The bullets will inflict Wrath of the Hive effect to the shot victim. Watch them be swarmed with angry bees in Bumblezone dimension!
 </blockquote></details>
 
 <details>
-<summary><b>Quark</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/quark">https://www.curseforge.com/minecraft/mc-mods/quark</a></summary><blockquote>
+<summary><b>Quark - <a href="https://www.curseforge.com/minecraft/mc-mods/quark">https://www.curseforge.com/minecraft/mc-mods/quark</a></b></summary><blockquote>
 
 - Bumblezone's Honey Crystal Shield, Crystal Cannon, Stinger Spear, and Bee Armors will show up in Quark's Enchantment Tooltip when hovering over an Enchanted Book that can be applied to one of Bumblezone's tool!
 </blockquote></details>
 
 <details>
-<summary><b>SlimyBoyos</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></summary><blockquote>
+<summary><b>SlimyBoyos - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></b></summary><blockquote>
 
 - Honey Slime will now pickup and hold an item until death!
 </blockquote></details>
 
 <details>
-<summary><b>Supplementaries</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/supplementaries">https://www.curseforge.com/minecraft/mc-mods/supplementaries</a></summary><blockquote>
+<summary><b>Supplementaries - <a href="https://www.curseforge.com/minecraft/mc-mods/supplementaries">https://www.curseforge.com/minecraft/mc-mods/supplementaries</a></b></summary><blockquote>
 
 - Supplementaries's Sugar Block will transform any source water fluid that it touches into Bumblezone's Sugar Water fluid!
 
@@ -723,7 +723,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Dreamland Biomes</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes">https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes</a></summary><blockquote>
+<summary><b>Dreamland Biomes - <a href="https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes">https://www.curseforge.com/minecraft/mc-mods/dreamland-biomes</a></b></summary><blockquote>
 
 - Throwing an Enderpearl at the top portion of the Bumble Beast mob will teleport players to Bumblezone dimension!
 &nbsp;Controlled by this entity tag: [the_bumblezone:enderpearl_teleporting/target_entity_hit_high](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/enderpearl_teleporting/target_entity_hit_high.json)
@@ -732,7 +732,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Token Enchanter</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/token-enchanter">https://www.curseforge.com/minecraft/mc-mods/token-enchanter</a></summary><blockquote>
+<summary><b>Token Enchanter - <a href="https://www.curseforge.com/minecraft/mc-mods/token-enchanter">https://www.curseforge.com/minecraft/mc-mods/token-enchanter</a></b></summary><blockquote>
 
 - Bumblezone's Enchantments can be crafted from tokens! See this file for what the recipe ingredients json are: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/recipes/enchanted_token)
 
@@ -745,7 +745,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Goodall</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/goodall">https://www.curseforge.com/minecraft/mc-mods/goodall</a></summary><blockquote>
+<summary><b>Goodall - <a href="https://www.curseforge.com/minecraft/mc-mods/goodall">https://www.curseforge.com/minecraft/mc-mods/goodall</a></b></summary><blockquote>
 
 <br/>
 
@@ -826,7 +826,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Goodall</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/goodall">https://www.curseforge.com/minecraft/mc-mods/goodall</a></summary><blockquote>
+<summary><b>Goodall - <a href="https://www.curseforge.com/minecraft/mc-mods/goodall">https://www.curseforge.com/minecraft/mc-mods/goodall</a></b></summary><blockquote>
 
 <br/>
 
