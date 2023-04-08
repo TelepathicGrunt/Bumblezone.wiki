@@ -508,6 +508,8 @@
 
   - [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack)'s Bee Backpack (Requires backpack to be in Curios/Trinkets slot. Enable Curios/Trinkets compat in Traveler's Backpack's config)
 
+  - [Backpacked](https://www.curseforge.com/minecraft/mc-mods/backpacked)'s Honey themed Backpack (Requires backpack to be in Curios/Trinkets slot) Other backpack themes do not give the ability boost.
+
   - [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)'s Bee Nest Diamond Helmet.
 
   - [Queen Bee](https://www.curseforge.com/minecraft/mc-mods/queen-bee)'s Bee Antenna Helmet.
@@ -523,6 +525,8 @@
 <summary><b>Fabric/Quilt mods:</b></summary><blockquote>
 
   - [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric)'s Bee Backpack (Requires backpack to be in Curios/Trinkets slot. Enable Curios/Trinkets compat in Traveler's Backpack's config)
+
+  - [Backpacked](https://www.curseforge.com/minecraft/mc-mods/backpacked-fabric)'s Honey themed Backpack (Requires backpack to be in Curios/Trinkets slot) Other backpack themes do not give the ability boost.
 
   - [Simple Hats](https://www.curseforge.com/minecraft/mc-mods/simplehats)'s Bee Hat.
 
@@ -599,6 +603,8 @@
 
 - Bee Queen will trade for lots of Productive Bees's items.
 
+- Using a Bee Cage with a bee inside on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser
+
 - Adult Productive Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: [the_bumblezone:entities/bee_stinger_drops](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json)
 
 <details>
@@ -636,6 +642,8 @@
 - See config for changing rates and broad disabling of these comb and bee spawning features.
 
 - Bee Queen will trade for lots of Resourceful Bees's items.
+
+- Using a Bee Jar with a bee inside on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser
 
 - Adult Resourceful Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: [the_bumblezone:entities/bee_stinger_drops](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json)
 
@@ -735,6 +743,14 @@
 - Neurotoxins is crafted from Gold Token + 16 Fermented Spider Eye + 6 Pufferfish + 4 Lightning Rod + 1 Suspicious Stew
 
 </blockquote></details>
+
+<details>
+<summary><b>Goodall</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/goodall">https://www.curseforge.com/minecraft/mc-mods/goodall</a></summary><blockquote>
+
+<br/>
+
+- Using a Bottled Bee item on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser
+</blockquote></details>
 </blockquote></details>
 
 
@@ -807,6 +823,14 @@
 
 - Controlled by this item tag: [the_bumblezone:enderpearl_teleporting/target_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/enderpearl_teleporting/target_armor.json)
 
+</blockquote></details>
+
+<details>
+<summary><b>Goodall</b> - <a href="https://www.curseforge.com/minecraft/mc-mods/goodall">https://www.curseforge.com/minecraft/mc-mods/goodall</a></summary><blockquote>
+
+<br/>
+
+- Using a Bottled Bee item on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
