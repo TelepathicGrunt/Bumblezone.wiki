@@ -605,13 +605,13 @@
 
 - In 1.19.4, the mod compatibility config file has many options still but more fine-tuning options are now available by datapacking for spawning comb veins in Bumblezone. Here's the rundown:
 
-  - Worldgen combs veins can be disabled by overriding this [the_bumblezone:productive_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/productive_bees_combs.json) placedfeature tag file, set replace to true, and remove the entry. 
+  - Worldgen combs veins can be disabled by overriding this [the_bumblezone:productive_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/productive_bees_combs.json) PlacedFeature tag file, set replace to true, and remove the entry. 
 
-  - You can change a comb's rarity and range in height that they spawn at by datapacking the files under [data/the_bumblezone/worldgen/placed_feature/productivebees/](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/worldgen/placed_feature/productivebees) folder. `minecraft:rarity_filter` state how rare it is to do a spawn attempt in the chunk which is calculated by 1/chance. Change of 3 is 1/3 which is one third chance of a chunk attempting to spawn comb vein. The height range is specified by `above_bottom` and `below_top`. They work off of the bottom of the world and top of the world. So above bottom 50 and below top 100 means the comb can spawn between y = 50 and y = 155.
+  - You can change a comb's rarity and range in height that they spawn at by datapacking the files under [data/the_bumblezone/worldgen/placed_feature/productivebees/](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/worldgen/placed_feature/productivebees) folder. `minecraft:rarity_filter` state how rare it is to do a spawn attempt in the chunk which is calculated by 1/chance. Change of 3 is 1/3 which is one third chance of a chunk attempting to spawn comb vein. The height range is specified by `above_bottom` and `below_top`.  They work off of the bottom of the world and top of the world. So above bottom 50 and below top 100 means the comb can spawn between Y = 50 and Y = 155. `min_inclusive` final Y value must always be below `max_inclusive`'s final Y value.
 
-  - The type of comb to spawn and how large the vein is can be controlled by datapacking the files under [data/the_bumblezone/worldgen/configured_feature/productivebees](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/worldgen/configured_feature/productivebees) folder. The state_nbt's type is the actual Productive Bee comb type to specify.
+  - The type of comb to spawn and how large the vein is can be controlled by datapacking the files under [data/the_bumblezone/worldgen/configured_feature/productivebees](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/worldgen/configured_feature/productivebees) folder. The state_nbt's type is the actual Productive Bee comb type to spawn.
 
- - All together, you can add more combs of your own by making a new configuredfeature file with the type, a placedfeature file with the spawn rates and spawn height range, and then add the placedfeature to the [the_bumblezone:productive_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/productive_bees_combs.json) placedfeature tag file. Now the new combs will spawn in the dimension automatically!
+ - All together, you can add more combs of your own by making a new ConfiguredFeature file with the type, a PlacedFeature file with the spawn rates and spawn height range, and then add the PlacedFeature to the [the_bumblezone:productive_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/forge/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/productive_bees_combs.json) placedfeature tag file. Now the new combs will spawn in the dimension automatically!
 
 </blockquote></details>
 
@@ -635,6 +635,24 @@
 - Bee Queen will trade for lots of Resourceful Bees's items.
 
 - Adult Resourceful Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: [the_bumblezone:entities/bee_stinger_drops](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json)
+
+<details>
+<summary><b>Configuration options with Resourceful Bees compat</b></summary><blockquote>
+
+- See the mod compatibility config file in the config folder above the mod folder. There are lots of options about what compat to turn on or off for this mod. The config has comments to explain what each config option is for. There is also more fine-tuning options available with datapacking for how to spawn the comb veins in Bumblezone or disabling comb veins. Here's the rundown:
+
+  - Worldgen combs veins can be disabled by overriding this [the_bumblezone:resourceful_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/resourceful_bees_combs.json) PlacedFeature tag file, set replace to true, and remove the entry. 
+
+  - You can change a comb's rarity and range in height that they spawn at by datapacking the files under [data/the_bumblezone/worldgen/placed_feature/resourcefulbees/](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/worldgen/placed_feature/resourcefulbees) folder. `minecraft:rarity_filter` state how rare it is to do a spawn attempt in the chunk which is calculated by 1/chance. Change of 3 is 1/3 which is one third chance of a chunk attempting to spawn comb vein. The height range is specified by `above_bottom` and `below_top`. They work off of the bottom of the world and top of the world. So above bottom 50 and below top 100 means the comb can spawn between Y = 50 and Y = 155. `min_inclusive` final Y value must always be below `max_inclusive`'s final Y value.
+
+  - The type of comb to spawn and how large the vein is can be controlled by datapacking the files under [data/the_bumblezone/worldgen/configured_feature/resourcefulbees](https://github.com/TelepathicGrunt/Bumblezone/tree/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/worldgen/configured_feature/resourcefulbees) folder. The state's Name entry is the actual Resourceful Bee comb block to spawn.
+
+ - All together, you can add more combs of your own by making a new ConfiguredFeature file with the type, a PlacedFeature file with the spawn rates and spawn height range, and then add the PlacedFeature to the [the_bumblezone:resourceful_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/resourceful_bees_combs.json) PlacedFeature tag file. Now the new combs will spawn in the dimension automatically!
+
+</blockquote></details>
+
+<br/>
+
 </blockquote></details>
 
 <details>
