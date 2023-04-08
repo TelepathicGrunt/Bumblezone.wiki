@@ -565,6 +565,9 @@
 - Buzzier Bees's Crystallized Honey and Honeycomb Tiles blocks will spawn throughout Bumblezone.
 
 - Bee Queen will trade for lots of Buzzier Bees's items.
+
+- See the mod compatibility config file in the config folder above the mod folder. There are lots of options about what compat to turn on or off for this mod and allows for turning off spawning Crystallized Honey and Honeycomb Tiles blocks throughout the dimension. The config has comments to explain what each config option is for.
+
 </blockquote></details>
 
 <details>
