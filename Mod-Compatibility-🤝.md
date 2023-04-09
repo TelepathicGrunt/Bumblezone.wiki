@@ -587,7 +587,7 @@
 
 - Enderpearls hitting top hitbox portion of players/mobs wearing Productive Bees's Bee Nest Helmets will teleport players to Bumblezone dimension! Works with Armor Stands too!
 
-- Productive Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. All of their types of bees have equal chances of spawning.
+- Productive Bees's bees will also rarely spawn in The Bumblezone dimension from regular spawning or from Honeycomb Brood Blocks in the dimension. All of their types of bees (specified in Bumblezone config file) have equal chances of spawning.
 
 - Productive Bees' Honey Treat item has a 40% chance of removing the Wrath of the Hive effect from you when you feed the treats to bees unlike the Honey Bottle's 30% chance. The treat will also heal bees a lot more too!
 
