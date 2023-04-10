@@ -64,7 +64,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>These mod compat behavior is controlled by the following tags which you can configure to work with more mod's items or projectiles:</b></summary><blockquote>
+<summary><b>These mod compat behavior are controlled by the following tags which you can configure to work with more mod's items or projectiles:</b></summary><blockquote>
 
 - [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/dimension_teleportation/teleport_projectiles.json) - Entity tag
 
