@@ -65,7 +65,11 @@
 
 - The Bee Queen will also pick one item that's tradeable with it and tell any player very close by that the Queen wants that item over the next 20 minutes (This is a Trade Bonus system). If the player trades that item with the queen, they get 3 times the reward and xp! They can do this up to 24 times before the Queen is satisfied and the Bonus Trade is depleted until the 20 minutes runs out. Then the Queen picks a new item for Bonus Trading! (**You can still trade other items with the queen for normal amount of rewards at any time even when the Queen is not asking for that item!** The translucent desired item rendering can be turned off with renderBeeQueenSuperTradeItem clientside config entry)
 
-- Upon the first successful trade, you will be given The Queen's Desires advancement path which gives a reward for each advancement completed. After completing the entire advancement path, visit the Bee Queen and right click to reset that advancement path to retry for the same rewards! It is like a replay-able quest! If you need to see your progress towards certain Queen Desire Advancements, run these commands in the chat (replace the x with whatever shows up in autocomplete): **\bumblezone_read_self_data queen_desire_xxxxxxxx**<br />&nbsp;For op players, you can use the **\bumblezone_read_data** commands to see the queen desire progress of other players if needed.
+- Upon the first successful trade, you will be given The Queen's Desires advancement line which gives a Royal Jelly Bottle reward for each advancement completed. After completing the entire advancement line, you get the Essence of the Bees item? (See this item in item section for more info about it)
+
+  - After the advancement line is finished, visit the Bee Queen and right click to reset that advancement line to retry for the same rewards! It is like a replay-able quest!
+
+  - If you need to see your progress towards certain Queen Desire Advancements, run these commands in the chat (replace the x with whatever shows up in autocomplete): **\bumblezone_read_self_data queen_desire_xxxxxxxx**<br />&nbsp;For op players, you can use the **\bumblezone_read_data** commands to see the queen desire progress of other players if needed.
 
 - Can be found in Throne Pillar structure only. You can find Throne Pillars by getting a special Honey Compass from the Cell Maze, Battle Cubes, or Honitel structures. This kind of Honey Compass will say it is locked onto the closest Throne Pillar structure.
 
