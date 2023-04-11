@@ -21,9 +21,21 @@
 
 - If a protected entity is hit by another mob, all bees will attack the attacker.
 
-- Allows players to mine Honey Blocks and also take honey from Filled Honeycomb Blocks without triggering Wrath of the Hive effect. And prevents Cell Maze structure from inflicting Wrath of the Hive on the protected player.
+- Prevents players from getting Wrath from the following actions (Protection of the Hive will not be lost):
 
-- Protection of the Hive effect is lost if you hit a bee or destroy a Honeycomb Brood Block without Silk Touch. You will not get Wrath of the Hive if Protection was just removed. A one time buffer against getting Wrath for accidentally hurting bees.
+  - Allows players to mine translucent Honey Blocks
+
+  - Allow taking honey from Filled Honeycomb Blocks with Glass Bottle
+
+  - Prevent Cell Maze structure from inflicting Wrath of the Hive on the protected player.
+
+- Protection of the Hive effect is lost for the following actions (You will not get Wrath of the Hive if Protection was just removed. A one time buffer against getting Wrath for accidentally hurting bees): 
+
+  - Hitting a Bee (Beehemoth won’t give Wrath unless changed in config)
+
+  - Hitting the Bee Queen
+
+  - Breaking a Honeycomb Brood Block without Silk Touch 
 </blockquote></details>
 
 <details>
@@ -35,13 +47,13 @@
 
   - Taking honey from Filled Porous Honeycomb Block with a Glass Bottle
 
-  - Mining the translucent normal Honey Block
+  - Mining the translucent Honey Block
 
   - Entering Cell Maze structure
 
 - Wrath will always be obtained for the following actions (Protection of the Hive will be removed and stop Wrath as a one time buffer against obtaining Wrath):
 
-  - Hitting a Bee
+  - Hitting a Bee (Beehemoth won’t give Wrath unless changed in config)
 
   - Hitting the Bee Queen
 
