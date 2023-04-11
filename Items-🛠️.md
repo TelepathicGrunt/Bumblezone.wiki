@@ -319,13 +319,15 @@
 
   - Can enter Throne Pillar and not get Mining Fatigue when near Bee Queen.
 
+  - Can take honey from Filled Porous Honeycomb Blocks safely without getting Wrath of the Hive Effect.
+
+  - Can mine translucent Honey Blocks without getting Wrath of the Hive effect anymore.
+
   - Entering Honey Fluid will grant Regenerative effect.
 
   - Entering Royal Jelly Fluid will grant a short lived Beenergized effect and stronger Regenerative effect.
 
   - Beehive/Bee Nests can be mined, honey taken by bottle, or sheared for honeycombs without angering the bees. No campfire needed!
-
-  - Can take honey from Filled Porous Honeycomb Blocks safely without getting Wrath of the Hive Effect.
 
   - Honey Slime will not get angry at you when you take its honey.
 
