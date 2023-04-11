@@ -159,9 +159,9 @@
 
 - A shield that starts off super weak but becomes much stronger the more you repair it to the point it has about double the durability of vanilla's Shield! But beware, trying to block fire damage and explosive damage with the shield will destroy the shield very quickly! Yes, Fireballs and Fireworks will also greatly damage the shield so be careful!
 
-- The shield can be repaired with Honey Crystal Shards and the recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
+- The recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
 
-- The valid items for repairing the shield can be changed with a datapack overriding the [the_bumblezone:repair_items/honey_crystal_shield](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/honey_crystal_shield.json) item tag.
+- Honey Crystal Shards is the required item for repairing this shield. The valid items for repairing the shield can be changed with a datapack overriding the [the_bumblezone:repair_items/honey_crystal_shield](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/honey_crystal_shield.json) item tag.
 
 - Any mob that physically hits your shield when you're blocking will apply a 8 second strong slowness effect on the mob due to the honey's stickiness!
 
