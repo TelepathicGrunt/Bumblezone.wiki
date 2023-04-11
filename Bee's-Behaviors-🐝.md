@@ -8,7 +8,7 @@
 
 - Any mob or player damaging a bee in The Bumblezone dimension will get Wrath of the Hive effect and a bunch of angry bees coming after them.
 
-- Mining Honey Blocks or killing a Honeycomb Brood Block will give you Wrath of the Hive effect. Entering a Cell Maze structure will give you the effect as well. However, if you consume an Essence of the Bees item, you will no longer get the effect from mining blocks or entering Cell maze structure
+- Mining Honey Blocks or killing a Honeycomb Brood Block will give you Wrath of the Hive effect. Entering a Cell Maze structure will give you the effect as well. However, if you consume an Essence of the Bees item, you will no longer get the effect from mining blocks or entering Cell maze structure (See Essence of the Bees item in Item section for more info about it)
 
 - Having Wrath of the Hive will turn the dimension's fog red, play Flight of the Bumblebee by Rimsky Korsakov, make nearby Honeycomb Brood Blocks grow and spawn bees much faster, and the dimension will spawn even more Bees a bit away from you to hunt you down! Grab your Bane of Arthropod sword!
 
