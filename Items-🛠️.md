@@ -11,9 +11,9 @@
 
 - Can be fed to Honeycomb Brood Block by hand or Dispenser for a 30% chance of growing the larva.
 
-- Can be fed to any mob that extends BeeEntity to heal them slightly and spawn a heart particle. If fed to bees angry at you, there is a 7% chance of removing Wrath of the Hive effect off of yourself and escape a death of stingers!
+- Can be fed to any mob that extends Bee to heal them slightly and spawn a heart particle.
 
-- When fed to a Bee, you have a chance of getting Protection of the Hive effect where nearby Bees will attack anyone who attacked you!
+- When fed to a Bee, you have a 7% chance of getting Protection of the Hive effect and removing Wrath of the Hive off of you if you had that effect! If bees were mad at you before, they will no longer be if you’re lucky.
 </blockquote></details>
 
 <details>
@@ -63,7 +63,7 @@
 
 - You can trade this item back to the Bee Queen for a chance at some valuable rewards!
 
-- Can be fed to bees to give extremely high and long lived Beenergized effect (and also grants very high friendship points with Beehemoths).
+- Can be fed to bees to give extremely high and long lived Beenergized effect (and also grants very high friendship points with Beehemoths). 
 </blockquote></details>
 
 <details>
@@ -110,6 +110,8 @@
 - A gross-looking food item that is a pellet of fermented pollen and honey mixed together. When consumed, it gives a lot of nutrition, Beenergized effect for 5 minutes, and a few seconds of Nausea.
 
 - If fed to Bees or Beehemoth, it gives 5 minutes of Beenergized effect to the bee along with healing the bee a bit. You can keep feeding the bee to stack up the Beenergized effect to level 3. This special effect makes the bee move even faster so higher level means more speed!
+
+- Feeding bees this food also has a good chance of getting Protection of the Hive effect while removing Wrath of the Hive effect off of you! Calming down any bee that is anger at you if you’re lucky.
 
 - Can be created by combining Pollen Puffs with Honey Bottles or Honey Buckets. Mining Honeycomb Brood Blocks have a chance of dropping a Bee Bread too.
 </blockquote></details>
