@@ -179,9 +179,11 @@
 
 - Can be crafted from 1 Bee Stinger and 2 Sticks in a line in any direction in Crafting Table
 
-- This item can be enchanted with Impaling, Loyalty, Potent Poison, Neurotoxins, Smite, Unbreaking, Mending, and Curse of the Vanishing!
+- Can be repaired by Bee Stinger or Flint. (Repair items can be changed with a datapack overriding the [the_bumblezone:repair_items/stinger_spear](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/stinger_spear.json) item tag)
 
-- Can be repaired by Bee Stinger or Flint and inflicts short weak poison on any non-undead mob it hits. The poison can be greatly boosted with the Potent Poison enchantment. (Repair items can be changed with a datapack overriding the [the_bumblezone:repair_items/stinger_spear](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/stinger_spear.json) item tag)
+- Inflicts short weak poison on any non-undead mob it hits. The poison can be greatly boosted with the Potent Poison enchantment. 
+
+- This item can be enchanted with Impaling, Loyalty, Potent Poison, Neurotoxins, Smite, Unbreaking, Mending, and Curse of the Vanishing!
 
 - Has 1 dedicated enchantment for it called Neurotoxins that can paralyze non-undead mobs. See Enchantment section for more info.
 </blockquote></details>
