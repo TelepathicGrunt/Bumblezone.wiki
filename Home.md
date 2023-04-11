@@ -40,7 +40,7 @@
 
 - **[Advancements](https://github.com/TelepathicGrunt/Bumblezone/wiki/Advancements-%E2%9C%85)**
 
-- **[Bee's Behavior](https://github.com/TelepathicGrunt/Bumblezone/wiki/Bee's-Behaviors-%F0%9F%90%9D)**
+- **[Bee Aggression & Behavior](https://github.com/TelepathicGrunt/Bumblezone/wiki/Bee-Aggression-&-Behaviors-%F0%9F%90%9D)**
 
 - **[Dimension and Teleportation](https://github.com/TelepathicGrunt/Bumblezone/wiki/Dimension-and-Teleportation-%F0%9F%9F%A0%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%F0%9F%94%B5)**
 
