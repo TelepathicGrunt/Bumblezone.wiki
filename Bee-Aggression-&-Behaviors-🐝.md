@@ -1,11 +1,5 @@
 # Behaviors of Bees within Bumblezone dimension! 🐝
 
-- Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of Wrath of the Hive and nearby Bees will attack them in The Bumblezone dimension. Many modded beetles, spiders, dragonflies, and bears will be affected. This can be changed by editing or overriding these entity tag files by datapack:
-
-  - [the_bumblezone:bee_aggression_in_dimension/always_angry_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/always_angry_at.json)
-
-  - [the_bumblezone:bee_aggression_in_dimension/forced_calm_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/forced_calm_at.json)
-
 - Any mob or player damaging a bee in The Bumblezone dimension will get Wrath of the Hive effect and a bunch of angry bees coming after them.
 
 - Mining Honey Blocks or killing a Honeycomb Brood Block will give you Wrath of the Hive effect. Entering a Cell Maze structure will give you the effect as well. However, if you consume an Essence of the Bees item, you will no longer get the effect from mining blocks or entering Cell maze structure (See Essence of the Bees item in Item section for more info about it)
@@ -23,6 +17,12 @@
   - Royal Jelly Bottle and Bucket also fully heals bees, grows baby bees into adults, and will always grant you Protection of the Hive effect.
 
   - Other tagged bee feedable items will have a 10% chance unless they have "honey" in the name, then they have 20% chance of giving the Protection of the Hive effect.
+
+- Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of Wrath of the Hive and nearby Bees will attack them in The Bumblezone dimension. Many modded beetles, spiders, dragonflies, and bears will be affected. This can be changed by editing or overriding these entity tag files by datapack:
+
+  - [the_bumblezone:bee_aggression_in_dimension/always_angry_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/always_angry_at.json)
+
+  - [the_bumblezone:bee_aggression_in_dimension/forced_calm_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/forced_calm_at.json)
 
 - When you have Protection of the Hive effect, nearby Bees will attack anyone who attacked you!
 
