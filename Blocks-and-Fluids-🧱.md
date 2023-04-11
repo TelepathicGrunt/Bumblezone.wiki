@@ -404,6 +404,8 @@
 
 - Source blocks can be picked up and placed with a Bucket. Using Glass Bottles on this liquid will give you Sugar Water Bottle.
 
+- Will create Bubble Columns as well when Soul Sand or Magma Block is placed under! The Sugar Water Bubble Column and vanilla Water Bubble Column can be intermixed and work together. You can add more blocks that can create Sugar Water Bubble Columns by adding the blocks to one of the following tags:<br /> [the_bumblezone:sugar_water/downward_bubble_column_causing](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/downward_bubble_column_causing.json)<br />[the_bumblezone:sugar_water/upward_bubble_column_causing](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/upward_bubble_column_causing.json)
+
 - Uses the water tag so that anything that checks for the water tag will work with Sugar Water. For example; keeping Coral alive or hydrating Farmland blocks. See this page for more details on what the water tagged blocks can do: [https://minecraft.gamepedia.com/Tag#Fluids](https://minecraft.gamepedia.com/Tag#Fluids)
 
 - A number of blocks placed into this fluid will become waterlogged with vanilla Water. Some modded blocks are supported out of the box but if you find a modded block does not get waterlogged when placed into a source Sugar Water fluid block, try adding the modded block to this block tag: [the_bumblezone:sugar_water/waterloggable_blocks_when_placed_in_fluid](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/waterloggable_blocks_when_placed_in_fluid.json). 
