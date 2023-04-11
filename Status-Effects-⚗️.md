@@ -39,11 +39,11 @@
 
   - Entering Cell Maze structure
 
-- Wrath will be obtained always for the following actions (Protection of the Hive will be removed and stop Wrath as a one time buffer against obtaining Wrath):
+- Wrath will always be obtained for the following actions (Protection of the Hive will be removed and stop Wrath as a one time buffer against obtaining Wrath):
 
-  - Hitting a Bee.
+  - Hitting a Bee
 
-  - Hitting the Bee Queen.
+  - Hitting the Bee Queen
 
   - Breaking a Honeycomb Brood Block without Silk Touch 
 
