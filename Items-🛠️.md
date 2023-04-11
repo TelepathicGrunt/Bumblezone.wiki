@@ -157,7 +157,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222829742-3c20562d-4653-4928-9baf-d4d277b7c568.png" width="350" />
 
-- A shield that starts off super weak but becomes much stronger the more you repair it to the point it has about double the durability of vanilla's Shield! But beware, trying to block fire damage and explosive damage with the shield will destroy the shield very quickly! Yes, Fireballs and Fireworks will also greatly damage the shield so be careful!
+- A shield that starts off super weak but becomes much stronger the more you repair it with Honey Crystal Shards to the point it has about double the durability of vanilla's Shield! But beware, trying to block fire damage and explosive damage with the shield will destroy the shield very quickly! Yes, Fireballs and Fireworks will also greatly damage the shield so be careful!
 
 - The recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
 
