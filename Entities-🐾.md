@@ -65,7 +65,7 @@
 
 - The Bee Queen will also pick one item that's tradeable with it and tell any player very close by that the Queen wants that item over the next 20 minutes (This is a Trade Bonus system). If the player trades that item with the queen, they get 3 times the reward and xp! They can do this up to 24 times before the Queen is satisfied and the Bonus Trade is depleted until the 20 minutes runs out. Then the Queen picks a new item for Bonus Trading! (**You can still trade other items with the queen for normal amount of rewards at any time even when the Queen is not asking for that item!** The translucent desired item rendering can be turned off with renderBeeQueenSuperTradeItem clientside config entry)
 
-- Upon the first successful trade, you will be given The Queen's Desires advancement line which gives a Royal Jelly Bottle reward for each advancement completed. After completing the entire advancement line, you get the Essence of the Bees item? (See this item in item section for more info about it)
+- Upon the first successful trade, you will be given The Queen's Desires advancement line which gives a Royal Jelly Bottle reward for each advancement completed. After completing the entire advancement line, you get the Essence of the Bees item! (See this item in item section for more info about it)
 
   - After the advancement line is finished, visit the Bee Queen and right click to reset that advancement line to retry for the same rewards! It is like a replay-able quest!
 
