@@ -31,11 +31,23 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222838480-cd4b4b37-37f9-4196-8067-724e052aa382.png" width="400" />
 
-- Obtained when hurting a bee, taking honey from Filled Porous Honeycomb Blocks, killing a Honeycomb Brood Block, or mining a Honey Block. Entering Cell Maze without Protection of the Hive effect will give you Wrath of the Hive effect.
+- This Wrath effect is obtained if you perform the following action without Protection of the Hive effect on (limited time effect) or have not yet consumed Essence of the Bees item (See Essence of the Bees item in Item section for more info about it):
 
-- Wrath of the Hive will not apply if you have Protection of the Hive when taking honey from Filled Porous Honeycomb Blocks, mining a Honey Block, or entering Cell Maze structure.
+  - Taking honey from Filled Porous Honeycomb Block with a Glass Bottle
 
-- Will make all nearby bees angry at the entity and gives the bees many effects that makes them stronger and nastier!
+  - Mining the translucent normal Honey Block
+
+  - Entering Cell Maze structure
+
+- Wrath will be obtained always for the following actions (Protection of the Hive will be removed and stop Wrath as a one time buffer against obtaining Wrath):
+
+  - Hitting a Bee.
+
+  - Hitting the Bee Queen.
+
+  - Breaking a Honeycomb Brood Block without Silk Touch 
+
+- Wrath will make all nearby bees angry at the entity and gives the bees many effects that makes them stronger and nastier!
 
 - The Bumblezone Dimension will turn red and Flight of the Bumblebee by Rimsky Korsakov will begin playing!
 
