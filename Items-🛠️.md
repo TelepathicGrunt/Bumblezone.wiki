@@ -313,7 +313,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222829434-6ba2ee04-785a-4f9b-a012-277c36461467.png" width="200" />
 
-- An end game item to get for Bumblezone! Obtained by completing The Queen's Desire advancement tree from the Bee Queen. When consumed, you get the following bonus permanently (can be changed with keepEssenceOfTheBeesOnRespawning config option):
+- An end game item to get for Bumblezone! Obtained by completing The Queen's Desire advancement line from the Bee Queen. (You start advancement line after first grade with Bee Queen) When consumed, you get the following bonus permanently (can be changed with keepEssenceOfTheBeesOnRespawning config option):
 
   - Can enter Cell Maze and not get Wrath of the Hive effect anymore.
 
