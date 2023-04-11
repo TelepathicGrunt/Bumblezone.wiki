@@ -43,6 +43,8 @@
 
 - If used on a child bee, it fully heals the bee and has a chance of growing the child bee into an adult.
 
+- When fed to a Bee, you have a very good chance of getting Protection of the Hive effect and removing Wrath of the Hive off of you if you had that effect! If bees were mad at you before, they will no longer be if you’re lucky.
+
 - Using Honey Bucket on Porous Honeycomb block will turn it and 2 neighboring Porous Honeycomb blocks into Filled Porous Honeycomb blocks.
 
 - Using Honey Bucket on Honeycomb Brood block will fully grow the larva straight to its final stage.
