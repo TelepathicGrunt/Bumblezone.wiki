@@ -564,7 +564,7 @@
 <details>
 <summary><b>Buzzier Bees - <a href="https://www.curseforge.com/minecraft/mc-mods/buzzier-bees">https://www.curseforge.com/minecraft/mc-mods/buzzier-bees</a></b></summary><blockquote>
 
-- When right-clicking on Empty Honeycomb Brood Block with Bee Bottle in hand, the empty brood block will turn into a regular Honeycomb Brood Block with a larva! Also works with Dispensers
+- When right-clicking on Empty Honeycomb Brood Block with Bee Bottle in hand, the empty brood block will turn into a regular Honeycomb Brood Block with a larva! Also works with Dispensers. (Dispenser compat can be turned off in config for modpack automation balancing if needed)
 
 - Buzzier Bees's Crystallized Honey and Honeycomb Tiles blocks will spawn throughout Bumblezone.
 
@@ -603,7 +603,7 @@
 
 - Bee Queen will trade for lots of Productive Bees's items.
 
-- Using a Bee Cage with a bee inside on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser
+- Using a Bee Cage with a bee inside on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser. (Dispenser compat can be turned off in config for modpack automation balancing if needed)
 
 - Adult Productive Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: [the_bumblezone:entities/bee_stinger_drops](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json)
 
@@ -643,7 +643,7 @@
 
 - Bee Queen will trade for lots of Resourceful Bees's items.
 
-- Using a Bee Jar with a bee inside on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser
+- Using a Bee Jar with a bee inside on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser. (Dispenser compat can be turned off in config for modpack automation balancing if needed)
 
 - Adult Resourceful Bees with their stinger still attached will drop the stinger upon death. Can be turned off in config if desired. The item drop is controlled by this loot table: [the_bumblezone:entities/bee_stinger_drops](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json)
 
@@ -749,7 +749,7 @@
 
 <br/>
 
-- Using a Bottled Bee item on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser
+- Using a Bottled Bee item on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser. (Dispenser compat can be turned off in config for modpack automation balancing if needed)
 </blockquote></details>
 </blockquote></details>
 
@@ -830,7 +830,7 @@
 
 <br/>
 
-- Using a Bottled Bee item on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser
+- Using a Bottled Bee item on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser. (Dispenser compat can be turned off in config for modpack automation balancing if needed)
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
