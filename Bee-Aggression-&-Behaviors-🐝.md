@@ -1,6 +1,6 @@
 # Behaviors of Bees within Bumblezone dimension! 🐝
 
-- 💢 Any mob or player damaging a bee in The Bumblezone dimension will get Wrath of the Hive effect and a bunch of angry bees coming after them. Same for destroying a Honeycomb Brood Block without Silk touch.
+- 💢 Any mob or player damaging a Bee or Bee Queen in The Bumblezone dimension will get Wrath of the Hive effect and a bunch of angry bees coming after them. Same for destroying a Honeycomb Brood Block without Silk touch. (Hurting Beehemoth does not give Wrath unless changed by config)
 
   - 🛡️ If player has Protection of the Hive, the protection effect is lost and will prevent player from getting Wrath of the Hive for their action. A one time buffer against accidentally hurting bees
 
