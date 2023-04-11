@@ -22,6 +22,8 @@
 - If a protected entity is hit by another mob, all bees will attack the attacker.
 
 - Allows players to mine Honey Blocks and also take honey from Filled Honeycomb Blocks without triggering Wrath of the Hive effect. And prevents Cell Maze structure from inflicting Wrath of the Hive on the protected player.
+
+- Protection of the Hive effect is lost if you hit a bee or destroy a Honeycomb Brood Block without Silk Touch. You will not get Wrath of the Hive if Protection was just removed. A one time buffer against getting Wrath for accidentally hurting bees.
 </blockquote></details>
 
 <details>
