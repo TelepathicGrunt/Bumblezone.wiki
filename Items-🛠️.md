@@ -313,7 +313,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222829434-6ba2ee04-785a-4f9b-a012-277c36461467.png" width="200" />
 
-- An end game item to get for Bumblezone! Obtained by completing The Queen's Desire advancement line from the Bee Queen. (You start advancement line after first grade with Bee Queen) When consumed, you get the following bonus permanently (can be changed with keepEssenceOfTheBeesOnRespawning config option):
+- An end game item to get for Bumblezone! Obtained by completing The Queen's Desire advancement line from the Bee Queen. (The advancement line is started after first trade with Bee Queen) When consumed, you get the following bonuses permanently:
 
   - Can enter Cell Maze and not get Wrath of the Hive effect anymore.
 
@@ -328,6 +328,8 @@
   - Can take honey from Filled Porous Honeycomb Blocks safely without getting Wrath of the Hive Effect.
 
   - Honey Slime will not get angry at you when you take its honey.
+
+- The Essence of the Bees effect will persist through death. (Can be set to be lost on death by editing the keepEssenceOfTheBeesOnRespawning config option)
 
 - If you forget if you have this essence active, do this command in the chat: **\bumblezone_read_self_data is_bee_essenced**<br />&nbsp;For op players, you can use the **\bumblezone_read_data** and **\bumblezone_modify_data** commands to see or change the essence data of other players.
 </blockquote></details>
