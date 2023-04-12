@@ -30,7 +30,7 @@
 
   - [the_bumblezone:bee_aggression_in_dimension/forced_calm_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/forced_calm_at.json)
 
-- Protection of the Hive and Wrath of the Hive effect info is also in the Status Effect section as well for quick reference.
+- **Short summaries of Protection of the Hive and Wrath of the Hive effect info is also in the Status Effect section as well for quick reference.**
 
 - Right clicking a pollinated bee while holding Water Bottle, Sugar Water Bottle, Water Bucket, or Wet Sponge will unpollinated the bee and drops a Pile of Pollen. (Should work with modded bees too)
 
