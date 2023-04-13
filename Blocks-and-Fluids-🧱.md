@@ -398,7 +398,7 @@
 
 - Entities swim slower in this liquid and the liquid will slowly heal any Bee touching it when the bee isn't taking any damage at the time.
 
-- Sugar Cane placed on any block adjacent to Sugar Water will grow much faster and taller! The effect can be stacked up to 4 times (surround the block the Sugar Cane is on with 4 Sugar Water).
+- Sugar Cane placed on any block adjacent to Sugar Water will grow much faster and taller! The growing speed effect can be stacked up to 4 times to get 5 times the normal Sugar Cane growing speed (surround the block the Sugar Cane is on with 4 Sugar Water fluid).
 
 - When the flowing form of this liquid touches Lava, Sugar Infused Cobblestone will be made. If Lava touches the source block of Sugar Water, Sugar Infused Stone will be made instead.
 
