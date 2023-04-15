@@ -751,6 +751,14 @@
 
 - Using a Bottled Bee item on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser. (Dispenser compat can be turned off in config for modpack automation balancing if needed)
 </blockquote></details>
+
+<details>
+<summary><b>Projectile Damage Attribute- <a href="https://www.curseforge.com/minecraft/mc-mods/projectile-damage-attribute">https://www.curseforge.com/minecraft/mc-mods/projectile-damage-attribute</a></b></summary><blockquote>
+
+<br/>
+
+- Added compat with this attribute mod with Bumblezone's Crystal Cannon. This means that if mods or datapacks add `projectile_damage:generic` attribute to any armor item or the Crystal Cannon, it'll now change the damage power of the weapon! Good for modpack customizing.
+</blockquote></details>
 </blockquote></details>
 
 
@@ -831,6 +839,14 @@
 <br/>
 
 - Using a Bottled Bee item on an Empty Honeycomb Brood Block will empty the item and turn the block into a filled Honeycomb Brood Block with a bee larva inside! Can be done by hand or dispenser. (Dispenser compat can be turned off in config for modpack automation balancing if needed)
+</blockquote></details>
+
+<details>
+<summary><b>Projectile Damage Attribute- <a href="https://www.curseforge.com/minecraft/mc-mods/projectile-damage-attribute">https://www.curseforge.com/minecraft/mc-mods/projectile-damage-attribute</a></b></summary><blockquote>
+
+<br/>
+
+- Added compat with this attribute mod with Bumblezone's Crystal Cannon. This means that if mods or datapacks add `projectile_damage:generic` attribute to any armor item or the Crystal Cannon, it'll now change the damage power of the weapon! Good for modpack customizing.
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
