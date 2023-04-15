@@ -309,7 +309,7 @@
 
 - Each crystal projectile deals between 8 to 13 damage by default and will consume 1 durability for firing and 1 more durability per crystal fired. Meaning firing 3 crystals consumes 4 durability while firing 1 consumes 2 durability.
 
-- This can be crafted from Honey Crystal Shards (**c**), Honey Crystal (**h**), and Bee Cannon (**b**) in this shape:<br />**cbc**<br />**&nbsp;&nbsp;&nbsp;h**
+- This can be crafted from Honey Crystal Shards (**c**), Honey Crystal (**h**), and Bee Cannon (**b**) in this shape:<br />**cbc**<br />**&nbsp;&nbsp;h**
 
 - Can be repaired by Honey Crystal Shards, Sugar Infused Stone, or Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/crystal_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/crystal_cannon.json) item tag)
 
