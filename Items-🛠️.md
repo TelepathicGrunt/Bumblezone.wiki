@@ -307,7 +307,7 @@
 
 - This high-knockback, high-damage cannon lets you store Honey Crystal Shards from your inventory into the item! Right click up to 3 times to store up to 3 Honey Crystals Shards in the cannon. If you hold right button and then release, you fire the crystals! 
 
-- Each crystal projectile deals between 8 to 13 damage by default and will consume 1 durability for firing and 1 more durability per crystal fired. Meaning firing 3 crystals consumes 4 durability while firing 1 consumes 2 durability.
+- Each crystal projectile deals between 8 to 13 damage by default and will consume 1 durability for firing and 1 more durability per crystal fired. Meaning firing 3 crystals consumes 4 durability while firing 1 crystal consumes 2 durability.
 
 - This can be crafted from Honey Crystal Shards (**c**), Honey Crystal (**h**), and Bee Cannon (**b**) in this shape:<br />**cbc**<br />**&nbsp;&nbsp;h**
 
