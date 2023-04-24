@@ -120,9 +120,9 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222811604-4ecdfb42-ccb0-4b56-b7eb-2039ea8ef812.png" width="260" />
 
-- A glowing light source of crystallized honey. Great for decor or lighting! Found only in Crystal Canyon biome in Bumblezone.
+- A glowing light source of crystallized honey. Great for décor or lighting! Found only in Crystal Canyon biome in Bumblezone. Can also be crafted from 4 Honey Crystal Shards in a 2x2 pattern.
 
-- Gives a high amount of Honey Crystal Shards when mined which can be increased by Fortune enchantment. Silk Touch enchantment is needed to drop this block itself.
+- Gives a high amount of Honey Crystal Shards when mined which can be increased by Fortune enchantment up to a max of 4. Silk Touch enchantment is needed to drop this block itself.
 
 - Can be smelted into a ton of Sticky Honey Residue in a Furnance. Also transform neighboring water source blocks into sugar water.
 
