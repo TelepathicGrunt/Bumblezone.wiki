@@ -7,11 +7,11 @@
 
 - Use Glass Bottle on this block to obtain a Honey Bottle and turn this block into a Porous Honeycomb Block. However, you will get a Wrath of the Hive effect if you do this. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into a regular Porous Honeycomb Block.
 
-- You walk 10% slower on this block but barely noticable.
+- You walk 10% slower on this block but barely noticeable.
 
 - Use a Silk Touch enchantment to drop this block. Otherwise, mining it will drop a Honeycomb and a Porous Honeycomb Block. Fortune enchantment can increase Honeycomb drops as well.
 
-- Attaching a Comparator to this block will always output a redstone power of 1.
+- Attaching a Comparator to this block will always output a Redstone power of 1.
 
 - Hurt Bees touching this block will be healed up to 4 points of health and this block turns into a Porous Honeycomb Block.
 </blockquote></details>
@@ -124,7 +124,7 @@
 
 - Gives a high amount of Honey Crystal Shards when mined which can be increased by Fortune enchantment up to a max of 4. Silk Touch enchantment is needed to drop this block itself.
 
-- Can be smelted into a ton of Sticky Honey Residue in a Furnance. Also transform neighboring water source blocks into sugar water.
+- Can be smelted into a ton of Sticky Honey Residue in a Furnace. Also transform neighboring water source blocks into sugar water.
 
 - If combined with an Awkward Potion in a Brewing Stand, it will create a Potion of Luck! The most common benefit of Luck status is it may improve the loot drops of certain datapack/modded loot tables.
 
@@ -154,7 +154,7 @@
 
 - This block does everything Sticky Honey Residue can do and can be created by crafting 1 Sticky Honey Residue with 1 Redstone.
 
-- When an entity gets stuck on this block, this block outputs a redstone signal of 1 which is pretty useful for Redstone contraptions! (Also will give off a light level of 1 when powered)
+- When an entity gets stuck on this block, this block outputs a Redstone signal of 1 which is pretty useful for Redstone contraptions! (Also will give off a light level of 1 when powered)
 
 - When activated, this block will power whatever block it is attached to and also power through that block as well like turning off a Redstone Torch on the other side. If Sticky Honey Residue is attached to the floor, it will power any adjacent blocks attached to it as well such as Redstone dust on the floor.
 </blockquote></details>
@@ -180,9 +180,9 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222814176-e630e33c-2fea-4cb2-9c4a-bc30a8f0afb9.png" width="400" />
 
-- This block does everything Honey Web can do and can be created by crafting 1 Honey Web with 1 Redstone. It can also be crafted from 3 Sticky honey Redstones in a vertical row.
+- This block does everything Honey Web can do and can be created by crafting 1 Honey Web with 1 Redstone. It can also be crafted from 3 Sticky honey Redstone in a vertical row.
 
-- When an entity gets stuck on this block, this block outputs a redstone signal of 15! (Also will give off a light level of 1 or 2 when powered depending on its power)
+- When an entity gets stuck on this block, this block outputs a Redstone signal of 15! (Also will give off a light level of 1 or 2 when powered depending on its power)
 
 - When activated, this block will power whatever block it is attached to and spread the power to neighboring attached Redstone Honey Webs as well like it is Redstone Dust. The catch is, this block cannot receive Redstone power from any block except for other Redstone Honey Webs. So it can give off and spread power to neighboring Redstone receiving blocks but it cannot be used as a full replacement for Redstone Dust.
 </blockquote></details>
@@ -232,7 +232,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222814892-7d396c6a-e055-4388-a130-7190c16ae717.png" width="400" />
 
-- A neat wax block that spawns in Crystal Canyon biome that when you right click with a Sword or Shear, it will change its pattern! Very useful for decor!
+- A neat wax block that spawns in Crystal Canyon biome that when you right click with a Sword or Shear, it will change its pattern! Very useful for décor!
 
 - Can be made from smelting Beehive Beeswax or by crafting 9 Honeycombs together in Crafting Table.
 
@@ -284,7 +284,7 @@
 
 &nbsp;
 
-- These Candles can only have 1 status effect they can be imbued with. If multiple potions are being used and there&rsquo;s more than 1 kind of effect, 1 will be chosen at random for the resultant candle. You can pick up and put down an ingredient to try and reroll for a different status effect for the output candle.
+- These Candles can only have 1 status effect they can be imbued with. If multiple potions are being used and there is more than 1 kind of effect, 1 will be chosen at random for the resultant candle. You can pick up and put down an ingredient to try and reroll for a different status effect for the output candle.
 
 - When the Incense Candle's power runs out, the candle will become unlit. Relighting the candle will restart its status effects it gives. See what kind of Incense Candles you can make based on different potion combinations!
 
@@ -354,7 +354,7 @@
 
 - A solidified storage form of Royal Jelly! Can be crafted from 4 Royal Jelly Bottles in a square. This block plus 4 Glass Bottles will craft 4 Royal Jelly Bottles again.
 
-- It behaves similar to vanilla's Honey Block except for the fact that it can only be "pulled" by pistons and not pushed! Give it some thought and see what kind of awesome moving redstone builds you can do with this!
+- It behaves similar to vanilla's Honey Block except for the fact that it can only be "pulled" by pistons and not pushed! Give it some thought and see what kind of awesome moving Redstone builds you can do with this!
 </blockquote></details>
 
 <details>
@@ -394,7 +394,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222826233-039d1ac4-205a-4804-b77c-b06041dfb0d7.png" width="400" />
 
-- Looks like a lighter/cloudier version of regular water and spawns at sealevel for The Bumblezone dimension..
+- Looks like a lighter/cloudier version of regular water and spawns at sea level for The Bumblezone dimension..
 
 - Entities swim slower in this liquid and the liquid will slowly heal any Bee touching it when the bee isn't taking any damage at the time.
 
