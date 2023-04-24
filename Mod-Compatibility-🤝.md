@@ -699,7 +699,7 @@
 
 <br/>
 
-- When you befriend a Beehemoth so much that it becomes a Queen Beehemoth, Jonn's Trophies will reward you with the Beehemoth trophy! You can only get this once as the advancement is not repeatable.
+- When you befriend a Beehemoth so much that it becomes a Queen Beehemoth, Jonn's Trophies will reward you with the Beehemoth trophy!
 
 - Upon completing the Queen's Desire advancement line, Jonn's Trophies will reward you with the Bee Queen trophy right away! You can get more by repeating the Queen's Desire advancement line by resetting it at the Bee Queen.
 
