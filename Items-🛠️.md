@@ -132,6 +132,8 @@
 - Usable as ammo for Crystal Cannon weapon.
 
 - Can be used to craft and repair Honey Crystal Shields! The recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
+
+- 4 Honey Crystal Shards in a 2x2 pattern can be crafted into Glistering Honey Crystal.
 </blockquote></details>
 
 <details>
@@ -221,7 +223,7 @@
 
 - Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
-- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), flight time will be increased! With tons of bee armor and related gear equiped, you can fly quite a bit! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all bee gear that can boost this armor's abilities in-game!
+- As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), flight time will be increased! With tons of bee armor and related gear equipped, you can fly quite a bit! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all bee gear that can boost this armor's abilities in-game!
 
 - Can be crafted into a trans styled form by putting this armor into a crafting table with 2 cyan dye, 2 pink dye, and 1 white dye!
 
