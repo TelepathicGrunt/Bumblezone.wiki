@@ -703,6 +703,8 @@
 
 - Upon completing the Queen's Desire advancement line, Jonn's Trophies will reward you with the Bee Queen trophy right away! You can get more by repeating the Queen's Desire advancement line by resetting it at the Bee Queen.
 
+- Wearing a Bee, Beehemoth, Bee Queen, or other Bee-based mob trophies on your head will contribute to boosting the abilities of Bumblezone's bee armors!
+
 <img src="https://user-images.githubusercontent.com/40846040/233880819-dbc3c72a-f52d-420b-a514-73d827677c79.png" width="660" />
 </blockquote></details>
 
