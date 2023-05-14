@@ -83,6 +83,26 @@
 </blockquote></details>
 
 <details>
+<summary><b>Honey Compass</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222829229-3d6148dc-4bc3-49c1-a9fd-f50bb86aaae3.png" width="200" />
+
+- A neat compass that when right clicked on beehives/bee nests, it will keep track of the block's position! When you right click the air in Bumblezone dimension, it will point to the closest Cell maze structure.
+
+- Can be switched between block tracking mode and structure tracking mode by doing the right click action for the other mode. (If the compass has enchantment glint look, the compass is "locked" and cannot switch modes nor locate any other structure)
+
+- Crafted from 1 Compass, 1 Pollen Puff, 1 Honey Bucket, and 1 Honey Crystal Shard.
+
+- Can be sometimes found in Honey Cocoons in a wide variety of structures.
+
+- A special form can be found rarely in the Honey Cocoon blocks in Cell Maze, Battle Cubes, and Honitel structures where it will only point to the closest Throne Pillar structure where a Bee Queen lives. This special compass will have the name "Honey Compass - Throne Pillar!"
+
+- In quite a few structures, a third form of this Honey Compass can be found where it will point to the closest "mystery" structure. Explore to see what that mystery structure is!
+
+- Honey Compasses can be renamed by Anvil if you want to keep track of what the compass is pointing at!
+</blockquote></details>
+
+<details>
 <summary><b>Pollen Puff</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222828236-eebde328-491f-4514-8e01-964f82c515c4.png" width="200" />
@@ -268,24 +288,6 @@
 - As you put on more bee armor or bee gear/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_gear.json), the boots mining speed and wallhanging time is increased! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_gear` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all bee gear that can boost this armor's abilities in-game!
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
-</blockquote></details>
-
-<details>
-<summary><b>Honey Compass</b></summary><blockquote>
-
-<img src="https://user-images.githubusercontent.com/40846040/222829229-3d6148dc-4bc3-49c1-a9fd-f50bb86aaae3.png" width="200" />
-
-- A neat compass that when right clicked on beehives/bee nests, it will keep track of the block's position! When you right click the air in Bumblezone dimension, it will point to the closest Cell maze structure.
-
-- Can be switched between block tracking mode and structure tracking mode by doing the right click action for the other mode. (If the compass has enchantment glint look, the compass is "locked" and cannot switch modes nor locate any other structure)
-
-- Crafted from 1 Compass, 1 Pollen Puff, 1 Honey Bucket, and 1 Honey Crystal Shard.
-
-- Can be sometimes found in Honey Cocoons in a wide variety of structures.
-
-- A special form can be found rarely in the Honey Cocoon blocks in Cell Maze, Battle Cubes, and Honitel structures where it will only point to the closest Throne Pillar structure where a Bee Queen lives. This special compass will have the name "Honey Compass - Throne Pillar!"
-
-- In quite a few structures, a third form of this Honey Compass can be found where it will point to the closest "mystery" structure. Explore to see what that mystery structure is!
 </blockquote></details>
 
 <details>
