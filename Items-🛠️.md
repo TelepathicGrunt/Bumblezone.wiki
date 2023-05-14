@@ -139,24 +139,6 @@
 </blockquote></details>
 
 <details>
-<summary><b>Honey Crystal Shards</b></summary><blockquote>
-
-<img src="https://user-images.githubusercontent.com/40846040/222829004-61c5522a-f39d-49f4-8364-5f9eb540f999.png" width="200" />
-
-- Obtained by mining or breaking Honey Crystal blocks or Glistering Honey Crystal blocks without Silk Touch. Enchanting books with Crystalline Flower will also drop Honey Crystal Shards as a side reward.
-
-- When eaten, this item restores 2 hunger.
-
-- Can be smelted to create Sticky Honey Residue block.
-
-- Usable as ammo for Crystal Cannon weapon.
-
-- Can be used to craft and repair Honey Crystal Shields! The recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
-
-- 4 Honey Crystal Shards in a 2x2 pattern can be crafted into Glistering Honey Crystal.
-</blockquote></details>
-
-<details>
 <summary><b>Bee Stinger</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222829052-b0310689-0677-43cf-8968-ef124579a704.png" width="200" />
@@ -172,6 +154,24 @@
 - Can craft Stinger Spear when combined with two sticks in a line. Also can repair Stinger Spears.
 
 - Can be used with Brewing Stand to create a Long Poison Potion!
+</blockquote></details>
+
+<details>
+<summary><b>Honey Crystal Shards</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222829004-61c5522a-f39d-49f4-8364-5f9eb540f999.png" width="200" />
+
+- Obtained by mining or breaking Honey Crystal blocks or Glistering Honey Crystal blocks without Silk Touch. Enchanting books with Crystalline Flower will also drop Honey Crystal Shards as a side reward.
+
+- When eaten, this item restores 2 hunger.
+
+- Can be smelted to create Sticky Honey Residue block.
+
+- Usable as ammo for Crystal Cannon weapon.
+
+- Can be used to craft and repair Honey Crystal Shields! The recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
+
+- 4 Honey Crystal Shards in a 2x2 pattern can be crafted into Glistering Honey Crystal.
 </blockquote></details>
 
 <details>
