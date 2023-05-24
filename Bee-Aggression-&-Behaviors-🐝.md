@@ -4,7 +4,7 @@
 
   - 🛡️ If player has Protection of the Hive, the protection effect is lost and will prevent player from getting Wrath of the Hive for their action. A one time buffer against accidentally hurting bees
 
-- 💢 Mining Honey Blocks or taking honey from a Filled Porous Honeycomb Block will give you Wrath of the Hive effect. Entering a Cell Maze structure will give you the effect as well. 
+- 💢 Mining translucent Honey Blocks or taking honey from a Filled Porous Honeycomb Block (by using a Glass Bottle on it) will give you Wrath of the Hive effect. Entering a Cell Maze structure will give you the effect as well. 
 
   - 🛡️ If you have Protection of the Hive effect (limited time effect) or consumed an Essence of the Bees item (permanent effect), you will no longer get the wrath effect from mining blocks or entering Cell Maze structure! (Essence of the Bees item info can be found in Item section)
 
