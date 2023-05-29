@@ -681,7 +681,7 @@
 
 - This Queen Bee mod's Stinger item can be used to make or repair Stinger Spear.
 
-- Their Bee Antenna Helmet item negates the effects of Wrath of the Hive by making vanilla Bees not be angry at player wearing the helmet even if they have the wrath effect.
+- Their Bee Antenna Helmet item negates the effects of Wrath of the Hive by making Bees not be angry at player wearing the helmet even if they have the wrath effect. This item's effect can be disabled for Bumblezone's dimension in Queen Bee's config file.
 </blockquote></details>
 
 <details>
