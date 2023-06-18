@@ -153,7 +153,7 @@
 
 - Can craft Stinger Spear when combined with two sticks in a line. Also can repair Stinger Spears.
 
-- Can be used with Brewing Stand to create a Long Poison Potion!
+- Can be used with Brewing Stand to create a Long Poison Potion! (Config option exists to disable this)
 </blockquote></details>
 
 <details>
@@ -250,6 +250,16 @@
 - Can be crafted into a trans styled form by putting this armor into a crafting table with 2 cyan dye, 2 pink dye, and 1 white dye!
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
+
+- Modpack makers note: There is two nbt data you can add to the itemstack of Bumble Bee Chestplate to change the flight time. 
+
+  - Add "forcedMaxFlyingTickTime" int to the item's nbt to set the new maximum flight time for that item.
+
+  - Add "requiredGearCountForForcedFlyingTime" to make the above nbt only apply if player has the correct number of bee gear equipped.
+ 
+  - "forcedMaxFlyingTickTime", if present, will always apply if "requiredGearCountForForcedFlyingTime" is not present.
+
+  - Currently only supported in 1.19.2 Bumblezone.
 </blockquote></details>
 
 <details>
