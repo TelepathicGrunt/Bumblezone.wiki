@@ -126,7 +126,7 @@
 
 - Can be smelted into a ton of Sticky Honey Residue in a Furnace. Also transform neighboring water source blocks into sugar water.
 
-- If combined with an Awkward Potion in a Brewing Stand, it will create a Potion of Luck! The most common benefit of Luck status is it may improve the loot drops of certain datapack/modded loot tables.
+- If combined with an Awkward Potion in a Brewing Stand, it will create a Potion of Luck! The most common benefit of Luck status is it may improve the loot drops of certain datapack/modded loot tables. (Config option exists to disable this block from being used as brewing ingredient)
 
 - Converts neighboring Water tagged fluids into Sugar Water fluid!
 </blockquote></details>
