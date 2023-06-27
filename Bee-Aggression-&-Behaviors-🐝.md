@@ -32,7 +32,7 @@
 
 - **Short summaries of Protection of the Hive and Wrath of the Hive effect info is also in the Status Effect section as well for quick reference.**
 
-- Right clicking a pollinated bee while holding Water Bottle, Sugar Water Bottle, Water Bucket, or Wet Sponge will unpollinated the bee and drops a Pile of Pollen. (Should work with modded bees too)
+- Right clicking a pollinated bee while holding Water Bottle, Sugar Water Bottle, Water Bucket, or Wet Sponge will unpollinated the bee and drops a Pollen Puff item. (Should work with modded bees too)
 
 - While holding a Bee Stinger item, right clicking a bee without a stinger will put a stinger onto the bee! (Should work with modded bees too)
 
