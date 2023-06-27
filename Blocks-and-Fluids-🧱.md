@@ -282,8 +282,6 @@
 
 - The potions used in the crafting recipe will be analyzed to determine what the stats and effect will be for the resultant Incense Candle. Splash and Lingering potions have special boosts they give to certain stats too! Since multiple potions used will have their stats blended together, you should experiment to see how to make the best candle possible for a certain effect!
 
-&nbsp;
-
 - These Candles can only have 1 status effect they can be imbued with. If multiple potions are being used and there is more than 1 kind of effect, 1 will be chosen at random for the resultant candle. You can pick up and put down an ingredient to try and reroll for a different status effect for the output candle.
 
 - When the Incense Candle's power runs out, the candle will become unlit. Relighting the candle will restart its status effects it gives. See what kind of Incense Candles you can make based on different potion combinations!
