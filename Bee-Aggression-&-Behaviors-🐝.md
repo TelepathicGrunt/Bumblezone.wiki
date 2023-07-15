@@ -1,6 +1,8 @@
 # Behaviors of Bees within Bumblezone dimension! 🐝
 
-- 🛡️ Bees can be fed Sugar Water Bottles and various honey based foods too to heal them and have a chance of giving you Protection of the Hive effect. (Feed Brood Blocks the same items for chance of Protection as well!) This protection effect will remove Wrath of the Hive effect if you have it. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all feedable items in-game! You can add or remove items that can be fed to bees by overriding the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tags.
+- **Note:** Short summaries of **Protection of the Hive** and **Wrath of the Hive effect** info is also in the **Status Effect** section as well for quick reference.
+
+- 🛡️ Bees can be fed Sugar Water Bottles and various honey based foods (like Honey bottles) to heal them and have a chance of giving you **Protection of the Hive** effect. (Feed Brood Blocks the same items for chance of Protection as well!) This protection effect will remove Wrath of the Hive effect if you have it. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all feedable items in-game! You can add or remove items that can be fed to bees by overriding the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tags.
 
   - Feeding bees a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
 
@@ -12,25 +14,23 @@
 
   - Other tagged bee feedable items will have a 10% chance unless they have "honey" in the name, then they have 20% chance of giving the Protection of the Hive effect.
 
-- 🛡️ When you have Protection of the Hive effect, nearby Bees will attack anyone who attacked you!
+- 🛡️ When you have **Protection of the Hive** effect, nearby Bees will attack anyone who attacked you!
 
-- 💢 Any mob or player damaging a Bee or Bee Queen in The Bumblezone dimension will get Wrath of the Hive effect and a bunch of angry bees coming after them. Same for destroying a Honeycomb Brood Block without Silk touch. (Hurting Beehemoth does not give Wrath unless changed by config)
+- 💢 Any mob or player damaging a Bee or Bee Queen in The Bumblezone dimension will get **Wrath of the Hive** effect and a bunch of angry bees coming after them. Same for destroying a Honeycomb Brood Block without Silk touch. (Hurting Beehemoth does not give Wrath unless changed by config)
 
-  - 🛡️ If player has Protection of the Hive, the protection effect is lost and will prevent player from getting Wrath of the Hive for their action. A one time buffer against accidentally hurting bees
+  - 🛡️ If player has **Protection of the Hive**, the protection effect is lost and will prevent player from getting Wrath of the Hive for their action. A one time buffer against accidentally hurting bees
 
-- 💢 Mining translucent Honey Blocks or taking honey from a Filled Porous Honeycomb Block (by using a Glass Bottle on it) will give you Wrath of the Hive effect. Entering a Cell Maze structure will give you the effect as well. 
+- 💢 Mining translucent Honey Blocks or taking honey from a Filled Porous Honeycomb Block (by using a Glass Bottle on it) will give you **Wrath of the Hive** effect. Entering a Cell Maze structure will give you the effect as well. 
 
-  - 🛡️ If you have Protection of the Hive effect (limited time effect) or consumed an Essence of the Bees item (permanent effect), you will no longer get the wrath effect from the 3 triggers mentioned above! Protection of the Hive effect will stay on. (Essence of the Bees item info can be found in Item section)
+  - 🛡️ If you have **Protection of the Hive** effect (limited time effect) or consumed an **Essence of the Bees** item (permanent effect), you will no longer get the wrath effect from the 3 triggers mentioned above! **Protection of the Hive** effect will stay on. (**Essence of the Bees** item info can be found in **Item** section)
 
-- 💢 Having Wrath of the Hive will turn the dimension's fog red, play Flight of the Bumblebee by Rimsky Korsakov, make nearby Honeycomb Brood Blocks grow and spawn bees much faster, and the dimension will spawn even more Bees nearby to hunt you down! Grab your Bane of Arthropod sword!
+- 💢 Having **Wrath of the Hive** will turn the dimension's fog red, play Flight of the Bumblebee by Rimsky Korsakov, make nearby Honeycomb Brood Blocks grow and spawn bees much faster, and the dimension will spawn even more Bees nearby to hunt you down! Grab your Bane of Arthropod sword!
 
-- 💢 Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of Wrath of the Hive and nearby Bees will attack them in The Bumblezone dimension. Many modded beetles, spiders, dragonflies, and bears will be affected. This can be changed by editing or overriding these entity tag files by datapack:
+- 💢 Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of **Wrath of the Hive** and nearby Bees will attack them in The Bumblezone dimension. Many modded beetles, spiders, dragonflies, and bears will be affected. This can be changed by editing or overriding these entity tag files by datapack:
 
   - [the_bumblezone:bee_aggression_in_dimension/always_angry_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/always_angry_at.json)
 
   - [the_bumblezone:bee_aggression_in_dimension/forced_calm_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/forced_calm_at.json)
-
-- **Short summaries of Protection of the Hive and Wrath of the Hive effect info is also in the Status Effect section as well for quick reference.**
 
 - Right clicking a pollinated bee while holding Water Bottle, Sugar Water Bottle, Water Bucket, or Wet Sponge will unpollinated the bee and drops a Pollen Puff item. (Should work with modded bees too)
 
