@@ -45,7 +45,7 @@
 
 - Feeding them Royal Jelly Bottle will give 250 friendship points and Royal Jelly Bucket is a full 1000 points! Both of these give a very strong and long living Beenergized effect to the Beehemoth with the bucket giving over an hour of time!
 
-- These cool giant bees can be found rarely in the Bumblezone from natural mob spawning but Honey Cave Rooms structures in Pollinated Pillar biomes always has 2 Beehemoths that won't despawn.
+- These cool giant bees can be found rarely in the Bumblezone from natural mob spawning but several structures in the dimension has Beehemoths that won't despawn.
 
 - Immune to Sweet Berry Bush thorn damaging/slowness just like regular Bees.
 
