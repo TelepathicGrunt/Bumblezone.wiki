@@ -9,4 +9,5 @@
   - After the advancement line is finished, visit the Bee Queen and right click to reset that advancement line to retry for the same rewards! It is like a replay-able quest!
 
   - If you need to see your progress towards certain Queen Desire Advancements, run these commands in the chat (replace the x with whatever shows up in autocomplete): **/bumblezone_read_self_data queen_desire_xxxxxxxx**<br />&nbsp;For op players, you can use the **/bumblezone_read_data** commands to see the queen desire progress of other players if needed.
+
 ![image](https://user-images.githubusercontent.com/40846040/222809421-87e4ff35-d735-4cc5-b2f8-519be9f00112.png)
