@@ -501,7 +501,7 @@
 
 - These armor each have their own abilities such as flight, mining below blocks, decreasing duration of certain negative effects, and highlighting bees. Putting on more of these armor at once will strengthen the abilities to make them faster, longer, or more powerful. But some modded bee-themed armors, curios, and trinkets also will count towards improving the abilities of Bumblezone's armor! These ability-enchaning items are defined in this item tag: [the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_armors/bz_armor_ability_enhancing_wearables.json)
 
--  Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all bee wearables that can boost Bumblezone's bee armor's abilities in-game!
+-  Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all bee wearables that can boost Bumblezone's bee armor's abilities in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables`
 
 <details>
 <summary><b>Forge mods:</b></summary><blockquote>
