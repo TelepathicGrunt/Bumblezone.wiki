@@ -270,23 +270,23 @@
 </blockquote></details>
 
 <details>
-<summary><b>Incense Candle</b></summary><blockquote>
+<summary><b>Potion Candle (Used to be called Incense Candle)</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222818343-2cdaa62b-3090-486c-9c49-ed6ef17e2b49.png" width="400" />
 
-- A powerful magical candle that radiates its effects to nearby entities! On the surface, this candle has all the same behaviors as the regular Super Candles. Except these powerful Incense Candles can be imbued with different status effects to grant nearby entities based on what potions are used to craft the Incense Candle.
+- A powerful magical candle that radiates its effects to nearby entities! On the surface, this candle has all the same behaviors as the regular Super Candles. Except these powerful Potion Candles can be imbued with different status effects to grant nearby entities based on what potions are used to craft the Potion Candle.
 
-- To craft an Incense Candle, the crafting shape is the following with **S** being String, **C** being Carvable Wax, **R** being Royal Jelly Bottle, **P** being a Potion with a status effect. (Note, you can use 1 to 5 potions in the recipe. The potion and Royal Jelly Bottles can be anywhere in the grid. Only the **S** and **C** ingredients needs to be in that shape in any column) <br /> **R S P** <br /> **P C P** <br /> **P C P**
+- To craft an Potion Candle, the crafting shape is the following with **S** being String, **C** being Carvable Wax, **R** being Royal Jelly Bottle, **P** being a Potion with a status effect. (Note, you can use 1 to 5 potions in the recipe. The potion and Royal Jelly Bottles can be anywhere in the grid. Only the **S** and **C** ingredients needs to be in that shape in any column) <br /> **R S P** <br /> **P C P** <br /> **P C P**
 
-- Incense Candles can also be crafted with a Super Candle + Royal Jelly Bottle + potions in any pattern as well.
+- Potion Candles can also be crafted with a Super Candle + Royal Jelly Bottle + potions in any pattern as well.
 
 - These Candles can only have 1 status effect they can be imbued with. If multiple potions are being used and there is more than 1 kind of effect, 1 will be chosen at random for the resultant candle. You can pick up and put down an ingredient to try and reroll for a different status effect for the output candle.
 
-- The potions used in the crafting recipe will be analyzed to determine what the stats will be for the resultant Incense Candle such as Effect Level, Burn Time, Range, or Lingering Effect Time. Splash and Lingering potions have special boosts they give to certain stats too! Since multiple potions used will have their stats blended together, you should experiment to see how to make the best candle possible for a certain effect!
+- The potions used in the crafting recipe will be analyzed to determine what the stats will be for the resultant Potion Candle such as Effect Level, Burn Time, Range, or Lingering Effect Time. Splash and Lingering potions have special boosts they give to certain stats too! Since multiple potions used will have their stats blended together, you should experiment to see how to make the best candle possible for a certain effect!
 
-- When the Incense Candle's power runs out, the candle will become unlit. Relighting the candle will restart its status effects it gives. See what kind of Incense Candles you can make based on different potion combinations!
+- When the Potion Candle's power runs out, the candle will become unlit. Relighting the candle will restart its status effects it gives. See what kind of Potion Candles you can make based on different potion combinations!
 
-- You can disallow certain effects so Incense Candles cannot be created with that effect. To disallow an effect, override the [the_bumblezone:incense_candle/disallowed_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/incense_candle/disallowed_effects.json) mob_effect tag. And in that tag file, list the mob effects you don't want able to be put into Incense Candles. Example, `["minecraft:night_vision", "minecraft:fire_resistance"]`
+- You can disallow certain effects so Potion Candles cannot be created with that effect. To disallow an effect, override the [the_bumblezone:incense_candle/disallowed_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/incense_candle/disallowed_effects.json) mob_effect tag. And in that tag file, list the mob effects you don't want able to be put into Potion Candles. Example, `["minecraft:night_vision", "minecraft:fire_resistance"]`
 </blockquote></details>
 
 <details>
