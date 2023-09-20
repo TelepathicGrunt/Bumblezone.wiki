@@ -35,21 +35,21 @@
  
 - Players can right-click this mob with another flower to swap the flower on its head or give it a name tag! Flowers that Rootmins naturally spawn with and what flower they can receive are controlled by these block tags:
 
-  - `the_bumblezone:rootmin/default_flowers`
+  - [`the_bumblezone:rootmin/default_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/default_flowers.json)
 
-  - `the_bumblezone:rootmin/allowed_flower`
+  - [`the_bumblezone:rootmin/allowed_flower`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/allowed_flower.json)
 
-  - `the_bumblezone:rootmin/forced_disallowed_flower`
+  - [`the_bumblezone:rootmin/forced_disallowed_flower`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/forced_disallowed_flower.json)
 
 - Rootmins are fearful of Iron Golems, Blazes, Wither, and Warden to the point they will try to run away if too close!
 
 - Rootmin targeting can be controlled by these entity tags:
 
-  - `the_bumblezone:rootmin/forced_do_not_target`
+  - [`the_bumblezone:rootmin/forced_do_not_target`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/rootmin/forced_do_not_target.json)
 
-  - `the_bumblezone:rootmin/panic_avoid`
+  - [`the_bumblezone:rootmin/panic_avoid`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/rootmin/panic_avoid.json)
 
-  - `the_bumblezone:rootmin/targets`
+  - [`the_bumblezone:rootmin/targets`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/rootmin/targets.json)
 
 </blockquote></details>
 
@@ -62,7 +62,7 @@
 
 - Because this is a custom mob, the variant's types are exposed by a "variant" string tag in their nbt so pack makers can detect what variant a player interacts with.
 
-- You can add or remove variants to spawn by editing the variantBeeTypes config entry (Server config takes priority over client's). Be sure to add new bee textures to these files for the new bee variant you added to spawn with the textures it needs!
+- You can add or remove variants to spawn by editing the [variantBeeTypes config entry](https://github.com/TelepathicGrunt/Bumblezone/blob/9ce0f5bc94bfc0a8f4d3326b4b1cbfc96bc90fcd/common/src/main/java/com/telepathicgrunt/the_bumblezone/configs/BzGeneralConfigs.java#L7-L18) (Server config takes priority over client's). Be sure to add new bee textures to these files for the new bee variant you added to spawn with the textures it needs!
 
  `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee.png`
 
@@ -142,15 +142,15 @@
 
 - Some tags to configure its behavior are:
 
- `the_bumblezone:sentry_watcher/always_destroy` (block tag)
+ [`the_bumblezone:sentry_watcher/always_destroy`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sentry_watcher/always_destroy.json) (block tag)
 
- `the_bumblezone:sentry_watcher/forced_never_destroy` (block tag)
+ [`the_bumblezone:sentry_watcher/forced_never_destroy`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sentry_watcher/forced_never_destroy.json) (block tag)
 
- `the_bumblezone:sentry_watcher/activates_when_seen` (entity tag)
+ [`the_bumblezone:sentry_watcher/activates_when_seen`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/sentry_watcher/activates_when_seen.json) (entity tag)
 
- `the_bumblezone:sentry_watcher/forced_never_activates_when_seen` (entity tag)
+ [`the_bumblezone:sentry_watcher/forced_never_activates_when_seen`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/sentry_watcher/forced_never_activates_when_seen.json) (entity tag)
 
- `the_bumblezone:sentry_watcher/cannot_damage` (entity tag)
+ [`the_bumblezone:sentry_watcher/cannot_damage`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/sentry_watcher/cannot_damage.json) (entity tag)
 
 - If a player crafts a Sentry Watcher Spawn Egg and spawns a Sentry Watcher, this statue will not self-destruct and will not charge at its owner and cannot destroy blocks. Owner can double right click the statue to turn it back into a Spawn Egg. Recipe to craft item is Ancient Wax blocks (**a**) and any lit Luminescent Wax Block (**l**) in this shape:<br />**&nbsp;a&nbsp;**<br />**ala**<br />**&nbsp;a&nbsp;**
 
