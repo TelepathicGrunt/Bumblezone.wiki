@@ -13,3 +13,12 @@ All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to all
 
 - **Flight of the Bumblebee by Rimsky Korsakov** <img src="https://user-images.githubusercontent.com/40846040/222839026-d5ec90f3-e84d-445a-bbe6-c0f8b5beb5f5.png" height="36" />
   - When you get Wrath of the Hive, a midi version of this song will play! I gotten the public domain sheet music for it, ran it through Anvil Studio, and produced the song that you can hear when you are in DEEP trouble! A Music Disc for this song can also be obtained from Wandering Traders. Sometimes the Dance Floor structure might have it too!
+
+- **Knowing by RenRen** <img src="" height="36" />
+  - This beat-heavy song will play when attempting to do the purple Sempiternal Sanctum's arena event. You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor structure might have it too!
+
+- **Radiance by RenRen** <img src="" height="36" />
+  - This face-pace song will play when attempting to do the yellow, blue, red, and white Sempiternal Sanctum's arena event. You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor structure might have it too!
+
+- **Life by RenRen** <img src="" height="36" />
+  - This fun song will play when attempting to do the green Sempiternal Sanctum's arena event. You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor structure might have it too!
