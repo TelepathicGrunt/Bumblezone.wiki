@@ -9,7 +9,7 @@
 
 - If you enter the structure without Protection of the Hive effect on or you have not yet consumed an Essence of the Bees in the past, then the structure will inflict Wrath of the Hive effect on you. Gotta keep feeding bees and brood blocks to keep the protection effect on!
 
-- Hidden in the Honey Cocoon block in Cell Maze structure is a special Honey Compass that can locate the closest Throne Pillar structure! This special compass will have the name "Honey Compass - Throne Pillar!" The Honey Cocoons usually have a very low chance of having this special compass except for the armor stand rooms which makes the cocoons have a fairly decent chance of having the compass.
+- Hidden in the Honey Cocoon block in Cell Maze structure is a special Honey Compass that can locate the closest Throne Pillar structure! This special compass will have the name "Honey Compass - Throne Pillar!" The Honey Cocoons usually have a very low chance of having this special compass except for the armor stand rooms which makes the cocoons have a fairly decent chance of having the compass. (In 1.20+, the center room of Cell maze always has a Throne Compass 100% of the time)
 
 - Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json)
 
@@ -29,6 +29,40 @@
 - Entering this structure while being near a Bee Queen will give you Mining fatigue unless you consumed an Essence of the Bees.
 
 - **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Sempiternal Sanctums</b></summary><blockquote>
+
+<img src="" width="525" />
+
+- A massive endgame structure that comes in 6 colors of red, yellow, green, blue, purple, and white! It is best to only enter this structure after you beaten the Queen's Desire advancement line from the Bee Queen and had consumed the Essence of the Bees.
+
+- Players who enter this structure too early will get an incredibly strong Mining Fatigue and will receive greater damage from Sentry Watchers in the structure. These players will also be unabled to trigger the endgame events at heart of structure.
+
+- For players who had consumed Essence of the Bees, they will be able to enter more safely and can trigger the endgame events.
+
+- At the top of the structure is a garden full of Rootmins on patrol. Flowers matching the structure's color will be spawned. Upon entering the hole in the center, the player can navigate a deadly maze full of Sentry Watchers and collect great loot! 
+
+- But if the player manages to find their way into the center heart of the structure, they will find a awesome room with a colorful Essence Block in the center of the structure's color. Touching this Essence Block will trigger an arena event! Each sanctum has a different event and a different endgame reward item for beating said event. The events can be very difficult so come prepared!
+
+- By default, these events can be repeated after winning. Set repeatableEssenceEvents to false in config to disable being able to repeat the event after winning.
+
+- The endgame items that can be obtained from each sanctum are (See their entry in Item section for more info on them): 
+
+  - Essence of Raging (red)
+
+  - Essence of Radiance (yellow)
+
+  - Essence of Life (green) 
+
+  - Essence of Calming (blue)
+
+  - Essence of Knowing (purple) 
+
+  - Essence of Continuity (white) 
+
+- For the Blue Sanctum arena, you can modify the `the_bumblezone:essence/calming_drowned_bonus_held_item` item tag to make the Drowned enemies spawn with more or less kinds of mini loot items in their hands!
 </blockquote></details>
 
 <details>
@@ -56,6 +90,8 @@
 - Only found along sealevel in open spaces. Some other structures might have a compass to this structure!
 
 - Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
+
+- (1.20+) Has hidden Endermites in it somewhere...
 </blockquote></details>
 
 <details>
@@ -82,6 +118,46 @@
 - A very pretty but giant flower made of Glistering Honey Crystals with some honey fluid in the center. On the tips of the petals is a Crystalline Flower for a total of 8! Begin your RNG-free enchanting journey here!
 
 - Only found in large Crystal Canyon areas. Some other structures might have a compass to this structure!
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Subway</b></summary><blockquote>
+
+<img src="" width="525" />
+
+- Even bees need a speedy route to work! Explore this massive tunnel made of concrete and glass for lots of loot and to get to places faster! 
+
+- The loot is both rubbish and treasures left behind from all the travelers that has gone through this subway. Can you fight against the windy airflow to find everything?
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Ancient Hoops</b></summary><blockquote>
+
+<img src="" width="525" />
+
+- Many old decaying pillars of wax with hoops at their ends that magically pulls air through! Their purpose has been lost to time...
+
+- Some loot can be found at the top of the pillars but not much remains after all this time.
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Ancient Shrine</b></summary><blockquote>
+
+<img src="" width="525" />
+
+- A large flower-shaped temple filled with pollen to the brims! 
+
+- Take a brush to this structure and see what the past residents left behind of their faith!
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Slime Ranch</b></summary><blockquote>
+
+<img src="" width="525" />
+
+- A Shepherd Villager got trapped in the Bumblezone dimension and made a living here instead!
+
+- Stop by for some honey from the villager's Honey Slimes and do some trading! Might even find a diary hidden somewhere...
 </blockquote></details>
 
 <details>
@@ -136,6 +212,9 @@
 <img src="https://user-images.githubusercontent.com/40846040/222785172-61c9b4c7-7b31-4fa6-b798-ed205623bd6a.png" width="525" />
 
 - A strange oddity in this hive dimension. 3 bees and 3 Beehemoths are trapped frozen in ice! Free them!
+
+- (1.20+) Some Ice Monoliths might contain Endermites and Phantoms trapped inside instead!
+
 </blockquote></details>
 
 <details>
@@ -206,5 +285,18 @@
 - They are filled with Honey Crystal Blocks, unlit Candles, Empty Honeycomb Brood Blocks, Cobwebs, Spider Spawner, and Cave Spider Spawners. Also may have a Honey Cocoon block with items inside. These dungeons can make a great XP, Spider Eyes, and String farm!
 
 - Some mob spawners in this feature might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/spider_infested_bee_dungeon_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/spider_infested_bee_dungeon_rare_spawner_type.json)
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Floaters</b></summary><blockquote>
+
+<img src="" width="525" />
+<img src="" width="525" />
+
+- Not technically a structure (it is a feature like vanilla dungeons) but can rarely be found floating in mid-air throughout Bumblezone or crashed in the ground. However, they spawn crazy dense in Howling Constructs biome!
+
+- Intact floating discs comes in a varianty of colors for its Luminescent Wax blocks and might also have a Honey Cocoon in the center with a tiny bit of loot. Crashed ones never have any loot.
+
+- However magical these Floaters might seem, their history is even more mysterious...
 </blockquote></details>
 </blockquote></details>
