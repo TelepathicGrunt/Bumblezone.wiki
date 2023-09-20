@@ -6,11 +6,15 @@
 
 ![Picture showing how to enter The Bumblezone by a player throwing an Enderpearl at a Bee Nest](https://user-images.githubusercontent.com/40846040/211060520-b5ab8526-1134-4f74-bc64-3940079228e9.jpg)
 
-- Dimension itself contains only 6 biomes: Hive Wall, Hive Pillar, Sugar Water Floor, Crystal Canyon, Pollinated Fields, and Pollinated Pillar biomes. Hive Wall Biome creates the flat walls of the dimension. Hive Pillar biome creates the large support columns that upholds the space. Sugar Water Floor takes up the rest of the space with low land and filled with Sugar Water. Crystal Canyon is a wax filled canyon filled with massibe crystals everywhere! Pollinated Fields create a flat pollen covered area around Pollinated Pillar biome.
+- Dimension itself contains 8 biomes: Hive Wall, Hive Pillar, Sugar Water Floor, Crystal Canyon, Pollinated Fields, Pollinated Pillar, Floral Meadow, and Howling Constructs biomes. (Last two are 1.20+ only) Generally, Hive Wall Biome creates the flat walls of the dimension. Hive Pillar biome creates the large support columns that upholds the space. Sugar Water Floor takes up the rest of the space with low land and filled with Sugar Water. The other biomes such as Crystal Canyon, Pollinated Fields, Floral Meadow, and Howling Constructs can be found scattered throughout the dimension so start exploring!
 
-- Spawns Bees at a high rate, Beehemoths rarely, and Honey Slime uncommonly too. Will also spawn Spiders, Cave Spiders, Endermen, and Phantoms at a very low rate (with Phantoms be rarest) and regular Slime if below y = 40 in a slime chunk.
+- Spawns Bees at a high rate, Beehemoths rarely, and Honey Slime uncommonly too. Will also spawn Spiders, Cave Spiders, Endermen, and Phantoms at a very low rate (with Phantoms be rarest) and regular Slime if below y = 40 in a slime chunk. Floral Meadow will spawn Rootmins over time.
 
 - Vanilla maps can record the terrain in this dimension too! Use maps for exploration!
+
+- (1.20+) Fishing in this dimension for special Bumblezone-specific fishing loot!
+
+- (1.20+) Snow Golems will melt in this dimension because beehives are usually roughly 95°F!
 
 - **Mod Compat Bonus:** Enderpearls thrown at entities/Armor Stands wearing certain mod's Bee Nest/Beehive armor or thrown at mobs that have Bee Nests in their model can also teleport you into Bumblezone dimension! There's some compat with other mod's teleporting projectiles, teleporting enchantments, and teleporting item right click behaviors so check out the Mod Compat section on the sidebar for what mod teleportation methods is known to work to send you to Bumblezone! This behavior is controlled by the following tags which you can configure to work with more mod's items or projectiles:
 
