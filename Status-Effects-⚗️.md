@@ -49,7 +49,7 @@
 
   - Mining the translucent Honey Block
 
-  - Entering Cell Maze structure
+  - Entering Cell Maze structure (Wearing Flower Headwear prevents Wrath from Cell Maze)
 
 - Wrath will always be obtained for the following actions (Protection of the Hive will be removed and stop Wrath as a one time buffer against obtaining Wrath):
 
