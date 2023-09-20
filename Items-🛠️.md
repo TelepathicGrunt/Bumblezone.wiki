@@ -103,6 +103,24 @@
 </blockquote></details>
 
 <details>
+<summary><b>(1.20+) Dirt Pellet</b></summary><blockquote>
+
+<img src="" width="200" />
+
+- A clump of hard dirt that can be thrown to deal weak damage and high knockback. (Dispensers can fire the Dirt Pellet too)
+
+- Can be crafted from Coarse Dirt and Rooted Dirt together. 
+
+- Rootmins attack by shooting Dirt Pellets at targets. If you hit the Dirt Pellet in midair, it can be redirected back at the shooter like Ghast fireballs!
+
+- When thrown or shot like a Snowball, the Dirt Pellet deals 1 point of damage. However, it will deal 3 points of damage to most flying mobs (modded included)! Controlled by these entity tags to change what will receive bonus damage:
+ 
+  - `the_bumblezone:dirt_pellet/extra_damage_dealt_to`
+
+  - `the_bumblezone:dirt_pellet/forced_no_extra_damage_dealt_to`
+</blockquote></details>
+
+<details>
 <summary><b>Pollen Puff</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222828236-eebde328-491f-4514-8e01-964f82c515c4.png" width="200" />
@@ -115,9 +133,11 @@
 
 - If it hits an unpollinated bee, it will pollinate them (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated)
 
-- If it hits a flower, the flower may reproduce! (Use [the_bumblezone:pollen_puff/multiplying_forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/pollen_puff/multiplying_forced_disallowed_flowers.json) block tag to prevent certain flowers from being able to be reproduced by pollen puff)
+- If it hits a flower, the flower may reproduce! Use [the_bumblezone:pollen_puff/multiplying_forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/pollen_puff/multiplying_forced_disallowed_flowers.json) block tag to prevent certain flowers from being able to be reproduced by pollen puff. (NOTE: Pollen Puff will not multiply Pitcher Plants, Wither Rose, or Chorus Flower for balance reasons)
 
 - If it hits Mooshrooms, it may spawn small mushrooms nearby if the mushroom can be placed! Red Mooshrooms spawns Red Mushrooms and Brown Mooshrooms spawn Brown Mushrooms. More mobs that spawn plants when hit can be introduced by adding new json files to \data\the_bumblezone\bz_pollen_puff_entity_flowers\ folder in a datapack. (Also, did you know a Red Mooshroom turns into a brown Mooshroom when struck by lighting??? I sure as heck didn't lol...)
+
+- Throwing Pollen Puff at a Sniffer will spawn Moss Carpet nearby!
 
 - Throwing Pollen Puff at Snow Golems with Pumpkin still on will spawn Pumpkin Stem on nearby Farmland/valid blocks!
 
@@ -136,6 +156,22 @@
 - Feeding bees this food also has a good chance of getting Protection of the Hive effect while removing Wrath of the Hive effect off of you! Calming down any bee that is anger at you if you’re lucky.
 
 - Can be created by combining Pollen Puffs with Honey Bottles or Honey Buckets. Mining Honeycomb Brood Blocks have a chance of dropping a Bee Bread too.
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Bee Soup</b></summary><blockquote>
+
+<img src="" width="200" />
+
+- A soup with a strange taste that makes your toes curl. No bees harmed in the making of this item!
+
+- This item can be crafted from Bee Bread, Bowl, Beetroot, Potato, 2 Honey Combs, and 1 Bee Stinger. 
+
+- Drinking this soup gives you a long level 2 Beenergized effect and has a chance of inflicting Levitation, Slow Falling, Poison, Paralysis, or Luck status effect on you as well. You could get multiple of these effects at once if you're unlucky (or lucky if it is good effects)!
+
+- Can be used to brew Neurotoxin Potions and the duration of the potion can be lengthened by Redstone. (Config option exists to disable this potion)
+
+- Can be found in some structures's loot!
 </blockquote></details>
 
 <details>
@@ -213,6 +249,24 @@
 </blockquote></details>
 
 <details>
+<summary><b>(1.20+) Flower Headwear</b></summary><blockquote>
+
+<img src="" width="350" />
+
+- A dyeable floral decor you can wear on your head! Crafted from any 8 flowers surrounding a Leather Healmet.
+
+- Combine the Flower Headwear with any dye to change its color like Leather Armor does! Can be washed in a Water Cauldron to remove the dye colors.
+
+- Wearing this item will make bees see you as a giant flower and they will follow you around! Rootmins will also not attack you when you wear this unless you attack a Rootmin first.
+
+- While this item is on, Wrath of the Hive effect timer will decrease faster. The timer will decrease faster if wearing 4 or more bee-themed wearables (including this item).
+
+- You can enter Cell Maze structure while wearing this item and not get Wrath of the Hive effect!
+
+- Can be worn in a Curios or Trinkets hat/head slot and still get the effects. (The effects does not stack with existing Flower Headwear in normal helmet slot)
+</blockquote></details>
+
+<details>
 <summary><b>Stingless Bee Helmet</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222830256-35ae48d5-06ec-46f3-bf19-b1b03efd106b.png" width="350" />
@@ -269,7 +323,7 @@
 
 - Found in Cell Maze structure and comes in 2 variants.
 
-- It resists slowness from many Bumblezone blocks that cause slowness and can collect pollen when running through flowers or Pile of Pollens! (Flowers has a chance of giving pollen)
+- It resists slowness from many Bumblezone blocks that cause slowness and can collect pollen when running through flowers or Pile of Pollens! (1.20+, walking now also can collect pollen. Not just running)
 
 - Slowness status effect duration will be slightly decreased.
 
@@ -333,11 +387,54 @@
 </blockquote></details>
 
 <details>
+<summary><b>(1.20+) Buzzing Briefcase</b></summary><blockquote>
+
+<img src="" width="350" />
+<img src="" width="350" />
+
+- A briefcase to hold all of your BEES!!! 
+
+- This is a rare drop from certain structure's loot. Also, a rare drop from tier 4 Bee Queen trades (Giving items like Honey Block/Honey Buckets will work as their are tier 4 trade items)
+
+- Right click (or hold right click) on a bee to stuff it into the briefcase. It can hold up to 14 bees of any kind.
+
+- Shift right click to open the briefcase UI where you can heal bees, put stingers back on, pollinate them, or grow babies up to be an adult. 
+
+- You can release the bees from the briefcase by UI or by left clicking on a block. Left clicking on an entity releases the bees and have them attack the entity you left clicked. Do shift left click to release all the bees at once!
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Banner Patterns</b></summary><blockquote>
+
+<img src="" width="350" />
+
+- As you explore certain structures or brush Suspicious Pile of Pollens, you may obtain 1 of 8 new Banner Patterns to collect!
+
+- The patterns available are Bee, Honeycombs, Arrows, Eyes, Peace, Pluses, Sun, and Swords.
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Sentry Watcher Spawn Egg</b></summary><blockquote>
+
+<img src="" width="350" />
+
+- A survival craftable Spawn Egg that can spawn a player-owned Sentry Watcher! (See Sentry Watcher entry in Entity section for more info on the mob itself)
+
+- If a player spawns a Sentry Watcher, this statue will not self-destruct and will not charge at its owner and cannot destroy blocks. Owner can double right click the statue to turn it back into a Spawn Egg. Recipe to craft item is Ancient Wax blocks (**a**) and any lit Luminescent Wax Block (**l**) in this shape:<br />**&nbsp;a&nbsp;**<br />**ala**<br />**&nbsp;a&nbsp;**
+
+- If a Dispenser spawns a Sentry Watcher with a Sentry Watcher Spawn Egg, anyone can double right click to remove this statue even though this statue will charge at everyone. (Still cannot destroy blocks)
+
+- Spawn Egg cannot be used on a Mob Spawner for balance reasons.
+
+- Technical Note: This entity extends Entity. It is not a Living Entity nor Mob. And its Spawn Egg is not a true Spawn Egg either.
+</blockquote></details>
+
+<details>
 <summary><b>Essence of the Bees</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222829434-6ba2ee04-785a-4f9b-a012-277c36461467.png" width="200" />
 
-- An end game item to get for Bumblezone! Obtained by completing The Queen's Desire advancement line from the Bee Queen. (The advancement line is started after first trade with Bee Queen) When consumed, you get the following bonuses permanently:
+- An semi-end game item to get for Bumblezone! Obtained by completing The Queen's Desire advancement line from the Bee Queen. (The advancement line is started after first trade with Bee Queen) When consumed, you get the following bonuses permanently:
 
   - Can enter Cell Maze and not get Wrath of the Hive effect anymore.
 
@@ -358,4 +455,130 @@
 - The Essence of the Bees effect will persist through death. (Can be set to be lost on death by editing the keepEssenceOfTheBeesOnRespawning config option)
 
 - If you forget if you have this essence active, do this command in the chat: **\bumblezone_read_self_data is_bee_essenced**<br />&nbsp;For op players, you can use the **\bumblezone_read_data** and **\bumblezone_modify_data** commands to see or change the essence data of other players.
+
+- (1.20+, this item should not burn in lava/fire just like Netherite Armor)
+
 </blockquote></details>
+
+<details>
+<summary><b>(1.20+) Essence of Raging</b></summary><blockquote>
+
+<img src="" width="350" />
+
+- An endgame item only obtainable by defeating the red Sempiternal Sanctum's event!
+
+- Holding this item in offhand will highlight 4 nearby hostile mobs in red. Killing them will grant you Strength status effect and it will highlight more hostile mobs nearby
+ (never more than 4 at a time). Each highlighted kill makes Strength effect stronger and maxes out at Strength 16 after killing 7 highlighted mobs! This makes this a powerful boss destroyer weapon if the boss summons minions around as at the last stage, every hit is a super blow! 
+
+- The Strength only lasts 15 seconds between kills. If time runs out or you kill a non-highlighted mob, the item goes into 10 second cooldown. Making any kill after maxed Strength will also set the item onto 10 second cooldown. 
+
+- It has 28 use (highlighted kills) before it is depleted and needs 30 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past. It will set cooldown on all other Essence of Raging that player has as well due to how powerful this item is.
+
+- Add or remove the stacking effects that this item gives players by editing `the_bumblezone:essence/raging/rage_effects` mob effects tag.
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Essence of Radiance</b></summary><blockquote>
+
+<img src="" width="350" />
+
+- An endgame item only obtainable by defeating the yellow Sempiternal Sanctum's event!
+
+- Holding this item in offhand while being in a spot with sky brightness 13 or above (basically in view of the sky) will grant you Regeneration 1, Saturation 1, Speed 1, Haste 2, and Damage Resistance 2. It will also slowly heal your armor durability as well over time!
+
+- It has 4800 uses before it is depleted and needs 10 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past.
+
+- Add or remove effects to give to player by editing `the_bumblezone:essence/radiance/sun_effects` mob effects tag.
+
+- Add armor items to `the_bumblezone:essence/radiance_cannot_repair` item tag if you have armor that should not be repaired for balance reasons.
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Essence of Life</b></summary><blockquote>
+
+<img src="" width="350" />
+
+- An endgame item only obtainable by defeating the green Sempiternal Sanctum's event!
+
+- Holding this item in offhand will grow crops and saplings nearby, heal mobs tamed by you, and heal other mobs or players on the same team as you! Also, will cure Poison and Wither effect from the healed mobs. It will also cure Poison and Wither effect from the player themselves too. 
+
+- It has 1000 use before it is depleted and needs 10 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past.
+
+- Add more effects to `the_bumblezone:essence/life/cure_effects` mob effects tag for this item to be able to remove said tagged effects from allies, pets, and yourself!
+
+- Use the following two tags to control what plants can be grown or not with this item. Let me know if a modded plant is not able to be grown:
+ 
+ - `the_bumblezone:essence/life/grow_plants`
+
+ - `the_bumblezone:essence/life/force_disallowed_grow_plant`
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Essence of Calming</b></summary><blockquote>
+
+<img src="" width="350" />
+
+- An endgame item only obtainable by defeating the blue Sempiternal Sanctum's event!
+
+- Holding this item in offhand will make mobs nearby no longer get angry at you! (Let me know if a modded mob still attacks you while this essence is active)
+
+- The effect is lost early if player gets hurt by any mob or attacks any mob. If the player sprints while it is active, the item loses power crazy quickly! No rushing! 
+
+- It has 600 use (seconds) before it is depleted and needs 10 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past.
+
+- The entity type tag `the_bumblezone:essence/calming/allow_anger_through` can be used to mark entities that should keep staying angry at players with this calming effect active. Note, due to a mob's implementations, this tag may not always work but let me know if it fails so I can investigate the specific use case.
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Essence of Knowing</b></summary><blockquote>
+
+<img src="" width="350" />
+
+- An endgame item only obtainable by defeating the purple Sempiternal Sanctum's event!
+
+- Holding this item in offhand will highlight mobs and outline certain block entities near you! Allowing you to see what monster is nearby or hidden chests or suspicious blocks! 
+
+- It will also tell you the name of any structure you are in!
+
+- It has 1200 use before it is depleted and needs 15 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past.
+
+- This highlighting can be configured on client side by config. Server owners can use the block and entity tags to force things to be highlighted or not regardless of what the client 
+ config is set as. (The tags can be used to also correct highlighting issues on other mod's mobs with this item on) The entity type tags you can edit are these. Disable highlight tag overrides all tags and configs:
+
+ - `the_bumblezone:essence/knowing/prevent_highlighting`
+
+ - `the_bumblezone:essence/knowing/forced_green_highlight`
+
+ - `the_bumblezone:essence/knowing/forced_cyan_highlight`
+
+ - `the_bumblezone:essence/knowing/forced_purple_highlight`
+
+ - `the_bumblezone:essence/knowing/forced_red_highlight`
+
+ - `the_bumblezone:essence/knowing/forced_orange_highlight`
+
+ - `the_bumblezone:essence/knowing/forced_yellow_highlight`
+
+ - `the_bumblezone:essence/knowing/forced_white_highlight`
+
+The block tags you can edit are these. Disable highlight tag overrides all tags and configs:
+
+ - `the_bumblezone:essence/knowing/block_entity_forced_highlighting`
+
+ - `the_bumblezone:essence/knowing/block_entity_prevent_highlighting`
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Essence of Continuity</b></summary><blockquote>
+
+<img src="" width="350" />
+
+- An endgame item only obtainable by defeating the white Sempiternal Sanctum's event!
+
+- Holding this item in offhand will make dying not kill you and instead teleport you back to your respawn point with all health restored, hunger bar filled, neutral and negative status effects removed, and fire removed. Will work in hardcore worlds too!
+
+- It only has 1 use before it is depleted and needs 40 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past. Upon use, it will also set cooldown on all other Essence of Continuity that player has as well due to how powerful this item is.
+
+- Upon prevention of death, the item will also give you a Written Book with details of where you were and how you almost died.
+</blockquote></details>
+
