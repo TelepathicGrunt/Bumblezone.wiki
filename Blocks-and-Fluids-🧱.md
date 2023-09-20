@@ -37,9 +37,9 @@
 
 - Watch the larva inside grow through 4 stages over time! When at the 4th stage and this block gets ticked, it will spawn a Bee only if the hole in front isn't blocked off and there is less than 10 bees within 50 blocks of the block. After the bee is spawned, the block then resets back to having a stage 1 of the larva. Sometime, a Honey Slime will spawn too with the Bee!
 
-- The larva grows much faster in The Bumblezone dimension but will still grow outside of it. You can speed up the larva stages by feeding it Honey Bottles which always results in growth or feed it Sugar Water Bottle which sometimes results in growth. Honey Buckets fed to this block will grow the larva to its final stage. You can use a Dispenser with Honey Bottles or Sugar Water Bottles right next to the block to automate the growing and spawning of bees with this block! The items that can be fed to this block is controlled by [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
+- The larva grows much faster in The Bumblezone dimension but will still grow outside of it. You can speed up the stages of growth for this block by feeding it Honey Bottles, Sugar Water Bottle, or Honey Buckets. Many modded honey foods will work. You can use a Dispenser with Honey Bottles or Sugar Water Bottles right next to the block to automate the growing and spawning of bees with this block! The items that can be fed to this block is controlled by [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
 
-- Feeding this block gives a chance of getting Protection of the Hive effect! Not always but there is a chance!
+- Feeding this block gives a chance of getting Protection of the Hive effect! Not always but there is a chance! (In 1.20+, spawning a bee from the block will always give the protection effect)
 
   - Feeding brood blocks a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
 
@@ -56,8 +56,6 @@
 - If you are near this block and you have Wrath of the Hive, this block will grow the larva and spawn bees much, much faster! Stay away from these blocks when bees are unleashing their wrath!
 
 - When mined, this block drops Empty Honeycomb Brood Block, a Honeycomb, and sometimes a Bee Bread item. Since you killed the larva by mining this block, you get Wrath of the Hive effect as well. But if you use a Silk Touch pickaxe, you can get Honeycomb Brood Block instead without angering the bee or getting the effect. Fortune enchantment can increase Honeycomb drops as well.
-
-- When feeding the Honeycomb Brood Block and the larva grows a stage, you will get a short duration of Protection of the Hive effect where nearby Bees will attack anyone who attacked you!
 
 - Attaching a Comparator to this block will output Redstone power based on what stage the larva is in the block (1 to 4 power).
 </blockquote></details>
@@ -86,11 +84,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222810647-2d98a99a-9ac9-4800-a3f0-3263207882bb.png" height="200" />
 
-- A storage block found in Cell Maze structure, Honeycomb Cave structure, and Bee Dungeons. They are often filled with loot!
-
-- When randomly ticked and not waterlogged, this block can turn Empty Honeycomb Brood Blocks items into Honeycomb Brood Blocks with larvas inside. This process happens slowly over time if the Empty Honeycomb Brood Block is placed inside this cocoon with a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles as well which will get consumed. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
-
-- If waterlogged with water above, they will pop items out to above over time. Like the items are floating out of the block!
+- A storage block found in Cell Maze structure, Honeycomb Cave structure, and Bee Dungeons. They are often filled with loot! And are also very flammable where fire will melt and destroy the cocoon which will spill its items.
 
 - When broken, they drop themselves and all items unless you use Silk Touch, then they keep their items inside like Shulker Boxes do. They can be named by Anvil just like any other container item as well.
 
@@ -99,6 +93,11 @@
 - Honey Cocoons can stack as an item but only when they are empty. If they contain items, they cannot be stacked similar to Shulker Boxes.
 
 - When hovering over them in inventory, a tooltip appears saying what items are inside the Honey Cocoon item!
+
+- When randomly ticked and not waterlogged, this block can turn Empty Honeycomb Brood Blocks items into Honeycomb Brood Blocks with larvas inside. This process happens slowly over time if the Empty Honeycomb Brood Block is placed inside this cocoon with a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles as well which will get consumed. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
+
+- If waterlogged with water above, they will pop items out to above over time. Like the items are floating out of the block!
+
 </blockquote></details>
 
 <details>
@@ -129,6 +128,8 @@
 - If combined with an Awkward Potion in a Brewing Stand, it will create a Potion of Luck! The most common benefit of Luck status is it may improve the loot drops of certain datapack/modded loot tables. (Config option exists to disable this block from being used as brewing ingredient)
 
 - Converts neighboring Water tagged fluids into Sugar Water fluid!
+
+- Should not suffocate mobs stuck inside it and will also block Redstone block in the same strange way that Glowstone blocks the power.
 </blockquote></details>
 
 <details>
@@ -140,11 +141,13 @@
 
 - When any entity touches this block, they move extremely lowly. This block can also be climbed if it is on a wall.
 
-- You can quickly delete this block by right clicking it with water bucket, sugar water bottle, bottle of water, or a wet sponge in your hand as if you are washing away the stickiness.
+- You can quickly delete this block by right clicking it with water bucket, sugar water bottle, bottle of water, or a wet sponge in your hand as if you are washing away the stickiness. The item will not be consumed. (In 1.20+, you can add items to the `the_bumblezone:washing_items` item tag to allow them to wash this block away)
 
 - Flowing fluids and pushing pistons will break this block as well.
 
 - Spawns as patches on surfaces in the Bumblezone dimension.
+
+- (1.20+) Swords can mine this block a little bit faster
 </blockquote></details>
 
 <details>
@@ -152,7 +155,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222812358-e2c4de19-d034-4d72-beb3-8a07fd44e58d.png" width="400" />
 
-- This block does everything Sticky Honey Residue can do and can be created by crafting 1 Sticky Honey Residue with 1 Redstone.
+- This block has all the behavior of Sticky Honey Residue. And can be created by crafting 1 Sticky Honey Residue with 1 Redstone.
 
 - When an entity gets stuck on this block, this block outputs a Redstone signal of 1 which is pretty useful for Redstone contraptions! (Also will give off a light level of 1 when powered)
 
@@ -168,11 +171,13 @@
 
 - When any entity touches this block, they move extremely lowly. Bees can fly through without slowness. This block can also be climbed if it is on a wall.
 
-- You can quickly delete this block by right clicking it with water bucket, sugar water bottle, bottle of water, or a wet sponge in your hand as if you are washing away the stickiness.
+- You can quickly delete this block by right clicking it with water bucket, sugar water bottle, bottle of water, or a wet sponge in your hand as if you are washing away the stickiness. The item will not be consumed. (In 1.20+, you can add items to the `the_bumblezone:washing_items` item tag to allow them to wash this block away)
 
 - Flowing fluids and pushing pistons will break this block as well.
 
 - Spawns as large blocking walls in the caves of the Bumblezone dimension.
+
+- (1.20+) Swords can mine this block a little bit faster
 </blockquote></details>
 
 <details>
@@ -180,7 +185,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222814176-e630e33c-2fea-4cb2-9c4a-bc30a8f0afb9.png" width="400" />
 
-- This block does everything Honey Web can do and can be created by crafting 1 Honey Web with 1 Redstone. It can also be crafted from 3 Sticky honey Redstone in a vertical row.
+- This block has all the behaviors of Honey Web. And can be created by crafting 1 Honey Web with 1 Redstone. It can also be crafted from 3 Sticky honey Redstone in a vertical row.
 
 - When an entity gets stuck on this block, this block outputs a Redstone signal of 15! (Also will give off a light level of 1 or 2 when powered depending on its power)
 
@@ -220,11 +225,13 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222814791-ae39210e-e56f-4aab-9aa6-8bf468c1ede8.png" width="260" />
 
-- Merely a decorative block that can be found forming the ceiling and floor boundaries of The Bumblezone Dimension.
+- Merely a decorative block that can be found forming the ceiling and floor boundaries of The Bumblezone Dimension. 
 
 - Can be used to craft Bee Nests Blocks by placing 8 Beehive Beeswax blocks in a circle with a Honeycomb in the center at a Crafting Table! The crafting shape is the following with **B** being Beehive Beeswax and **H** being Honeycomb item. <br /> **B B B** <br /> **B H B** <br /> **B B B**
 
 - Can be smelted down into Carvable Wax
+
+- (1.20+) Axes can mine this block faster
 </blockquote></details>
 
 <details>
@@ -237,6 +244,38 @@
 - Can be made from smelting Beehive Beeswax or by crafting 9 Honeycombs together in Crafting Table.
 
 - Some patterns will face a different direction depending on how you place it. Mining this block will drop the item form of its pattern!
+
+- Patterns are Uncarved, Wavy, Flower, Chisled, Diamond, Bricks, Chains, Music, and Grate. The last two are only available in 1.20+.
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Ancient Wax</b></summary><blockquote>
+
+<img src="" width="400" />
+
+- Old dense wax that has very high blast resistance and comes in 3 main patterns of Bricks, Diamond, and Compound Eyes.
+
+- This block is uncraftable from scratch but you can switch between the 3 forms by Shears or crafting. Can be crafted into stairs or slabs. However, Stonecutter has more efficient recipe for making stairs/slabs.
+
+- Players who never consumed Essence of the Bees item before and are standing on these Ancient Wax blocks will get Slowness, Weakness, and Mining Fatigue.
+
+- Only found in certain structures as the main source of this non-renewable block. Treasure it or make a large build with it as bragging rights!
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Luminescent Wax</b></summary><blockquote>
+
+<img src="" width="400" />
+
+- A special form of wax that is imbued with unknown magical powers! It has very high blast resistance and comes in 7 different colors of unlit, red, yellow, green, blue, purple, and white. It also has 3 different patterns of Channel, Corner, and Node forms. Lots of building options!
+
+- This block is uncraftable from scratch. With Shears, you can rotate this block to face different directions easier. Each pattern can be crafted to another pattern easily. To craft Corner, make an L shape with 3 of the same color and pattern Luminescent Wax. To craft Channel, make a straight line with 3 of the blocks. To craft node, place 3 of the blocks in a v shape. All of these blocks can be crafted into their lightless form by just placing that block allow into crafting.
+
+- Players who never consumed Essence of the Bees item before and are standing on these Ancient Wax blocks will get Slowness, Weakness, and Mining Fatigue. However, for player do did consume Essence of the Bees, standing on the light form of these blocks will give a short-lived Speed, Damage Resistance, and Beenergized effects!
+
+- The light forms will scare away both Piglins and Hoglins and also will count towards empowering Enchanting Table like Bookshelves do. Lightless form will not have these beenfits.
+
+- Only found in certain structures as the main source of this non-renewable block. Treasure it or make a large build with it as bragging rights!
 </blockquote></details>
 
 <details>
@@ -248,9 +287,13 @@
 
 - To craft a String Curtain, the crafting shape is the following with **T** being Sticks, **S** being String, **G** being Glass, and **D** being an optional Dye. The dye determines the curtain color. No dye makes white curtains. <br /> **T T T** <br /> **S G S** <br /> **S D S**
 
+- You can change any String Curtain's color to another color by crafting it with another dye.
+
 - The curtain can be placed on the sides or underside of a block and when right clicked with a String in hand, the curtain will be extended. Breaking the extended parts will return String back to you while breaking the base block will return the curtain item.
 
 - The tags this curtain uses for controlling what mob it blocks is handled in the [the_bumblezone:string_curtains/blocks_pathfinding_for_non_bee_mob](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/string_curtains/blocks_pathfinding_for_non_bee_mob.json) entity type tag. You can also use the [the_bumblezone:string_curtains/force_allow_pathfinding](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/string_curtains/force_allow_pathfinding.json) to override that tag and base behavior to force allow bees to be able to move through this block.
+
+- (1.20+) String Curtains should block vibration detections if the curtain is between a sound source like a mob and a listener like a Sculk Sensor.
 </blockquote></details>
 
 <details>
@@ -259,6 +302,8 @@
 <img src="https://user-images.githubusercontent.com/40846040/222816544-64d7cc5d-124d-4d28-89cd-39fb7a05c9d4.png" width="500" />
 
 - A massive decorative bulky candle that gives off a ton of light! Can be dyed various colors through crafting (requires the uncolored candle plus 2 of the same dye color to dye the candle). To create the uncolored Super Candle, the crafting shape is the following with **S** being String and **C** being Carvable Wax. <br /> &nbsp; **S** <br /> &nbsp; **C** <br /> &nbsp; **C**
+
+- You can change any Super Candle's color to another color by crafting it with 2 another dyes.
 
 - Can be lit and waterlogged the same way as regular Minecraft Candles. Also can be lit by flaming projectile hits as well or by Dispensers with Flint and Steel. Fun fact, lightning hitting the wick's space of this candle will light the wick. If the lightning hits the body of the candle, it'll destroy the candle!
 
@@ -270,7 +315,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Potion Candle (Used to be called Incense Candle)</b></summary><blockquote>
+<summary><b>Potion Candle</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222818343-2cdaa62b-3090-486c-9c49-ed6ef17e2b49.png" width="400" />
 
@@ -287,6 +332,8 @@
 - When the Potion Candle's power runs out, the candle will become unlit. Relighting the candle will restart its status effects it gives. See what kind of Potion Candles you can make based on different potion combinations!
 
 - You can disallow certain effects so Potion Candles cannot be created with that effect. To disallow an effect, override the [the_bumblezone:incense_candle/disallowed_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/incense_candle/disallowed_effects.json) mob_effect tag. And in that tag file, list the mob effects you don't want able to be put into Potion Candles. Example, `["minecraft:night_vision", "minecraft:fire_resistance"]`
+
+- FYI for pack makers on 1.19.2, the registry name of this item is still the old name of `the_bumblezone:incense_candle`.
 </blockquote></details>
 
 <details>
@@ -296,7 +343,7 @@
 
 - An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag: [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/crystalline_flower/can_be_placed_on.json).
 
-- Right click it to open up a GUI where you can grow the plant by giving it you XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes 1634 xp to reach max tier (roughly 32 player xp levels)
+- Right click it to open up a GUI where you can grow the plant by giving it you XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes roughly 32 player xp levels to reach max tier.
 
 <img src="https://user-images.githubusercontent.com/40846040/211131171-bd58666c-d101-4c92-8490-5b55c0568e14.png" width="270" height="300" />
 
@@ -332,7 +379,7 @@
 
 - Is a falling block that can be used to blind players or to hide (entities inside gets the Hidden status effect. See Hidden effect in Effects section below for more info).
 
-- Cannot be crafted and is only created when Pollen Puff item is thrown and hits a block.
+- Is only created when Pollen Puff item is thrown and hits a block. (In 1.20+, you can craft the item form of this block with 9 Pollen Puff as pollen storage)
 
 - Gives off pollen particles when any entity walks through it and slows down the entity based on how high the pile is.
 
@@ -343,6 +390,48 @@
 - Breaking the block gives a little bit of Pollen Puff item but Fortune increases the drops. Shovels is the best tool for this block.
 
 - Redstone Comparators can measure the amount of layers this block has for contraptions.
+
+- (1.20+) String Curtains should block vibration detections if the curtain is between a sound source like a mob and a listener like a Sculk Sensor. Walking through it should also prevent vibration creation.
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Suspicious Pile of Pollen</b></summary><blockquote>
+
+<img src="" width="400" />
+
+- A block of Pollen that doesn't quite seem right. Brush it to see what items are stuck inside!
+
+- Has similar behaviors to normal Pile of Pollen except that it does not have layers, gets destroyed if it falls, and not very useful for Redstone Comparators. Rest of the behaviors should be the same.
+
+- Cannot be crafted or created. Only avaliable by natural world generation in structures or in Pollinated Fields biome. Also available in Creative Menu for builders but loot table will have to be set by command for it.
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Windy Air</b></summary><blockquote>
+
+<img src="" width="400" />
+
+- A block of powerful wind! Will push small entities and items in the direction that the wind blows. Iron Golems, Shulker, Vex, Bee Queen, and Sentry Watcher are immune to this block's effects due to their size, weight, block attachment, or ghostly presence. Windy Air is often encountered in some of Bumblezone's structures.
+
+- Can be obtained in survival by trading bee armor and tools with Bee Queen as a good way to convert those unstackable items into something useful!
+
+- Right click a block's face to place a Windy Air that blocks in opposite direction. Can remove Windy Air by placing another block in its space or mine it while holding Windy Air item. 
+
+- Note, will be destroyed by block-breaking explosions nearby.
+
+- Add entities to this entity type tag to make them immune to this block's push effects: `the_bumblezone:windy_air/immune_to_push_effect`
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Heavy Air</b></summary><blockquote>
+
+<img src="" width="400" />
+
+- Dense dusty air with a magical presence that pulls entities down to the ground. Entities inside will also lose Levitation, Slow Falling, and Jump Boost effects. Survival players with crative flight will lose the flight as well. Ghast, Blaze, Phantom, Allay, Vex, Bees, and Beehemoth are immune to this block's magical gravity properties.
+
+- Cannot be obtained in item form in survival but Creative players can get item from Creative Menu for building.
+
+- Add entities to this entity type tag to make them immune to this block's gravity effects: `the_bumblezone:heavy_air/immune_to_gravity_effect`
 </blockquote></details>
 
 <details>
