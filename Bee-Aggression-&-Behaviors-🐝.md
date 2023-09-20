@@ -34,6 +34,8 @@ _Note: Short summaries of **Protection of the Hive** and **Wrath of the Hive eff
 
   - 🛡️ If you have **Protection of the Hive** effect (limited time effect) or consumed an **Essence of the Bees** item (permanent effect), you will no longer get the wrath effect from the 3 triggers mentioned above! **Protection of the Hive** effect will stay on. (**Essence of the Bees** item info can be found in **Item** section)
 
+  - 🛡️ (1.20+) Wearing Flower Headwear will prevent Cell maze from giving you Wrath of the Hive effect! This item will also make Wrath of the Hive effect from other sources wear off faster!
+
 <br />
 
 - 💢 Having **Wrath of the Hive** will turn the dimension's fog red, play Flight of the Bumblebee by Rimsky Korsakov, make nearby Honeycomb Brood Blocks grow and spawn bees much faster, and the dimension will spawn even more Bees nearby to hunt you down! Grab your Bane of Arthropod sword!
