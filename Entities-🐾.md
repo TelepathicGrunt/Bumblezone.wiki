@@ -27,7 +27,7 @@
 <details>
 <summary><b>(1.20+) Rootmin</b></summary><blockquote>
 
-<img src="" width="300" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/fbb4645f-5cf5-4cf9-a42c-641c5b1df080" width="600" />
 
 - A hostile mob that disguises itself as a Grass Block with a flower on top that is often found in Floral Meadow biome or in certain structures.
 
@@ -56,9 +56,9 @@
 <details>
 <summary><b>(1.20+) Variant Bee</b></summary><blockquote>
 
-<img src="" width="300" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2fd42d4e-8ce2-4d57-9523-34324c1a6d62" width="600" />
 
-- A mob that is exactly like the vanilla Bee in all of its behavior except for the fact that Variant bees have different skins!
+- A mob that is exactly like the vanilla Bee in all of its behavior except for the fact that Variant bees have different skins! There are 11 skins currently.
 
 - Because this is a custom mob, the variant's types are exposed by a "variant" string tag in their nbt so pack makers can detect what variant a player interacts with.
 
@@ -132,7 +132,7 @@
 <details>
 <summary><b>(1.20+) Sentry Watcher</b></summary><blockquote>
 
-<img src="" width="300" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/6146c54d-6b2f-44a0-8a93-2aa102e19b61" width="500" />
 
 - A large undamageable, unkillable magical statue made of Ancient Wax that are often guarding Sempiternal Sanctums. (And will self-destruct if taking out of their sanctums or killed)
 
