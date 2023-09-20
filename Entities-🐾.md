@@ -19,9 +19,58 @@
 
 - If adult is killed, it will split into 2 to 4 baby Honey Slimes! If adult had honey already harvested, then it will split into 2 to 4 tiny normal Slimes when killed. Nearby Honey Slimes will still get mad at you for splitting up the adult Honey Slime
 
-- When covered in honey, they can fall from higher heights and take no or reduced damage!
+- When covered in honey, they can fall from higher heights and take no or reduced damage! (In 1.20+, they are now fully immune to fall damage like Magma Cubes no matter their honey state)
 
 - WARNING: Keep away from Frogs! Frogs will eat this poor mob!
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Rootmin</b></summary><blockquote>
+
+<img src="" width="300" />
+
+- A hostile mob that disguises itself as a Grass Block with a flower on top that is often found in Floral Meadow biome or in certain structures.
+
+- It will come out of hiding to shoot a Dirt Pellet at any player or spiders nearby. If player has at least 1 bee armor or trinket/curios on, the Rootmin will not attack and instead, might walk up to the player while being curious! Now it is a passive mob to that player unless the player attack the mob.
+ 
+- Players can right-click this mob with another flower to swap the flower on its head or give it a name tag! Flowers that Rootmins naturally spawn with and what flower they can receive are controlled by these block tags:
+
+  - `the_bumblezone:rootmin/default_flowers`
+
+  - `the_bumblezone:rootmin/allowed_flower`
+
+  - `the_bumblezone:rootmin/forced_disallowed_flower`
+
+- Rootmins are fearful of Iron Golems, Blazes, Wither, and Warden to the point they will try to run away if too close!
+
+- Rootmin targeting can be controlled by these entity tags:
+
+  - `the_bumblezone:rootmin/forced_do_not_target`
+
+  - `the_bumblezone:rootmin/panic_avoid`
+
+  - `the_bumblezone:rootmin/targets`
+
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Variant Bee</b></summary><blockquote>
+
+<img src="" width="300" />
+
+- A mob that is exactly like the vanilla Bee in all of its behavior except for the fact that Variant bees have different skins!
+
+- Because this is a custom mob, the variant's types are exposed by a "variant" string tag in their nbt so pack makers can detect what variant a player interacts with.
+
+- You can add or remove variants to spawn by editing the variantBeeTypes config entry (Server config takes priority over client's). Be sure to add new bee textures to these files for the new bee variant you added to spawn with the textures it needs!
+
+ `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee.png`
+
+ `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_angry.png`
+
+ `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_angry_nectar.png`
+
+ `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_nectar.png`
 </blockquote></details>
 
 <details>
@@ -41,7 +90,7 @@
 
 - The more you feed and ride them, the more friendship they get which makes them move faster. When friendship is finally maxed out, Beehemoth becomes a Queen Beehemoth and can fly at maximum speed! However, friendship will decrease if Beehemoth takes damage from any source and if they lose all friendship, they will become unhappy and refuse to let you ride it until you can bring up the friendship again. :(
 
-- Reaching Queen status requires 1000 friendship points. Feeding Honey Bucket or Bee Bread gives 5 points. Honey named items gives 3 points. And any other bee feeding item gives 1 point. Riding Beehemoth and moving for a minute gives about 10 points over that time. Every point of damage Beehemoth takes also lowers friendship by that amount. If the player damages Beehemoth directly, friendship decreases three times the damage received.
+- Reaching Queen status requires 1000 friendship points. Feeding Honey Bucket or Bee Bread gives 5 points. Honey named items gives 3 points. And any other bee feeding item gives 1 point. Riding Beehemoth and moving for a minute gives about 10 points over that time. Every point of damage Beehemoth takes also lowers friendship by that amount. If the player damages Beehemoth directly, friendship decreases three times the damage received. (In 1.20+, you can set beehemothFriendlyFire config to false to prevent accidentally hurting your Beehemoth)
 
 - Feeding them Royal Jelly Bottle will give 250 friendship points and Royal Jelly Bucket is a full 1000 points! Both of these give a very strong and long living Beenergized effect to the Beehemoth with the bucket giving over an hour of time!
 
@@ -78,4 +127,36 @@
 - Note: the first time a Bee Queen is pushed out of Bumblezone to teleport out, it will be put at 0,0 center of the Overworld at top solid block. This is where all mobs that initially spawned in Bumblezone will teleport to when exiting Bumblezone. After that, they get the normal teleporting location mechanics. 
 
 - Immune to Sweet Berry Bush thorn damaging just like regular Bees.
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Sentry Watcher</b></summary><blockquote>
+
+<img src="" width="300" />
+
+- A large undamageable, unkillable magical statue made of Ancient Wax that are often guarding Sempiternal Sanctums. (And will self-destruct if taking out of their sanctums or killed)
+
+- If any non-bee mob crosses this statue's view, the statue will accelerate foward, smashing through any weak blocks in its path to obliterate the transgresser! The faster the statue is when it hit the mob, the greater the damage!
+
+- Wearing Bee Armor or Bee Curios/Trinkets will reduce some of the Sentry Watcher's damage as well.
+
+- Some tags to configure its behavior are:
+
+ `the_bumblezone:sentry_watcher/always_destroy` (block tag)
+
+ `the_bumblezone:sentry_watcher/forced_never_destroy` (block tag)
+
+ `the_bumblezone:sentry_watcher/activates_when_seen` (entity tag)
+
+ `the_bumblezone:sentry_watcher/forced_never_activates_when_seen` (entity tag)
+
+ `the_bumblezone:sentry_watcher/cannot_damage` (entity tag)
+
+- If a player crafts a Sentry Watcher Spawn Egg and spawns a Sentry Watcher, this statue will not self-destruct and will not charge at its owner and cannot destroy blocks. Owner can double right click the statue to turn it back into a Spawn Egg. Recipe to craft item is Ancient Wax blocks (**a**) and any lit Luminescent Wax Block (**l**) in this shape:<br />**&nbsp;a&nbsp;**<br />**ala**<br />**&nbsp;a&nbsp;**
+
+- If a Dispenser spawns a Sentry Watcher with a Sentry Watcher Spawn Egg, anyone can double right click to remove this statue even though this statue will charge at everyone. (Still cannot destroy blocks)
+
+- Spawn Egg cannot be used on a Mob Spawner for balance reasons.
+
+- Technical Note: This entity extends Entity. It is not a Living Entity nor Mob. And its Spawn Egg is not a true Spawn Egg either.
 </blockquote></details>
