@@ -6,7 +6,7 @@ _Note: Short summaries of **Protection of the Hive** and **Wrath of the Hive eff
 
 - 🛡️ Bees can be fed Sugar Water Bottles and various honey based foods (like Honey bottles) to heal them and have a chance of giving you **Protection of the Hive** effect. (You can feed Honeycomb Brood Blocks as well for a chance of getting Protection effect!) **This Protection effect will remove Wrath of the Hive effect if you have it.**
 
-  Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`. You can add or remove items that can be fed to bees by overriding the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tags.
+  Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`. You can add or remove items that can be fed to bees by overriding the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tags.
 
   - Feeding bees a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
 
@@ -44,9 +44,9 @@ _Note: Short summaries of **Protection of the Hive** and **Wrath of the Hive eff
 
 - 💢 Any arthropod mob without "bee" in the name, any pandas, and any bears will get a weak version of **Wrath of the Hive** and nearby Bees will attack them in The Bumblezone dimension. Many modded beetles, spiders, dragonflies, and bears will be affected. This can be changed by editing or overriding these entity tag files by datapack:
 
-  - [the_bumblezone:bee_aggression_in_dimension/always_angry_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/always_angry_at.json)
+  - [the_bumblezone:bee_aggression_in_dimension/always_angry_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/always_angry_at.json)
 
-  - [the_bumblezone:bee_aggression_in_dimension/forced_calm_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/forced_calm_at.json)
+  - [the_bumblezone:bee_aggression_in_dimension/forced_calm_at](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/bee_aggression_in_dimension/forced_calm_at.json)
 
 <br />
 
