@@ -3,7 +3,7 @@
 <details>
 <summary><b>Protection of the Hive</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222838541-5b3773d2-170c-479b-acd5-2c4c6d7fa3d3.png" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2317b25b-f87b-48c5-865e-dabc738896dd" width="400" />
 
 - Obtained when feeding bees or Honeycomb Brood Blocks with any item from [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
 
@@ -41,7 +41,7 @@
 <details>
 <summary><b>Wrath of the Hive</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222838480-cd4b4b37-37f9-4196-8067-724e052aa382.png" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b3179097-e681-468c-9c6a-527b79de69bf" width="400" />
 
 - This Wrath effect is obtained if you perform the following action without Protection of the Hive effect on (limited time effect) or have not yet consumed Essence of the Bees item (See Essence of the Bees item in Item section for more info about it):
 
