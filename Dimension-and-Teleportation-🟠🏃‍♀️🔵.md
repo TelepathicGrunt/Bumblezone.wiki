@@ -47,11 +47,11 @@
   
 [the_bumblezone:dimension_teleportation/item_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/item_special_dedicated_compat.json) - Item tag
  
-[the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant.json) - Enchantment tag
+[the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/dimension_teleportation/any_item_right_clicked_beehive_with_enchant.json) - Enchantment tag
 
  
-[the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching.json) - Enchantment tag
+[the_bumblezone:dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/dimension_teleportation/any_item_right_clicked_beehive_with_enchant_crouching.json) - Enchantment tag
 
  
-[the_bumblezone:dimension_teleportation/enchant_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/dimension_teleportation/enchant_special_dedicated_compat.json) - Enchantment tag
+[the_bumblezone:dimension_teleportation/enchant_special_dedicated_compat](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/dimension_teleportation/enchant_special_dedicated_compat.json) - Enchantment tag
 
