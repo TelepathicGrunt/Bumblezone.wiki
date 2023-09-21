@@ -37,7 +37,7 @@
 
 - Watch the larva inside grow through 4 stages over time! When at the 4th stage and this block gets ticked, it will spawn a Bee only if the hole in front isn't blocked off and there is less than 10 bees within 50 blocks of the block. After the bee is spawned, the block then resets back to having a stage 1 of the larva. Sometime, a Honey Slime will spawn too with the Bee!
 
-- The larva grows much faster in The Bumblezone dimension but will still grow outside of it. You can speed up the stages of growth for this block by feeding it Honey Bottles, Sugar Water Bottle, or Honey Buckets. Many modded honey foods will work. You can use a Dispenser with Honey Bottles or Sugar Water Bottles right next to the block to automate the growing and spawning of bees with this block! The items that can be fed to this block is controlled by [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
+- The larva grows much faster in The Bumblezone dimension but will still grow outside of it. You can speed up the stages of growth for this block by feeding it Honey Bottles, Sugar Water Bottle, or Honey Buckets. Many modded honey foods will work. You can use a Dispenser with Honey Bottles or Sugar Water Bottles right next to the block to automate the growing and spawning of bees with this block! The items that can be fed to this block is controlled by [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
 
 - Feeding this block gives a chance of getting Protection of the Hive effect! Not always but there is a chance! (In 1.20+, spawning a bee from the block will always give the protection effect)
 
@@ -69,7 +69,7 @@
 
   - If a pollinated bee touches this block, this block transforms into filled Honeycomb Brood Block with a larva and turns the bee to be unpollinated!
 
-  - If placed inside a Honey Cocoon block alongside a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles, the Honey Cocoon will slowly turn the Empty Honeycomb Brood Block into a Honeycomb Brood Block with a larva inside and consume the bee feeding item. This happens if the Honey Cocoon is not waterlogged and is randomly ticked. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
+  - If placed inside a Honey Cocoon block alongside a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles, the Honey Cocoon will slowly turn the Empty Honeycomb Brood Block into a Honeycomb Brood Block with a larva inside and consume the bee feeding item. This happens if the Honey Cocoon is not waterlogged and is randomly ticked. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
 
   - Giving this block to the Bee Queen will have her return a Honeycomb Brood Block with the larva inside!
 
@@ -94,7 +94,7 @@
 
 - When hovering over them in inventory, a tooltip appears saying what items are inside the Honey Cocoon item!
 
-- When randomly ticked and not waterlogged, this block can turn Empty Honeycomb Brood Blocks items into Honeycomb Brood Blocks with larvas inside. This process happens slowly over time if the Empty Honeycomb Brood Block is placed inside this cocoon with a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles as well which will get consumed. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
+- When randomly ticked and not waterlogged, this block can turn Empty Honeycomb Brood Blocks items into Honeycomb Brood Blocks with larvas inside. This process happens slowly over time if the Empty Honeycomb Brood Block is placed inside this cocoon with a [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tagged item like Honey Bottles as well which will get consumed. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
 
 - If waterlogged with water above, they will pop items out to above over time. Like the items are floating out of the block!
 
@@ -237,7 +237,7 @@
 <details>
 <summary><b>Carvable Wax</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222814892-7d396c6a-e055-4388-a130-7190c16ae717.png" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/ae14ac79-55ad-498c-8c88-7763604095c2" width="500" />
 
 - A neat wax block that spawns in Crystal Canyon biome that when you right click with a Sword or Shear, it will change its pattern! Very useful for décor!
 
@@ -251,7 +251,7 @@
 <details>
 <summary><b>(1.20+) Ancient Wax</b></summary><blockquote>
 
-<img src="" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/17e06ecb-2d51-4378-a2e5-70c58ffe6a6a" width="800" />
 
 - Old dense wax that has very high blast resistance and comes in 3 main patterns of Bricks, Diamond, and Compound Eyes.
 
@@ -265,7 +265,7 @@
 <details>
 <summary><b>(1.20+) Luminescent Wax</b></summary><blockquote>
 
-<img src="" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/9852e711-7d5c-445d-9036-a1249e8e6c0b" width="800" />
 
 - A special form of wax that is imbued with unknown magical powers! It has very high blast resistance and comes in 7 different colors of unlit, red, yellow, green, blue, purple, and white. It also has 3 different patterns of Channel, Corner, and Node forms. Lots of building options!
 
@@ -291,7 +291,7 @@
 
 - The curtain can be placed on the sides or underside of a block and when right clicked with a String in hand, the curtain will be extended. Breaking the extended parts will return String back to you while breaking the base block will return the curtain item.
 
-- The tags this curtain uses for controlling what mob it blocks is handled in the [the_bumblezone:string_curtains/blocks_pathfinding_for_non_bee_mob](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/string_curtains/blocks_pathfinding_for_non_bee_mob.json) entity type tag. You can also use the [the_bumblezone:string_curtains/force_allow_pathfinding](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/string_curtains/force_allow_pathfinding.json) to override that tag and base behavior to force allow bees to be able to move through this block.
+- The tags this curtain uses for controlling what mob it blocks is handled in the [the_bumblezone:string_curtains/blocks_pathfinding_for_non_bee_mob](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/string_curtains/blocks_pathfinding_for_non_bee_mob.json) entity type tag. You can also use the [the_bumblezone:string_curtains/force_allow_pathfinding](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/string_curtains/force_allow_pathfinding.json) to override that tag and base behavior to force allow bees to be able to move through this block.
 
 - (1.20+) String Curtains should block vibration detections if the curtain is between a sound source like a mob and a listener like a Sculk Sensor.
 </blockquote></details>
@@ -331,7 +331,7 @@
 
 - When the Potion Candle's power runs out, the candle will become unlit. Relighting the candle will restart its status effects it gives. See what kind of Potion Candles you can make based on different potion combinations!
 
-- You can disallow certain effects so Potion Candles cannot be created with that effect. To disallow an effect, override the [the_bumblezone:incense_candle/disallowed_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/incense_candle/disallowed_effects.json) mob_effect tag. And in that tag file, list the mob effects you don't want able to be put into Potion Candles. Example, `["minecraft:night_vision", "minecraft:fire_resistance"]`
+- You can disallow certain effects so Potion Candles cannot be created with that effect. To disallow an effect, override the [the_bumblezone:incense_candle/disallowed_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/incense_candle/disallowed_effects.json) mob_effect tag. And in that tag file, list the mob effects you don't want able to be put into Potion Candles. Example, `["minecraft:night_vision", "minecraft:fire_resistance"]`
 
 - FYI for pack makers on 1.19.2, the registry name of this item is still the old name of `the_bumblezone:incense_candle`.
 </blockquote></details>
@@ -341,7 +341,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222824542-a9276568-eb11-4c4f-a08e-f6bebf1aa1e2.png" height="350" />
 
-- An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag: [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/crystalline_flower/can_be_placed_on.json).
+- An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag: [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/crystalline_flower/can_be_placed_on.json).
 
 - Right click it to open up a GUI where you can grow the plant by giving it you XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes roughly 32 player xp levels to reach max tier.
 
@@ -357,7 +357,7 @@
 
 - Comparators will output Redstone power equal to the flower's tier/height as well. Can be utilized to make a machine for the Crystalline Flower!
 
-- You can blacklist items from consumption, blacklist what enchantments are available, or change what items can be enchanted by the following tags:<br /> [the_bumblezone:crystalline_flower/cannot_consume](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/cannot_consume.json) (item tag)<br /> [the_bumblezone:crystalline_flower/can_be_enchanted](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/can_be_enchanted.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_2_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_2_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_5_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_5_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_25_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_25_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_100_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_100_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_1000_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_1000_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_maxed_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_maxed_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/disallowed_enchantments](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/crystalline_flower/disallowed_enchantments.json) (enchantment tag)<br /> [the_bumblezone:crystalline_flower/forced_allowed_enchantments](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/crystalline_flower/forced_allowed_enchantments.json) (enchantment tag)
+- You can blacklist items from consumption, blacklist what enchantments are available, or change what items can be enchanted by the following tags:<br /> [the_bumblezone:crystalline_flower/cannot_consume](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/cannot_consume.json) (item tag)<br /> [the_bumblezone:crystalline_flower/can_be_enchanted](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/can_be_enchanted.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_2_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_2_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_5_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_5_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_25_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_25_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_100_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_100_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_1000_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_1000_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/xp_maxed_when_consumed](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/crystalline_flower/xp_maxed_when_consumed.json) (item tag)<br /> [the_bumblezone:crystalline_flower/disallowed_enchantments](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/crystalline_flower/disallowed_enchantments.json) (enchantment tag)<br /> [the_bumblezone:crystalline_flower/forced_allowed_enchantments](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/crystalline_flower/forced_allowed_enchantments.json) (enchantment tag)
 
   - Note: Search `$the_bumblezone:crystalline_flower/xp_2_when_consumed` or other above item tags in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all the items in that tag in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:crystalline_flower/xp_2_when_consumed`
 
@@ -383,7 +383,7 @@
 
 - Gives off pollen particles when any entity walks through it and slows down the entity based on how high the pile is.
 
-- Unpollinated bees will become pollinated when they touch the block which decrease the pile by 1 layer. (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated).
+- Unpollinated bees will become pollinated when they touch the block which decrease the pile by 1 layer. (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated).
 
 - Pandas in the block will sneeze significantly more often.
 
@@ -397,7 +397,7 @@
 <details>
 <summary><b>(1.20+) Suspicious Pile of Pollen</b></summary><blockquote>
 
-<img src="" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/784b4edb-12a7-4170-a55e-f4c502024a2c" width="400" />
 
 - A block of Pollen that doesn't quite seem right. Brush it to see what items are stuck inside!
 
@@ -409,7 +409,7 @@
 <details>
 <summary><b>(1.20+) Windy Air</b></summary><blockquote>
 
-<img src="" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/604881cc-ebd7-458e-8219-7d6711d8ee7c" width="700" />
 
 - A block of powerful wind! Will push small entities and items in the direction that the wind blows. Iron Golems, Shulker, Vex, Bee Queen, and Sentry Watcher are immune to this block's effects due to their size, weight, block attachment, or ghostly presence. Windy Air is often encountered in some of Bumblezone's structures.
 
@@ -425,7 +425,7 @@
 <details>
 <summary><b>(1.20+) Heavy Air</b></summary><blockquote>
 
-<img src="" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/66623400-ffdd-4d5a-81da-45e90090be66" width="700" />
 
 - Dense dusty air with a magical presence that pulls entities down to the ground. Entities inside will also lose Levitation, Slow Falling, and Jump Boost effects. Survival players with crative flight will lose the flight as well. Ghast, Blaze, Phantom, Allay, Vex, Bees, and Beehemoth are immune to this block's magical gravity properties.
 
@@ -491,13 +491,13 @@
 
 - Source blocks can be picked up and placed with a Bucket. Using Glass Bottles on this liquid will give you Sugar Water Bottle.
 
-- Will create Bubble Columns as well when Soul Sand or Magma Block is placed under! The Sugar Water Bubble Column and vanilla Water Bubble Column can be intermixed and work together. You can add more blocks that can create Sugar Water Bubble Columns by adding the blocks to one of the following tags:<br /> [the_bumblezone:sugar_water/downward_bubble_column_causing](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/downward_bubble_column_causing.json)<br />[the_bumblezone:sugar_water/upward_bubble_column_causing](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/upward_bubble_column_causing.json)
+- Will create Bubble Columns as well when Soul Sand or Magma Block is placed under! The Sugar Water Bubble Column and vanilla Water Bubble Column can be intermixed and work together. You can add more blocks that can create Sugar Water Bubble Columns by adding the blocks to one of the following tags:<br /> [the_bumblezone:sugar_water/downward_bubble_column_causing](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/downward_bubble_column_causing.json)<br />[the_bumblezone:sugar_water/upward_bubble_column_causing](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/upward_bubble_column_causing.json)
 
 - Uses the water tag so that anything that checks for the water tag will work with Sugar Water. For example; keeping Coral alive or hydrating Farmland blocks. See this page for more details on what the water tagged blocks can do: [https://minecraft.gamepedia.com/Tag#Fluids](https://minecraft.gamepedia.com/Tag#Fluids)
 
-- A number of blocks placed into this fluid will become waterlogged with vanilla Water. Some modded blocks are supported out of the box but if you find a modded block does not get waterlogged when placed into a source Sugar Water fluid block, try adding the modded block to this block tag: [the_bumblezone:sugar_water/waterloggable_blocks_when_placed_in_fluid](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/waterloggable_blocks_when_placed_in_fluid.json). 
+- A number of blocks placed into this fluid will become waterlogged with vanilla Water. Some modded blocks are supported out of the box but if you find a modded block does not get waterlogged when placed into a source Sugar Water fluid block, try adding the modded block to this block tag: [the_bumblezone:sugar_water/waterloggable_blocks_when_placed_in_fluid](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/waterloggable_blocks_when_placed_in_fluid.json). 
 
   - The reason this behavior is a tag is because I don't have a way to check if a modded block is being placed with a blockstate that should not be waterlogged. Such as placing a manually tagged lit megatorch block from a mod into Sugar Water might have the megatorch be both waterlogged and lit. Which is a problem lol. Add blocks that you find are safe for getting waterlogged with Sugar Water and let me know so I can try and add them to my tag as default values for other players! 
 
-- [the_bumblezone:sugar_water/forced_disallow_waterlogging_blocks_when_placed_in_fluid](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/forced_disallow_waterlogging_blocks_when_placed_in_fluid.json) block tag can be used to fine tune the allow tag above's behavior on what blocks gets waterlogged with vanilla Water when placed into Sugar Water Fluid.
+- [the_bumblezone:sugar_water/forced_disallow_waterlogging_blocks_when_placed_in_fluid](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/forced_disallow_waterlogging_blocks_when_placed_in_fluid.json) block tag can be used to fine tune the allow tag above's behavior on what blocks gets waterlogged with vanilla Water when placed into Sugar Water Fluid.
 </blockquote></details>
