@@ -55,7 +55,3 @@ _Note: Short summaries of **Protection of the Hive** and **Wrath of the Hive eff
 <br />
 
 - ✋ While holding a Bee Stinger item, right clicking a bee without a stinger will put a stinger onto the bee! (Should work with modded bees too)
-
-<br />
-
-- 🐝 If you are lucky, you may find vanilla bees wearing special pajamas! Special thanks to Shy for making some pajamas! https://www.curseforge.com/minecraft/texture-packs/shy-trans-bee
