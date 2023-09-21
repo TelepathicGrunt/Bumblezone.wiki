@@ -493,7 +493,7 @@
 
 - Add or remove effects to give to player by editing [`the_bumblezone:essence/radiance/sun_effects`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/essence/radiance/sun_effects.json) mob effects tag.
 
-- Add armor items to [`the_bumblezone:essence/radiance_cannot_repair`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/essence/radiance_cannot_repair.json) item tag if you have armor that should not be repaired for balance reasons.
+- Add armor items to [`the_bumblezone:essence/radiance/cannot_repair`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/essence/radiance/cannot_repair.json) item tag if you have armor that should not be repaired for balance reasons.
 </blockquote></details>
 
 <details>
