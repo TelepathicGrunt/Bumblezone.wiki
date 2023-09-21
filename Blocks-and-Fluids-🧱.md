@@ -17,6 +17,22 @@
 </blockquote></details>
 
 <details>
+<summary><b>Royal Jelly Fluid</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222826101-a4677f75-1862-4765-b007-12cc98e653f3.png" width="400" />
+
+- Flows slowly in a cool unique way downwards but does not renew itself like Water does.
+
+- Heal any hurt bee that flies into the fluid and give them a Beenergized and Regenerative effect.
+
+- Reacts with any neighboring non-honey/non-lava fluid to create Glistering Honey Crystal blocks!
+
+- Reacts with any neighboring lava fluid to create Sugar Infused Stone or Sugar Infused Cobblestone blocks
+
+- Source blocks can be picked up by bucket or turned into a non-source block by using a glass bottle on it. (Dispensers with bucket and glass bottles can pick it up too)
+</blockquote></details>
+
+<details>
 <summary><b>Royal Jelly Block</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222825245-8a646c26-526f-481e-b8e8-01ac61a50cad.png" width="400" />
