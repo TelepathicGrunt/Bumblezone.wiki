@@ -1,6 +1,32 @@
 # New blocks and fluids with lots of uses! 🧱
 
 <details>
+<summary><b>Honey Fluid</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222825768-5b533e34-0ff2-4d8f-80ac-12be77bad546.png" width="400" />
+
+- Flows slowly in a cool unique way downwards but does not renew itself like Water does.
+
+- Heals bees that touch source Honey Fluid while slowing all mobs in it.
+
+- Reacts with any neighboring non-honey/non-lava fluid to create Glistering Honey Crystal blocks!
+
+- Reacts with any neighboring lava fluid to create Sugar Infused Stone or Sugar Infused Cobblestone blocks
+
+- Source blocks can be picked up by bucket or turned into a non-source block by using a glass bottle on it. (Dispensers with bucket and glass bottles can pick it up too)
+</blockquote></details>
+
+<details>
+<summary><b>Royal Jelly Block</b></summary><blockquote>
+
+<img src="https://user-images.githubusercontent.com/40846040/222825245-8a646c26-526f-481e-b8e8-01ac61a50cad.png" width="400" />
+
+- A solidified storage form of Royal Jelly! Can be crafted from 4 Royal Jelly Bottles in a square. This block plus 4 Glass Bottles will craft 4 Royal Jelly Bottles again.
+
+- It behaves similar to vanilla's Honey Block except for the fact that it can only be "pulled" by pistons and not pushed! Give it some thought and see what kind of awesome moving Redstone builds you can do with this!
+</blockquote></details>
+
+<details>
 <summary><b>Filled Porous Honeycomb Block</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222809911-ecbd771f-9e9f-4f53-bda5-22975d3d6238.png" width="260" />
@@ -435,49 +461,39 @@
 </blockquote></details>
 
 <details>
-<summary><b>Royal Jelly Block</b></summary><blockquote>
+<summary><b>(1.20+) Infinity Barrier</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222825245-8a646c26-526f-481e-b8e8-01ac61a50cad.png" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/782ddfad-7878-4b14-b8d7-8f8c734b7aa6" width="500" />
 
-- A solidified storage form of Royal Jelly! Can be crafted from 4 Royal Jelly Bottles in a square. This block plus 4 Glass Bottles will craft 4 Royal Jelly Bottles again.
+- Magical glowing blocks of essence! These are found in the heart of Sempiternal Sanctums and their color will match the sanctum's color. 
 
-- It behaves similar to vanilla's Honey Block except for the fact that it can only be "pulled" by pistons and not pushed! Give it some thought and see what kind of awesome moving Redstone builds you can do with this!
+- After you had consumed Essence of the Bees in the past, touching these Essence Blocks will trigger an arena event! Each color has their own event. Come prepared as these events are difficult to beat but will give an endgame reward when you win!
+
+- By default, these events can be repeated after winning. Set repeatableEssenceEvents to false in config to disable being able to repeat the event after winning.
+
+- For the Blue Sanctum arena, you can modify the [`the_bumblezone:essence/calming_drowned_bonus_held_item`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/essence/calming_drowned_bonus_held_item.json) item tag to make the Drowned enemies spawn with more or less kinds of mini loot items in their hands!
+
+- The endgame items that can be obtained from each Essence Blocks are (See their entry in Item section for more info on them): 
+
+  - Essence of Raging (red)
+
+  - Essence of Radiance (yellow)
+
+  - Essence of Life (green) 
+
+  - Essence of Calming (blue)
+
+  - Essence of Knowing (purple) 
+
+  - Essence of Continuity (white) 
+
+- If you have shaders on, they will disable the normal Essence Block's looks. Instead, these alternative textures will be shown instead:
+
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/abd379d8-ca97-480a-9a0b-6b05f031ec91" width="500" />
 </blockquote></details>
 
 <details>
-<summary><b>Honey Fluid</b></summary><blockquote>
-
-<img src="https://user-images.githubusercontent.com/40846040/222825768-5b533e34-0ff2-4d8f-80ac-12be77bad546.png" width="400" />
-
-- Flows slowly in a cool unique way downwards but does not renew itself like Water does.
-
-- Heals bees that touch source Honey Fluid while slowing all mobs in it.
-
-- Reacts with any neighboring non-honey/non-lava fluid to create Glistering Honey Crystal blocks!
-
-- Reacts with any neighboring lava fluid to create Sugar Infused Stone or Sugar Infused Cobblestone blocks
-
-- Source blocks can be picked up by bucket or turned into a non-source block by using a glass bottle on it. (Dispensers with bucket and glass bottles can pick it up too)
-</blockquote></details>
-
-<details>
-<summary><b>Royal Jelly Fluid</b></summary><blockquote>
-
-<img src="https://user-images.githubusercontent.com/40846040/222826101-a4677f75-1862-4765-b007-12cc98e653f3.png" width="400" />
-
-- Flows slowly in a cool unique way downwards but does not renew itself like Water does.
-
-- Heal any hurt bee that flies into the fluid and give them a Beenergized and Regenerative effect.
-
-- Reacts with any neighboring non-honey/non-lava fluid to create Glistering Honey Crystal blocks!
-
-- Reacts with any neighboring lava fluid to create Sugar Infused Stone or Sugar Infused Cobblestone blocks
-
-- Source blocks can be picked up by bucket or turned into a non-source block by using a glass bottle on it. (Dispensers with bucket and glass bottles can pick it up too)
-</blockquote></details>
-
-<details>
-<summary><b>Infinity Barrier</b></summary><blockquote>
+<summary><b>(1.20+) Infinity Barrier</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/56c231a1-f53a-4c0c-a3ba-a0600f98c896" width="500" />
 
