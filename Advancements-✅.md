@@ -10,6 +10,6 @@
 
   - If you need to see your progress towards certain Queen Desire Advancements, run these commands in the chat (replace the x with whatever shows up in autocomplete): **/bumblezone_read_self_data queen_desire_xxxxxxxx**<br />&nbsp;For op players, you can use the **/bumblezone_read_data** commands to see the queen desire progress of other players if needed.
 
-- Note, it might be best to play with a mod like [Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements) to make the advancement screen bigger and easier to view!
+- Note, it might be best to play with a mod like [Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements) to make the advancement screen bigger and easier to view! (Note, image below is stitched together)
 
 ![image](https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/8986c770-3f2e-4774-8eee-667445dc2297)
