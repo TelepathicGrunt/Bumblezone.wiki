@@ -257,7 +257,7 @@
 
 - Combine the Flower Headwear with any dye to change its color like Leather Armor does! Can be washed in a Water Cauldron to remove the dye colors.
 
-- Wearing this item will make bees see you as a giant flower and they will follow you around! Rootmins will also not attack you when you wear this unless you attack a Rootmin first.
+- Wearing this item will make bees see you as a giant flower and they will follow you around! Rootmins will also not attack you when you wear this unless you attack a Rootmin first. The bee attracting works even when put on an armor stand!
 
 - While this item is on, Wrath of the Hive effect timer will decrease faster. The timer will decrease faster if wearing 4 or more bee-themed wearables (including this item).
 
