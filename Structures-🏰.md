@@ -13,7 +13,7 @@
 
 - Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json)
 
-- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
+- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): [`the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/structures/disallowed_flowers_in_cocoon_loot.json)
 </blockquote></details>
 
 <details>
@@ -28,7 +28,7 @@
 
 - Entering this structure while being near a Bee Queen will give you Mining fatigue unless you consumed an Essence of the Bees.
 
-- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
+- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): [`the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/structures/disallowed_flowers_in_cocoon_loot.json)
 </blockquote></details>
 
 <details>
@@ -63,6 +63,14 @@
   - Essence of Continuity (white) 
 
 - For the Blue Sanctum arena, you can modify the [`the_bumblezone:essence/calming_drowned_bonus_held_item`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/essence/calming_drowned_bonus_held_item.json) item tag to make the Drowned enemies spawn with more or less kinds of mini loot items in their hands!
+
+- Enemies that spawn in the Blue Sanctum arena can be controlled by these entity tags in this folder: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/calming_arena](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/calming_arena)
+
+- Enemies that spawn in the Red Sanctum arena can be controlled by these entity tags in this folder: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/raging_arena](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/raging_arena)
+
+- Enemies that spawn in the Yellow Sanctum arena can be controlled by these entity tags in this folder: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/life_arena](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/life_arena)
+
+- The Sanctums themselves has a ton of tags for customizing what flowers, logs and leaves show up in them per sanctum type. See this folder for all options: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sempiternal_sanctum](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sempiternal_sanctum)
 </blockquote></details>
 
 <details>
