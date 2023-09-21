@@ -11,7 +11,7 @@
 
 - Hidden in the Honey Cocoon block in Cell Maze structure is a special Honey Compass that can locate the closest Throne Pillar structure! This special compass will have the name "Honey Compass - Throne Pillar!" The Honey Cocoons usually have a very low chance of having this special compass except for the armor stand rooms which makes the cocoons have a fairly decent chance of having the compass. (In 1.20+, the center room of Cell maze always has a Throne Compass 100% of the time)
 
-- Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json)
+- Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/cell_maze_rare_spawner_type.json)
 
 - **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
@@ -19,7 +19,7 @@
 <details>
 <summary><b>Throne Pillar</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/228388805-6772691e-86c0-4d7a-9da1-23d549f387f4.png" width="525" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/d1f2dd1c-92dc-4e66-be3e-8d5f660a6102" width="525" />
 <img src="https://user-images.githubusercontent.com/40846040/222781603-f2f9c3b9-38b5-4b4e-ab6e-6f52709df49e.png" width="525" />
 
 - Throne Pillar structure spawns rarely throughout the dimension but can be located with a special Honey Compass you find in Cell maze structure. This special compass will have the name "Honey Compass - Throne Pillar!"
@@ -34,7 +34,7 @@
 <details>
 <summary><b>(1.20+) Sempiternal Sanctums</b></summary><blockquote>
 
-<img src="" width="525" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/f54f3c8d-a8ad-49ad-8ceb-097875cf7524" width="525" />
 
 - A massive endgame structure that comes in 6 colors of red, yellow, green, blue, purple, and white! It is best to only enter this structure after you beaten the Queen's Desire advancement line from the Bee Queen and had consumed the Essence of the Bees.
 
@@ -62,7 +62,7 @@
 
   - Essence of Continuity (white) 
 
-- For the Blue Sanctum arena, you can modify the `the_bumblezone:essence/calming_drowned_bonus_held_item` item tag to make the Drowned enemies spawn with more or less kinds of mini loot items in their hands!
+- For the Blue Sanctum arena, you can modify the [`the_bumblezone:essence/calming_drowned_bonus_held_item`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/essence/calming_drowned_bonus_held_item.json) item tag to make the Drowned enemies spawn with more or less kinds of mini loot items in their hands!
 </blockquote></details>
 
 <details>
@@ -74,9 +74,9 @@
 
 - The garden is made of several platforms filled with flowers and some birch trees. In the center of the large platforms is Crystalline Flower block. This structure has a large number of these Crystalline Flowers so leave some for friends to find and collect too!
 
-- You may also find modded flowers spawning in this garden too! Most of the modded flowers are from the `minecraft:small_flowers` and `minecraft:tall_flowers` block tags. Sometimes you may even find modded leaves and logs in this structure! The tags that controls what blocks to use for the structure are:<br />[the_bumblezone:hanging_garden/allowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_flowers.json)<br />[the_bumblezone:hanging_garden/allowed_tall_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_tall_flowers.json) <br />[the_bumblezone:hanging_garden/allowed_leaves](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_leaves.json)<br />[the_bumblezone:hanging_garden/allowed_logs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_logs.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_flowers.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_tall_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_tall_flowers.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_leaves](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_leaves.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_logs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_logs.json)
+- You may also find modded flowers spawning in this garden too! Most of the modded flowers are from the `minecraft:small_flowers` and `minecraft:tall_flowers` block tags. Sometimes you may even find modded leaves and logs in this structure! The tags that controls what blocks to use for the structure are:<br />[the_bumblezone:hanging_garden/allowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_flowers.json)<br />[the_bumblezone:hanging_garden/allowed_tall_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_tall_flowers.json) <br />[the_bumblezone:hanging_garden/allowed_leaves](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_leaves.json)<br />[the_bumblezone:hanging_garden/allowed_logs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/allowed_logs.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_flowers.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_tall_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_tall_flowers.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_leaves](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_leaves.json)<br />[the_bumblezone:hanging_garden/forced_disallowed_logs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/hanging_garden/forced_disallowed_logs.json)
 
-- Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug. This controlled by a entity tag called: [the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_garden/initial_spawn_entities.json) which you can use a datapack to add more mobs to!
+- Hanging Garden will also spawn some extra bug mobs from other mods! Such as butterflies, snails, fireflies, or other small cute bug. This controlled by a entity tag called: [the_bumblezone:hanging_gardens/initial_spawn_entities](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/hanging_garden/initial_spawn_entities.json) which you can use a datapack to add more mobs to!
 </blockquote></details>
 
 <details>
@@ -89,7 +89,7 @@
 
 - Only found along sealevel in open spaces. Some other structures might have a compass to this structure!
 
-- Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
+- Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/battle_cubes_rare_spawner_type.json)
 
 - (1.20+) Has hidden Endermites in it somewhere...
 </blockquote></details>
@@ -105,7 +105,7 @@
 
 - Has only 2 Crystalline Flowers on top floor.
 
-- Spawns mainly red flowers. You may also find modded red flowers spawning in this structure too! The tags that controls what red flowers to spawn for the structure are:<br />[the_bumblezone:honitel/allowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/honitel/allowed_flowers.json)<br />[the_bumblezone:honitel/forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/honitel/forced_disallowed_flowers.json)
+- Spawns mainly red flowers. You may also find modded red flowers spawning in this structure too! The tags that controls what red flowers to spawn for the structure are:<br />[the_bumblezone:honitel/allowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/honitel/allowed_flowers.json)<br />[the_bumblezone:honitel/forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/honitel/forced_disallowed_flowers.json)
 
 - **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
@@ -123,7 +123,7 @@
 <details>
 <summary><b>(1.20+) Subway</b></summary><blockquote>
 
-<img src="" width="525" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/e2652cf3-f8f2-4fa6-8f76-afd7947660fa" width="525" />
 
 - Even bees need a speedy route to work! Explore this massive tunnel made of concrete and glass for lots of loot and to get to places faster! 
 
@@ -133,7 +133,7 @@
 <details>
 <summary><b>(1.20+) Ancient Hoops</b></summary><blockquote>
 
-<img src="" width="525" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/5fa9d927-1bbb-434f-804e-25068cd2ab0e" width="525" />
 
 - Many old decaying pillars of wax with hoops at their ends that magically pulls air through! Their purpose has been lost to time...
 
@@ -143,7 +143,7 @@
 <details>
 <summary><b>(1.20+) Ancient Shrine</b></summary><blockquote>
 
-<img src="" width="525" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/9da1210e-fd04-4c28-a969-3782ec0dfba9" width="525" />
 
 - A large flower-shaped temple filled with pollen to the brims! 
 
@@ -153,7 +153,7 @@
 <details>
 <summary><b>(1.20+) Slime Ranch</b></summary><blockquote>
 
-<img src="" width="525" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/fb2dd569-524a-4bce-91ce-85f9e80c8ec3" width="525" />
 
 - A Shepherd Villager got trapped in the Bumblezone dimension and made a living here instead!
 
@@ -177,7 +177,7 @@
 
 - A common structure that spawns on the surface of Pollinated Fields and Pollinated Pillar biomes. It is a raised platform of small pollen-filled tunnels with flowing Sugar Water. Rarely it may have a Cave Spider spawner pieces. Otherwise, nothing too crazy and mainly just a small pretty decor structure.
 
-- Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json)
+- Some mob spawners in this structure might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/pollinated_stream_rare_spawner_type.json)
 </blockquote></details>
 
 <details>
@@ -264,6 +264,16 @@
 </blockquote></details>
 
 <details>
+<summary><b>(1.20+) Cherry Veteran Tree</b></summary><blockquote>
+
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/ef8667fe-f983-4cc6-a224-ca46035ae37f" width="525" />
+
+- A giant Cherry Tree that has survived centuries! Spawns only in Floral Meadow biomes.
+
+- Once in a while, this tree may have a large bee hive at its base.
+</blockquote></details>
+
+<details>
 <summary><b>Bee Dungeons</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222782613-58c7bfe3-0384-43d4-8df1-a9d8c8b9da8a.png" width="525" />
@@ -284,19 +294,18 @@
 
 - They are filled with Honey Crystal Blocks, unlit Candles, Empty Honeycomb Brood Blocks, Cobwebs, Spider Spawner, and Cave Spider Spawners. Also may have a Honey Cocoon block with items inside. These dungeons can make a great XP, Spider Eyes, and String farm!
 
-- Some mob spawners in this feature might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/spider_infested_bee_dungeon_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.19.4-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/spider_infested_bee_dungeon_rare_spawner_type.json)
+- Some mob spawners in this feature might be set to spawn certain other mobs from other mods if they are on! You can see what non-vanilla mob the spawners have a low chance of spawning here: [https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/spider_infested_bee_dungeon_rare_spawner_type.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/structure_spawner_mobs/spider_infested_bee_dungeon_rare_spawner_type.json)
 </blockquote></details>
 
 <details>
 <summary><b>(1.20+) Floaters</b></summary><blockquote>
 
-<img src="" width="525" />
-<img src="" width="525" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/5faf42d6-75b8-48be-bcca-c22e9a831226" width="525" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/08ec4fef-b54d-4648-b13a-9bbb7122462b" width="425" />
 
 - Not technically a structure (it is a feature like vanilla dungeons) but can rarely be found floating in mid-air throughout Bumblezone or crashed in the ground. However, they spawn crazy dense in Howling Constructs biome!
 
 - Intact floating discs comes in a varianty of colors for its Luminescent Wax blocks and might also have a Honey Cocoon in the center with a tiny bit of loot. Crashed ones never have any loot.
 
 - However magical these Floaters might seem, their history is even more mysterious...
-</blockquote></details>
 </blockquote></details>
