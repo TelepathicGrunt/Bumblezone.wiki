@@ -251,7 +251,7 @@
 <details>
 <summary><b>(1.20+) Ancient Wax</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/17e06ecb-2d51-4378-a2e5-70c58ffe6a6a" width="800" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/17e06ecb-2d51-4378-a2e5-70c58ffe6a6a" width="500" />
 
 - Old dense wax that has very high blast resistance and comes in 3 main patterns of Bricks, Diamond, and Compound Eyes.
 
@@ -265,7 +265,7 @@
 <details>
 <summary><b>(1.20+) Luminescent Wax</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/9852e711-7d5c-445d-9036-a1249e8e6c0b" width="800" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/9852e711-7d5c-445d-9036-a1249e8e6c0b" width="500" />
 
 - A special form of wax that is imbued with unknown magical powers! It has very high blast resistance and comes in 7 different colors of unlit, red, yellow, green, blue, purple, and white. It also has 3 different patterns of Channel, Corner, and Node forms. Lots of building options!
 
@@ -397,7 +397,7 @@
 <details>
 <summary><b>(1.20+) Suspicious Pile of Pollen</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/784b4edb-12a7-4170-a55e-f4c502024a2c" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/784b4edb-12a7-4170-a55e-f4c502024a2c" width="260" />
 
 - A block of Pollen that doesn't quite seem right. Brush it to see what items are stuck inside!
 
@@ -409,7 +409,7 @@
 <details>
 <summary><b>(1.20+) Windy Air</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/604881cc-ebd7-458e-8219-7d6711d8ee7c" width="700" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/604881cc-ebd7-458e-8219-7d6711d8ee7c" width="500" />
 
 - A block of powerful wind! Will push small entities and items in the direction that the wind blows. Iron Golems, Shulker, Vex, Bee Queen, and Sentry Watcher are immune to this block's effects due to their size, weight, block attachment, or ghostly presence. Windy Air is often encountered in some of Bumblezone's structures.
 
@@ -425,7 +425,7 @@
 <details>
 <summary><b>(1.20+) Heavy Air</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/66623400-ffdd-4d5a-81da-45e90090be66" width="700" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/66623400-ffdd-4d5a-81da-45e90090be66" width="500" />
 
 - Dense dusty air with a magical presence that pulls entities down to the ground. Entities inside will also lose Levitation, Slow Falling, and Jump Boost effects. Survival players with crative flight will lose the flight as well. Ghast, Blaze, Phantom, Allay, Vex, Bees, and Beehemoth are immune to this block's magical gravity properties.
 
