@@ -477,27 +477,13 @@
 </blockquote></details>
 
 <details>
-<summary><b>Sugar Water</b></summary><blockquote>
+<summary><b>Infinity Barrier</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222826233-039d1ac4-205a-4804-b77c-b06041dfb0d7.png" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/56c231a1-f53a-4c0c-a3ba-a0600f98c896" width="500" />
 
-- Looks like a lighter/cloudier version of regular water and spawns at sea level for The Bumblezone dimension..
+- A block made of hardened unknown magic that traps players in the Essence Block's arenas! Cannot be destroyed and if player manages to break it, it will set itself back and significantly damage the player as punishment.
 
-- Entities swim slower in this liquid and the liquid will slowly heal any Bee touching it when the bee isn't taking any damage at the time.
+- Blocks cannot be right-click placed on Infinity Barrier so building areas in arenas are limited.
 
-- Sugar Cane placed on any block adjacent to Sugar Water will grow much faster and taller! The growing speed effect can be stacked up to 4 times to get 5 times the normal Sugar Cane growing speed (surround the block the Sugar Cane is on with 4 Sugar Water fluid).
-
-- When the flowing form of this liquid touches Lava, Sugar Infused Cobblestone will be made. If Lava touches the source block of Sugar Water, Sugar Infused Stone will be made instead.
-
-- Source blocks can be picked up and placed with a Bucket. Using Glass Bottles on this liquid will give you Sugar Water Bottle.
-
-- Will create Bubble Columns as well when Soul Sand or Magma Block is placed under! The Sugar Water Bubble Column and vanilla Water Bubble Column can be intermixed and work together. You can add more blocks that can create Sugar Water Bubble Columns by adding the blocks to one of the following tags:<br /> [the_bumblezone:sugar_water/downward_bubble_column_causing](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/downward_bubble_column_causing.json)<br />[the_bumblezone:sugar_water/upward_bubble_column_causing](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/upward_bubble_column_causing.json)
-
-- Uses the water tag so that anything that checks for the water tag will work with Sugar Water. For example; keeping Coral alive or hydrating Farmland blocks. See this page for more details on what the water tagged blocks can do: [https://minecraft.gamepedia.com/Tag#Fluids](https://minecraft.gamepedia.com/Tag#Fluids)
-
-- A number of blocks placed into this fluid will become waterlogged with vanilla Water. Some modded blocks are supported out of the box but if you find a modded block does not get waterlogged when placed into a source Sugar Water fluid block, try adding the modded block to this block tag: [the_bumblezone:sugar_water/waterloggable_blocks_when_placed_in_fluid](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/waterloggable_blocks_when_placed_in_fluid.json). 
-
-  - The reason this behavior is a tag is because I don't have a way to check if a modded block is being placed with a blockstate that should not be waterlogged. Such as placing a manually tagged lit megatorch block from a mod into Sugar Water might have the megatorch be both waterlogged and lit. Which is a problem lol. Add blocks that you find are safe for getting waterlogged with Sugar Water and let me know so I can try and add them to my tag as default values for other players! 
-
-- [the_bumblezone:sugar_water/forced_disallow_waterlogging_blocks_when_placed_in_fluid](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sugar_water/forced_disallow_waterlogging_blocks_when_placed_in_fluid.json) block tag can be used to fine tune the allow tag above's behavior on what blocks gets waterlogged with vanilla Water when placed into Sugar Water Fluid.
+- Comes in a variety of colors. Map makers can set the `primaryColor` and `secondaryColor` fields with commands to change the barrier's colors.
 </blockquote></details>
