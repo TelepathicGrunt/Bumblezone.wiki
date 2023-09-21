@@ -389,8 +389,7 @@
 <details>
 <summary><b>(1.20+) Buzzing Briefcase</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/c791bb1b-3e02-46d4-bf9d-aa293a156940" width="350" />
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/7579ee84-49d7-4a87-b63e-e3b8ded01730" width="600" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/c791bb1b-3e02-46d4-bf9d-aa293a156940" width="200" />
 
 - A briefcase to hold all of your BEES!!! 
 
@@ -401,6 +400,8 @@
 - Shift right click to open the briefcase UI where you can heal bees, put stingers back on, pollinate them, or grow babies up to be an adult. 
 
 - You can release the bees from the briefcase by UI or by left clicking on a block. Left clicking on an entity releases the bees and have them attack the entity you left clicked. Do shift left click to release all the bees at once!
+
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/7579ee84-49d7-4a87-b63e-e3b8ded01730" width="600" />
 </blockquote></details>
 
 <details>
@@ -416,7 +417,7 @@
 <details>
 <summary><b>(1.20+) Sentry Watcher Spawn Egg</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/8d18f60e-d934-47c2-9af8-29b5c0ed4d20" width="350" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/8d18f60e-d934-47c2-9af8-29b5c0ed4d20" width="200" />
 
 - A survival craftable Spawn Egg that can spawn a player-owned Sentry Watcher! (See Sentry Watcher entry in Entity section for more info on the mob itself)
 
@@ -456,14 +457,16 @@
 
 - If you forget if you have this essence active, do this command in the chat: **\bumblezone_read_self_data is_bee_essenced**<br />&nbsp;For op players, you can use the **\bumblezone_read_data** and **\bumblezone_modify_data** commands to see or change the essence data of other players.
 
-- (1.20+, this item should not burn in lava/fire just like Netherite Armor)
+- In 1.20+, this item should not burn in lava/fire just like Netherite Armor
+
+- In 1.20+, consuming this item will allow you to trigger the endgame events in Sempiternal Sanctums by touching the Essence Block in that structure!
 
 </blockquote></details>
 
 <details>
 <summary><b>(1.20+) Essence of Raging</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/c479c6a1-c06e-42c4-ab5f-845435bb9652" width="350" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/c479c6a1-c06e-42c4-ab5f-845435bb9652" width="200" />
 
 - An endgame item only obtainable by defeating the red Sempiternal Sanctum's event!
 
@@ -480,7 +483,7 @@
 <details>
 <summary><b>(1.20+) Essence of Radiance</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/64cdf2e8-ab13-4b97-8b4e-957f4e23dcef" width="350" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/64cdf2e8-ab13-4b97-8b4e-957f4e23dcef" width="200" />
 
 - An endgame item only obtainable by defeating the yellow Sempiternal Sanctum's event!
 
@@ -496,7 +499,7 @@
 <details>
 <summary><b>(1.20+) Essence of Life</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/64e2a449-254f-4029-8f37-35e2bc9bd8fa" width="350" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/64e2a449-254f-4029-8f37-35e2bc9bd8fa" width="200" />
 
 - An endgame item only obtainable by defeating the green Sempiternal Sanctum's event!
 
@@ -516,7 +519,7 @@
 <details>
 <summary><b>(1.20+) Essence of Calming</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/90c7c1e2-7c6e-413f-9c0f-85a46b2b8c22" width="350" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/90c7c1e2-7c6e-413f-9c0f-85a46b2b8c22" width="200" />
 
 - An endgame item only obtainable by defeating the blue Sempiternal Sanctum's event!
 
@@ -532,7 +535,7 @@
 <details>
 <summary><b>(1.20+) Essence of Knowing</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b442854a-8e1f-474e-a34e-560d8726a22c" width="350" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b442854a-8e1f-474e-a34e-560d8726a22c" width="200" />
 
 - An endgame item only obtainable by defeating the purple Sempiternal Sanctum's event!
 
@@ -571,7 +574,7 @@ The block tags you can edit are these. Disable highlight tag overrides all tags 
 <details>
 <summary><b>(1.20+) Essence of Continuity</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2fae4c59-26a6-4834-9cff-cf00f44e4c88" width="350" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2fae4c59-26a6-4834-9cff-cf00f44e4c88" width="200" />
 
 - An endgame item only obtainable by defeating the white Sempiternal Sanctum's event!
 
