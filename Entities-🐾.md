@@ -56,7 +56,7 @@
 <details>
 <summary><b>(1.20+) Variant Bee</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/a7da7fa6-75cf-46b5-96a1-1cc19160f6c7" width="800" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2fd42d4e-8ce2-4d57-9523-34324c1a6d62" width="600" />
 
 - A mob that is exactly like the vanilla Bee in all of its behavior except for the fact that Variant bees have different skins! There are 11 skins currently.
 
