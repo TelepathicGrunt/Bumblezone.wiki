@@ -56,9 +56,9 @@
 <details>
 <summary><b>(1.20+) Variant Bee</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2fd42d4e-8ce2-4d57-9523-34324c1a6d62" width="600" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/920121c9-47ec-4f10-a0ba-68035f41bfc2" width="800" />
 
-- A mob that is exactly like the vanilla Bee in all of its behavior except for the fact that Variant bees have different skins! There are 11 skins currently.
+- A mob that is exactly like the vanilla Bee in all of its behavior except for the fact that Variant bees have different skins! There are 15 skins currently.
 
 - Because this is a custom mob, the variant's types are exposed by a "variant" string tag in their nbt so pack makers can detect what variant a player interacts with.
 
