@@ -33,7 +33,7 @@
 
 ## **🐝 WHAT DOES THIS MOD ADD IN 1.20.1? 🐝**
 
-![An image that organizes and shows off all of the items and blocks that The Bumblezone has added](https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/73ede15a-73f3-4ad2-b508-8f1abb8931e1)
+![An image that organizes and shows off all of the items and blocks that The Bumblezone has added](https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/5919c56f-46e3-4dbb-92c2-f15f819e2b3b)
 
 <u><b>Lastest version info. Click the links below to see the page categories or check out the sidebar as well!</b></u>
 
@@ -72,7 +72,6 @@ The ID for the dimension is **the_bumblezone:the_bumblezone** if you need it. An
 
 
 ***
-
 
 **Discord Link to #telepathicgrunt-mods channel for my mods!**
 
