@@ -325,6 +325,8 @@
 
 - It resists slowness from many Bumblezone blocks that cause slowness and can collect pollen when running through flowers or Pile of Pollens! (1.20+, walking now also can collect pollen. Not just running)
 
+- Can be used to turn Pile of Pollen blocks into Pollen Puff with 100% efficiency (no Pollen Puff lost unlike mining the block)
+
 - Slowness status effect duration will be slightly decreased.
 
 - Crouch to spawn a Pollen Puff when the leggings is full of pollen.
