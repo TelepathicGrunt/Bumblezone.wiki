@@ -469,7 +469,9 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/66623400-ffdd-4d5a-81da-45e90090be66" width="500" />
 
-- Dense dusty air with a magical presence that pulls entities down to the ground. Entities inside will also lose Levitation, Slow Falling, and Jump Boost effects. Survival players with crative flight will lose the flight as well. Ghast, Blaze, Phantom, Allay, Vex, Bees, and Beehemoth are immune to this block's magical gravity properties.
+- Dense dusty air with a magical presence that pulls entities down to the ground. Entities inside will also lose Levitation, Slow Falling, and Jump Boost effects. Survival players with creative flight will lose the flight as well. Ghast, Blaze, Phantom, Allay, Vex, Bees, and Beehemoth are immune to this block's magical gravity properties.
+
+- Some tech mod's armor that grants flight abilities will get put on a cooldown to suppress flying.
 
 - Cannot be obtained in item form in survival but Creative players can get item from Creative Menu for building.
 
