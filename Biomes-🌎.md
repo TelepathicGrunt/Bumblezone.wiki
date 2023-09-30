@@ -61,7 +61,7 @@
 
 - A rare biome blob spawn in the dimension.
 
-- Full of all kinds of vanilla flowers, tall Cherry trees, and has many old Veteran Cherry Tree structures.
+- Full of all kinds of vanilla flowers, tall Cherry Trees, and has many old Veteran Cherry Tree structures.
 
 - Rootmins spawns naturally in this biome. Rates of Beehemoth and Variant Bees are increased as well.
 
