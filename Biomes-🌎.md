@@ -18,7 +18,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/8550fdcd-50e9-4903-a4e4-d721677e8ca4" width="600" />
 
-- Forms canals between Hove Wall biomes to help create the main shape of the Bumblezone dimension! These form along the X-axis so traveling along that axis is easy in the dimension but traveling along the Z-axis is tricky. Use this terrain shape to your advantage!
+- Forms canals between Hive Wall biomes to help create the main shape of the Bumblezone dimension! These form along the X-axis so traveling along that axis is easy in the dimension but traveling along the Z-axis is tricky. Use this terrain shape to your advantage!
 
 - Allows for easy boat traveling in the dimension and a nice clear space to fly through.
 
