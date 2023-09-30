@@ -43,6 +43,8 @@
 
 - **[Dimension and Teleportation](https://github.com/TelepathicGrunt/Bumblezone/wiki/Dimension-and-Teleportation-%F0%9F%9F%A0%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F%F0%9F%94%B5)**
 
+- **[Biomes](https://github.com/TelepathicGrunt/Bumblezone/wiki/Biomes-%F0%9F%8C%8E)**
+
 - **[Structures](https://github.com/TelepathicGrunt/Bumblezone/wiki/Structures-%F0%9F%8F%B0)**
 
 - **[Blocks and Fluids](https://github.com/TelepathicGrunt/Bumblezone/wiki/Blocks-and-Fluids-%F0%9F%A7%B1)**
