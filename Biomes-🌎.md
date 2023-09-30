@@ -55,7 +55,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Floral Meadow (1.20.1+)</b></summary><blockquote>
+<summary><b>Floral Meadow (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/f87b611b-3d5e-49fd-b755-ccfc879913cf" width="600" />
 
@@ -69,7 +69,7 @@
 
 
 <details>
-<summary><b>Howling Constructs (1.20.1+)</b></summary><blockquote>
+<summary><b>Howling Constructs (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b1cc69b7-da4e-43ae-96bb-c129de42e093" width="600" />
 
