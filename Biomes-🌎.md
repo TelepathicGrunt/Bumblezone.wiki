@@ -48,7 +48,7 @@
 
 - Hyper dense in Glistering Honey Crystal blocks that forms giant spikes! A significant resource of Honey Crystal Shards. In addition, Honey Crystal Block and Sticky Honey Residue spawns much more frequently.
 
-- The floor of this biome is made of Carvable Wax as well for a good source of this block.
+- The floor of this biome is made of Carvable Wax making this biome a good source to get lots of Carvable Wax.
 
 - Spawn rate of Honey Slime is increased as well.
 
