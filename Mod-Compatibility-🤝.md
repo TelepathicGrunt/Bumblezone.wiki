@@ -2,7 +2,7 @@
 
 
 <details>
-<summary><b>1.20.1 MC (Forge, Fabric, Quilt)</b></summary><blockquote>
+<summary><b>1.20.1 MC (Neoforge, Forge, Fabric, Quilt)</b></summary><blockquote>
 <details>
 <summary><b>🟠🏃‍♀️🔵 Dimension teleportation compatibility with other mods:</b></summary><blockquote>
 <details>
