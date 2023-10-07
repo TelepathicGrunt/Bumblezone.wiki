@@ -461,7 +461,7 @@
 
 - In 1.20+, this item should not burn in lava/fire just like Netherite Armor
 
-- In 1.20+, consuming this item will allow you to trigger the endgame events in Sempiternal Sanctums by touching the Essence Block in that structure!
+- In 1.20+, consuming this item will allow you to trigger the endgame events in Sempiternal Sanctums by touching the Essence Block in that structure! Once you are essenced, compasses to Sempiternal Sanctums will begin to spawn in unopened Honey Cocoons in Bumblezone dimension!
 
 </blockquote></details>
 
