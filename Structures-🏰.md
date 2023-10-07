@@ -36,7 +36,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/f54f3c8d-a8ad-49ad-8ceb-097875cf7524" width="525" />
 
-- A massive endgame structure that comes in 6 colors of red, yellow, green, blue, purple, and white! It is best to only enter this structure after you beaten the Queen's Desire advancement line from the Bee Queen and had consumed the Essence of the Bees.
+- A massive endgame structure that comes in 6 colors of red, yellow, green, blue, purple, and white! It is best to only enter this structure after you beaten the Queen's Desire advancement line from the Bee Queen and had consumed the Essence of the Bees. (Once you consume Essence of the Bees, compasses to Sempiternal Sanctums will begin to spawn in unopened Honey Cocoons in this dimension!)
 
 - Players who enter this structure too early will get an incredibly strong Mining Fatigue and will receive greater damage from Sentry Watchers in the structure. These players will also be unabled to trigger the endgame events at heart of structure.
 
