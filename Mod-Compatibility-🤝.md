@@ -14,6 +14,8 @@
 
 - [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism)'s Meka Tool with Teleporting Module will teleport players to Bumblezone if used on Beehive/Bee Nest block.
 
+- [Enderman Overhaul](https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul)'s Icy, Warped, and Crimson Pearls can teleport player to Bumblezone when hitting Beehives/Bee Nests.
+
 - [Origins (Forge)](https://www.curseforge.com/minecraft/mc-mods/origins-forge)'s Enderian ability to throw Ender Pearls at Beehive/Bee Nest block or tagged entity
 
 - [Travel Anchors](https://www.curseforge.com/minecraft/mc-mods/travel-anchors)'s Travel Staff when crouched right clicked on Beehive/Bee Nest. Same with their Teleportation enchantment on any tool. Also requires crouch right click.
@@ -33,6 +35,8 @@
 
 <details>
 <summary><b>Fabric/Quilt mods:</b></summary><blockquote>
+
+- [Enderman Overhaul](https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul)'s Icy, Warped, and Crimson Pearls can teleport player to Bumblezone when hitting Beehives/Bee Nests.
 
 - [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)'s Enderian ability to throw Ender Pearls at Beehive/Bee Nest block or tagged entity
 
@@ -206,6 +210,20 @@
 
   - Skeleton Druid mob → Moss Carpet
 
+- **Enderman Overhaul** - [https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul](https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul)
+
+  - Mushroom Fields Enderman → Red Mushroom
+
+  - Swamp Enderman → Red and Brown Mushroom
+
+  - Crimson Forest Enderman → Crimson Fungus
+
+  - Warped Forest Enderman → Warped Fungus
+
+  - Dark Oak Enderman → Dark Oak Sapling
+
+  - Flower Fields Enderman → Poppy, Oxeye Daisy, and Sunflowers
+
 - **Alchemist's Garden [Forge]** - [https://www.curseforge.com/minecraft/mc-mods/alchemists-garden](https://www.curseforge.com/minecraft/mc-mods/alchemists-garden)
 
   - Red Shroom mob → Red Mushroom
@@ -291,6 +309,20 @@
   - Minoshroom mob → Red Mushroom
 
   - Skeleton Druid mob → Moss Carpet
+
+- **Enderman Overhaul** - [https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul](https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul)
+
+  - Mushroom Fields Enderman → Red Mushroom
+
+  - Swamp Enderman → Red and Brown Mushroom
+
+  - Crimson Forest Enderman → Crimson Fungus
+
+  - Warped Forest Enderman → Warped Fungus
+
+  - Dark Oak Enderman → Dark Oak Sapling
+
+  - Flower Fields Enderman → Poppy, Oxeye Daisy, and Sunflowers
 
 - **Biome Makeover** - [https://www.curseforge.com/minecraft/mc-mods/biome-makeover](https://www.curseforge.com/minecraft/mc-mods/biome-makeover)
 
