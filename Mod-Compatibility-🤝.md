@@ -429,6 +429,8 @@
 
   - [Jonn's Trophies](https://www.curseforge.com/minecraft/mc-mods/jonns-trophies)'s Bee, Beehemoth, Bee Queen, or other Bee-based mob trophies on your head.
 
+  - [Dungeons Content](https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content)'s Bee Nest and Beehive armor set.
+
 </blockquote></details>
 <details>
 <summary><b>Fabric/Quilt mods:</b></summary><blockquote>
