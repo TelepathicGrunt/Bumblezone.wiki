@@ -477,6 +477,12 @@
 </blockquote></details>
 
 <details>
+<summary><b>Cobblemon - <a href="https://www.curseforge.com/minecraft/mc-mods/cobblemon">https://www.curseforge.com/minecraft/mc-mods/cobblemon</a></b></summary><blockquote>
+
+- Lots of Cobblemon's Pokemon will spawn throughout Bumblezone!
+</blockquote></details>
+
+<details>
 <summary><b>Beekeeper - <a href="https://www.curseforge.com/minecraft/mc-mods/beekeeper">https://www.curseforge.com/minecraft/mc-mods/beekeeper</a></b></summary><blockquote>
 
 - Bumblezone items will now appear in Beekeeper's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
@@ -709,6 +715,12 @@
 <summary><b>Friends and Foes - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt</a></b></summary><blockquote>
 
 - Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
+</blockquote></details>
+
+<details>
+<summary><b>Cobblemon - <a href="https://www.curseforge.com/minecraft/mc-mods/cobblemon">https://www.curseforge.com/minecraft/mc-mods/cobblemon</a></b></summary><blockquote>
+
+- Lots of Cobblemon's Pokemon will spawn throughout Bumblezone!
 </blockquote></details>
 
 <details>
