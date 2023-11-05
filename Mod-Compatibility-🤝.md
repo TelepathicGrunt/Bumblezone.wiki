@@ -112,6 +112,10 @@
 
   - Glare mob → Moss Carpet
 
+- **Tropicraft** - [**https://www.curseforge.com/minecraft/mc-mods/tropicraft**](https://www.curseforge.com/minecraft/mc-mods/tropicraft)
+
+  - Cowktail mob → Spawn Iris flower nearby
+
 - **Earth Mobs** - [https://www.curseforge.com/minecraft/mc-mods/earth-mobs](https://www.curseforge.com/minecraft/mc-mods/earth-mobs)
 
   - Moolip mob → Pink Tulip flower
@@ -482,6 +486,16 @@
 <summary><b>Cobblemon - <a href="https://www.curseforge.com/minecraft/mc-mods/cobblemon">https://www.curseforge.com/minecraft/mc-mods/cobblemon</a></b></summary><blockquote>
 
 - Lots of Cobblemon's Pokemon will spawn throughout Bumblezone!
+</blockquote></details>
+
+<details>
+<summary><b>Tropicraft - <a href="https://www.curseforge.com/minecraft/mc-mods/tropicraft">https://www.curseforge.com/minecraft/mc-mods/tropicraft</a></b></summary><blockquote>
+
+- Tropibee will spawn randomly throughout Bumblezone and from Honeycomb Brood Blocks! Has config option for controlling rates or disabling this.
+
+- Tropi Spider spawners can be found in some placing in the dimension.
+
+- Cowktail will spawn Iris nearby if hit with Pollen Puff.
 </blockquote></details>
 
 <details>
@@ -916,6 +930,10 @@
 
   - Moobloom mob → Spawn a vanilla flower nearby based on the Moobloom type! (Adult Moobloom only)
 
+- **Tropicraft** - [**https://www.curseforge.com/minecraft/mc-mods/tropicraft**](https://www.curseforge.com/minecraft/mc-mods/tropicraft)
+
+  - Cowktail mob → Spawn Iris flower nearby
+
 - **Friends and Foes** - [**https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge**](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge)
 
   - Moobloom mob → Spawn a flower nearby based on the Moobloom type! (Adult Moobloom only)
@@ -1348,6 +1366,16 @@
 <summary><b>Friends and Foes - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></b></summary><blockquote>
 
 - Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
+</blockquote></details>
+
+<details>
+<summary><b>Tropicraft - <a href="https://www.curseforge.com/minecraft/mc-mods/tropicraft">https://www.curseforge.com/minecraft/mc-mods/tropicraft</a></b></summary><blockquote>
+
+- Tropibee will spawn randomly throughout Bumblezone and from Honeycomb Brood Blocks! Has config option for controlling rates or disabling this.
+
+- Tropi Spider spawners can be found in some placing in the dimension.
+
+- Cowktail will spawn Iris nearby if hit with Pollen Puff.
 </blockquote></details>
 
 <details>
