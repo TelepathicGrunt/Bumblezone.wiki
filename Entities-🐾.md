@@ -31,7 +31,7 @@
 
 - A hostile mob that disguises itself as a Grass Block with a flower on top that is often found in Floral Meadow biome or in certain structures.
 
-- It will come out of hiding to shoot a Dirt Pellet at any player or spiders nearby. If player has at least 1 bee armor or trinket/curios on, the Rootmin will not attack and instead, might walk up to the player while being curious! Now it is a passive mob to that player unless the player attack the mob.
+- If a player or spider is nearby, the Rootmin will come out of hiding and shoot Dirt Pellets at the play or spider. If the player has at least 1 bee armor equipped or 1 bee-themed trinket/curios equipped, the Rootmin will not attack and instead, might curiously walk up to the player inspect them! The Rootmin is bassically a passive mob to player wearing bee stuff unless the player attacks the mob.
  
 - Players can right-click this mob with another flower to swap the flower on its head or give it a name tag! Flowers that Rootmins naturally spawn with and what flower they can receive are controlled by these block tags:
 
@@ -41,9 +41,9 @@
 
   - [`the_bumblezone:rootmin/forced_disallowed_flower`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/forced_disallowed_flower.json)
 
-- Rootmins are fearful of Iron Golems, Blazes, Wither, and Warden to the point they will try to run away if too close!
+- Rootmins are fearful of Iron Golems, Blazes, Wither, and Warden to the point they will try to run away if too close to those mobs!
 
-- Rootmin targeting can be controlled by these entity tags:
+- What mobs the Rootmin can shoot at can be controlled by these entity tags:
 
   - [`the_bumblezone:rootmin/forced_do_not_target`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/rootmin/forced_do_not_target.json)
 
