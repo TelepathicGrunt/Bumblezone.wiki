@@ -479,7 +479,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Infinity Barrier</b></summary><blockquote>
+<summary><b>(1.20+) Essence Blocks</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/782ddfad-7878-4b14-b8d7-8f8c734b7aa6" width="500" />
 
