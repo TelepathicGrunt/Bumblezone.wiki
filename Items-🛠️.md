@@ -395,11 +395,11 @@
 
 - A briefcase to hold all of your BEES!!!
 
-- Right click (or hold right click) on any bee to stuff it into the briefcase. It can hold up to 14 bees of any kind. Works on many modded bees as well! (such as Resourceful Bees or Productive Bees) Bee Queen and Beehemoth are too large to fit into the briefcase.
+- Right click (or hold right click) on any bee to capture it into the briefcase. It can hold up to 14 bees of any kind. Works on many modded bees as wellsuch as Resourceful Bees or Productive Bees! Bee Queen and Beehemoth are too large to fit into the briefcase.
 
 - Shift + right click to open the briefcase UI where you can then use items from your inventory to heal bees, put stingers back on, pollinate them, or grow babies up to be an adult. 
 
-- You can release the bees from the briefcase by UI or by left clicking on a block. Left clicking on an entity also releases the bees and have them attack the entity you left clicked on. Do shift left click to release all the bees at once!
+- You can release the bees from the briefcase with the UI screen or by doing left click on any block. If you left click on an entity, one bee will be released and will attack the entity you left clicked on. Doing shift + left click will release all the bees at once!
 
 - This is a rare drop from certain structure's loot. Also, a rare drop from tier 4 Bee Queen trades (Giving items like Honey Block/Honey Buckets will work as their are tier 4 trade items)
 
