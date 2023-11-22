@@ -315,8 +315,8 @@
 - They are small decorative roots with a Cherry Tree, flowers, and some Honey Cocoon with a tiny bit of loot! There are also 3 hidden Rootmins in here too...
 
 - The flowers that spawn in this dungeon are controlled by these two block tags:
- [https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/tree_dungeon/allowed_flowers.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/tree_dungeon/allowed_flowers.json)
- [https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/tree_dungeon/forced_disallowed_flowers.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/tree_dungeon/forced_disallowed_flowers.json)
+  - [https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/tree_dungeon/allowed_flowers.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/tree_dungeon/allowed_flowers.json)
+  - [https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/tree_dungeon/forced_disallowed_flowers.json](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/tree_dungeon/forced_disallowed_flowers.json)
 
 - **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
@@ -336,8 +336,8 @@
 
 <details>
 <summary><b>(1.20+) Gear Columns</b></summary><blockquote>
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/d0e49882-f57a-4cd7-9560-fbec4d8298dd" width="525" />
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b4ddfc0c-953e-42e1-8c91-238806659fb2" width="425" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/d0e49882-f57a-4cd7-9560-fbec4d8298dd" width="500" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b4ddfc0c-953e-42e1-8c91-238806659fb2" width="494" />
 
 - Not technically a structure (it is a feature like vanilla dungeons) but these small pillars can sometimes be found in Floral Meadow and Crystal Canyon biomes!
 
