@@ -505,7 +505,7 @@
 
   - Essence of Continuity (white) 
 
-- If you have shaders on, they will disable the normal Essence Block's looks. Instead, these alternative textures will be shown instead:
+- If you have shaders on, they will disable the normal Essence Block's looks. The shaders can be manually disabled with disableEssenceBlockShaders config option as well. When the shaders are disabled, these alternative textures will be shown instead:
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/abd379d8-ca97-480a-9a0b-6b05f031ec91" width="500" />
 </blockquote></details>
