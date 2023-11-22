@@ -306,7 +306,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Tree Dungeons</b></summary><blockquote>
+<summary><b>(1.20+) Tree Dungeons</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/8cc8d9ae-8afd-4b3b-a3c7-cb36fa332ae2" width="525" />
 
