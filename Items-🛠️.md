@@ -323,13 +323,13 @@
 
 - Found in Cell Maze structure and comes in 2 variants.
 
-- It resists slowness from many Bumblezone blocks that cause slowness and can collect pollen when running through flowers or Pile of Pollens! (1.20+, walking now also can collect pollen. Not just running)
+- It resists slowness from many Bumblezone blocks that cause slowness and can collect pollen when inside flowers or Pile of Pollens!
 
-- Can be used to turn Pile of Pollen blocks into Pollen Puff with 100% efficiency (no Pollen Puff lost unlike mining the block)
+- Crouch to spawn a Pollen Puff when the leggings is full of pollen. Pollen Puff is also dropped when walked on Wet Sponge or going into water. Can be used to turn Pile of Pollen blocks into Pollen Puff with 100% efficiency (no Pollen Puff lost unlike mining the block)
+
+- Pollen collecting and dropping works with Armor Stands too so if done smartly, you can automate Pollen Puff generation with flowers, Wet Sponge, Armor Stand, and some Pistons!
 
 - Slowness status effect duration will be slightly decreased.
-
-- Crouch to spawn a Pollen Puff when the leggings is full of pollen.
 
 - Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/repair_items/bee_armor.json) item tag)
 
