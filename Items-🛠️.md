@@ -325,7 +325,7 @@
 
 - It resists slowness from many Bumblezone blocks that cause slowness and can collect pollen when inside flowers or Pile of Pollens!
 
-- Crouch to spawn a Pollen Puff when the leggings is full of pollen. Pollen Puff is also dropped when walked on Wet Sponge or going into water. Can be used to turn Pile of Pollen blocks into Pollen Puff with 100% efficiency (no Pollen Puff lost unlike mining the block)
+- Crouch to spawn a Pollen Puff when the leggings is full of pollen. Pollen Puff is also dropped when walked on Wet Sponge or going into water. 1 durability is attempted to be lost every time pollen Puff is generated from leggings.
 
 - Pollen collecting and dropping works with Armor Stands too so if done smartly, you can automate Pollen Puff generation with flowers, Wet Sponge, Armor Stand, and some Pistons!
 
