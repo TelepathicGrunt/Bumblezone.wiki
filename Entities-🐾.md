@@ -168,7 +168,9 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/83d728c4-0345-4394-8468-d9dbcc3f72d0" width="800" />
 
-- A boss of powerful magical energy that is found in the White Sempiternal Sanctum structure's event! 6 will spawn around the Essence block and fight you! Read below if you want hints on how they work and how to beat them! Spoilers ahead!
+- A boss of powerful magical energy that is found in the White Sempiternal Sanctum structure's event! 6 will spawn around the Essence block and fight you! Read below if you want hints on how they work and how to beat them! 
+
+  # **Spoilers ahead!**
 
 - Each crystal has 60 health by default but can be changed with the cosmicCrystalHealth config option.
 
