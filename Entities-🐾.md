@@ -172,7 +172,7 @@
 
   # **Spoilers ahead!**
 
-- Each crystal has 60 health by default but can be changed with the cosmicCrystalHealth config option.
+- Each crystal has 60 health by default but can be changed with the **cosmicCrystalHealth** config option.
 
 - Damage to this boss is capped to 1 usually. If the damage would've been more than 29 or is direct (physical melee) and greater than 10, then the damage is capped at 2. So all damaging to this boss is either reduced to 1 or 2 damage points per hit. Status effects that deal damage like Poison or Wither are shortened in time as well so they only deal 1 or 2 hits of damage to the crystals. This makes this a very difficult fight when there are 6 crystals to take down!
 
