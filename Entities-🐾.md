@@ -176,7 +176,7 @@
 
 - Damage to this boss is capped to 1 usually. If the damage would've been more than 29 or is direct (physical melee) and greater than 10, then the damage is capped at 2. So all damaging to this boss is either reduced to 1 or 2 damage points per hit. Status effects that deal damage like Poison or Wither are shortened in time as well so they only deal 1 or 2 hits of damage to the crystals. This makes this a very difficult fight when there are 6 crystals to take down!
 
-- If you are stuck trying to default this boss, the secret is to use a high hit-rate weapon that can deal damage status effects. Bonus if you can hit multiple crystals at once! This means Flame Bow with Poison Arrows is a great weapon of choice. Quick Charge Multishot Crossbow with Poison Arrows is even better! 
+- If you are stuck trying to default this boss, the secret is to use a high fire-rate/hit-rate weapon that can deal damaging status effects. Bonus if you can hit multiple crystals at once! This means Flame Bow with Poison Arrows is a great weapon of choice. Quick Charge Multishot Crossbow with Poison Arrows is even better! 
 
 - Beware of the crystals attacks as the damaging will bypass armor, shield, effects, enchantments, and resistance! Laser attacks will take off 1/4th of a player's Max Health or Current Health (Whichever is greater). Physical attacks from the crystal will take off 1/6th of a player's health.
 
