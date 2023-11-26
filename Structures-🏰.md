@@ -70,7 +70,7 @@
 
 - Enemies that spawn in the Yellow Sanctum arena can be controlled by these entity tags in this folder: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/life_arena](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/life_arena)
 
-- The Cosmic Crystal Entity bosses that spawn in the White Sanctum arena can have its health adjusted by editing cosmicCrystalHealth in the config. See the entities wiki page for more info on the Cosmic Crystal Entity
+- The Cosmic Crystal Entity bosses that spawn in the White Sanctum arena can have its health adjusted by editing cosmicCrystalHealth in the config. See the [entities wiki page](https://github.com/TelepathicGrunt/Bumblezone/wiki/Entities-%F0%9F%90%BE) for more info on the Cosmic Crystal Entity.
 
 - The Sanctums themselves has a ton of tags for customizing what flowers, logs and leaves show up in them per sanctum type. See this folder for all options: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sempiternal_sanctum](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sempiternal_sanctum)
 </blockquote></details>
