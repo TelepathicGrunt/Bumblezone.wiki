@@ -455,6 +455,14 @@
 
   - Honey Slime will not get angry at you when you take its honey.
 
+  - (1.20+) Honey Compasses pointing to Sempiternal Sanctums will start to show up in Honey Cocoons throughout Bumblezone!
+
+  - (1.20+) Allow you to start the Essence events in Sempiternal Sanctums by touching the Essence Block!
+
+  - (1.20+) Prevents player from getting negative effects when standing on Ancient Wax Luminescent Wax blocks. In fact, standing on Luminescent Wax blocks will start granting beneficial effects! 
+
+  - (1.20+) Makes mining lit Luminescent Wax blocks drop their lit form instead of their unlit form!
+
 - The Essence of the Bees effect will persist through death. (Can be set to be lost on death by editing the keepEssenceOfTheBeesOnRespawning config option)
 
 - If you forget if you have this essence active, do this command in the chat: **\bumblezone_read_self_data is_bee_essenced**<br />&nbsp;For op players, you can use the **\bumblezone_read_data** and **\bumblezone_modify_data** commands to see or change the essence data of other players.
