@@ -176,22 +176,22 @@
 
 - Damage to this boss is capped to 1 usually. If the damage would've been more than 29 or is direct (physical melee) and greater than 10, then the damage is capped at 2. So all damaging to this boss is either reduced to 1 or 2 damage points per hit. Status effects that deal damage like Poison or Wither are shortened in time as well so they only deal 1 or 2 hits of damage to the crystals. This makes this a very difficult fight when there are 6 crystals to take down!
 
-- If you are stuck trying to default this boss, the secret is to use a high fire-rate/hit-rate weapon that can deal damaging status effects. Bonus if you can hit multiple crystals at once! This means Flame Bow with Poison Arrows is a great weapon of choice. Quick Charge Multishot Crossbow with Poison Arrows is even better! 
+- If you are stuck trying to default this boss, the secret is to use a high fire-rate/hit-rate weapon that can deal damaging status effects. Bonus if you can hit multiple crystals at once! This means **Flame Bow with Poison Arrows** is a great weapon of choice. **Quick Charge Multishot Crossbow with Poison Arrows** is even better! 
 
-- Beware of the crystals attacks as the damaging will bypass armor, shield, effects, enchantments, and resistance! Laser attacks will take off 1/4th of a player's Max Health or Current Health (Whichever is greater). Physical attacks from the crystal will take off 1/6th of a player's health.
+- Beware of the crystals attacks as the damaging will bypass armor, shield, effects, enchantments, and resistance! Laser attacks will take off **1/4th** of a player's Max Health or Current Health (Whichever is greater). Physical attacks from the crystal will take off **1/6th** of a player's health.
 
 - There's 6 attacks that the crystals can do and will randomly pick which one to use throughout the fight!
 
-  - Tracking Smashing Attack - The crystals rises up and then launch themselves at the player, causing a large explosion at impact site. Keep running around edge of arena to avoid being exploded!
+  - **Tracking Smashing Attack** - The crystals rises up and then launch themselves at the player, causing a large explosion at impact site. Keep running around edge of arena to avoid being exploded!
 
-  - Tracking Spinning Attack - Each crystal will take turns spinning like a top and trying to ram into the player. Due to the lag in their ability to follow the player, running in a small circle around the crystals will making avoiding them easy! Takes practice to perfect running around the crystals.
+  - **Tracking Spinning Attack** - Each crystal will take turns spinning like a top and trying to ram into the player. Due to the lag in their ability to follow the player, running in a small circle around the crystals will making avoiding them easy! Takes practice to perfect running around the crystals.
 
-  - Vertical Laser - The crystals shoot a laser downward and begin moving in a spiral around the arena. Take note of areas where the lasers cannot reach!
+  - **Vertical Laser** - The crystals shoot a laser downward and begin moving in a spiral around the arena. Take note of areas where the lasers cannot reach!
 
-  - Horizontal Laser - The crystals turn on their side to shoot a laser outward from center of room. Flying won't help much as the crystal will rise and fall to try and match your height. Take notice of a safe area you can stand in to avoid these lasers!
+  - **Horizontal Laser** - The crystals turn on their side to shoot a laser outward from center of room. Flying won't help much as the crystal will rise and fall to try and match your height. Take notice of a safe area you can stand in to avoid these lasers!
 
-  - Sweep Laser - Spinning and shooting lasers at same time, the crystal do full sweeps of the room. This is the trickiest laser attack to avoid but keep watch on the laser and dodge them when you can!
+  - **Sweep Laser** - Spinning and shooting lasers at same time, the crystal do full sweeps of the room. This is the trickiest laser attack to avoid but keep watch on the laser and dodge them when you can!
 
-  - Tracking Laser - Taking aim at you, the crystals will shoot a laser at your feet! There is a lag to their tracking abilities so keep running around the edge of the room to avoid this laser attack!
+  - **Tracking Laser** - Taking aim at you, the crystals will shoot a laser at your feet! There is a lag to their tracking abilities so keep running around the edge of the room to avoid this laser attack!
 
 </blockquote></details>
