@@ -311,6 +311,8 @@
 
 - A special form of wax that is imbued with unknown magical powers! It has very high blast resistance and comes in 7 different colors of unlit, red, yellow, green, blue, purple, and white. It also has 3 different patterns of Channel, Corner, and Node forms. Lots of building options!
 
+- This block drops the lit color forms only if mined by a player that had consumed Essence of the Bees item. Otherwise, the non-lit form is dropped when block is broken.
+
 - This block is uncraftable from scratch. With Shears, you can rotate this block to face different directions easier. Each pattern can be crafted to another pattern easily. To craft Corner, make an L shape with 3 of the same color and pattern Luminescent Wax. To craft Channel, make a straight line with 3 of the blocks. To craft node, place 3 of the blocks in a v shape. All of these blocks can be crafted into their lightless form by just placing that block allow into crafting.
 
 - Players who never consumed Essence of the Bees item before and are standing on these Ancient Wax blocks will get Slowness, Weakness, and Mining Fatigue. However, for player do did consume Essence of the Bees, standing on the light form of these blocks will give a short-lived Speed, Damage Resistance, and Beenergized effects!
