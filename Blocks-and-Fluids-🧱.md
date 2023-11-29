@@ -375,7 +375,9 @@
 
 - When the Potion Candle's power runs out, the candle will become unlit. Relighting the candle will restart its status effects it gives. See what kind of Potion Candles you can make based on different potion combinations!
 
-- You can disallow certain effects so Potion Candles cannot be created with that effect. To disallow an effect, override the [the_bumblezone:incense_candle/disallowed_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/incense_candle/disallowed_effects.json) mob_effect tag. And in that tag file, list the mob effects you don't want able to be put into Potion Candles. Example, `["minecraft:night_vision", "minecraft:fire_resistance"]`
+- You can disallow certain effects so Potion Candles cannot be created with that effect. To disallow an effect, override the [the_bumblezone:potion_candle/disallowed_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/potion_candle/disallowed_effects.json) mob_effect tag. And in that tag file, list the mob effects you don't want able to be put into Potion Candles. Example, `["minecraft:night_vision", "minecraft:fire_resistance"]`
+
+- If an effect is super powerful and would be OP to have in a Potion Candle, you can limit the burn/linger time for the candle with that effect by adding the effect to either [the_bumblezone:potion_candle/capped_to_1_minute_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/potion_candle/capped_to_1_minute_effects.json) or[the_bumblezone:potion_candle/capped_to_10_seconds_effects](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/potion_candle/capped_to_10_seconds_effects.json) effect tag.
 
 - FYI for pack makers on 1.19.2, the registry name of this item is still the old name of `the_bumblezone:incense_candle`.
 </blockquote></details>
