@@ -387,7 +387,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222824542-a9276568-eb11-4c4f-a08e-f6bebf1aa1e2.png" height="350" />
 
-- An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag: [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/crystalline_flower/can_be_placed_on.json).
+- An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. (A few other structures may have Crystalline Flower hidden in them...) The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag: [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/crystalline_flower/can_be_placed_on.json).
 
 - Right click it to open up a GUI where you can grow the plant by giving it you XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes roughly 32 player xp levels to reach max tier.
 
