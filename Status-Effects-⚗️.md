@@ -5,7 +5,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2317b25b-f87b-48c5-865e-dabc738896dd" width="400" />
 
-- Obtained when feeding bees or Honeycomb Brood Blocks with any item from [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
+- Obtained when feeding bees or Honeycomb Brood Blocks with any item from [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
 
   - Feeding bees or brood blocks a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
 
