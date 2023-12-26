@@ -123,7 +123,7 @@
 <details>
 <summary><b>Pollen Puff</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/ddc646dd-016f-4921-8d20-788b79d05e7d" width="200" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/9b8ad57c-9c43-4884-9d40-ed6f819ef70c" width="200" />
 
 - A ball of pollen that can be thrown like a snowball but will not deal any damage or pushback. (Dispensers can fire the Pollen Puff too)
 
@@ -147,7 +147,7 @@
 <details>
 <summary><b>Bee Bread</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/cfd637f3-33cc-40ba-b848-1d63f732eac0" width="200" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/21cb0f6f-6d4b-409a-a76c-e8688ca54804" width="200" />
 
 - A gross-looking food item that is a pellet of fermented pollen and honey mixed together. When consumed, it gives a lot of nutrition, Beenergized effect for 5 minutes, and a few seconds of Nausea.
 
@@ -195,7 +195,7 @@
 <details>
 <summary><b>Honey Crystal Shards</b></summary><blockquote>
 
-<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b2dcd52d-17a1-492e-8d7e-e9f59ddaa8e7" width="200" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/4b418d09-66ef-413c-867d-866dac0ddabb" width="200" />
 
 - Obtained by mining or breaking Honey Crystal blocks or Glistering Honey Crystal blocks without Silk Touch. Enchanting books with Crystalline Flower will also drop Honey Crystal Shards as a side reward.
 
