@@ -160,6 +160,8 @@
 
 - Spawn Egg cannot be used on a Mob Spawner for balance reasons.
 
+- If you set "quarterTurns" in the entity's nbt to true or 1b, the entity will now make quarter turns instead of half turns after it finished ramming at a mob.
+
 - Technical Note: This entity extends Entity. It is not a Living Entity nor Mob. And its Spawn Egg is not a true Spawn Egg either.
 </blockquote></details>
 
