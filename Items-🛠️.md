@@ -50,6 +50,9 @@
 - Using Honey Bucket on Honeycomb Brood block will fully grow the larva straight to its final stage.
 
 - This is the favorite food for Beehemoths!
+
+- Trying to use this item in ultrawarm dimensions like Nether will place Glistering Honey Crystal block instead of the fluid.
+
 </blockquote></details>
 
 <details>
@@ -80,6 +83,8 @@
 - Trading this back to the Bee Queen can give you a chance at extremely valuable rewards!
 
 - Can be used in Dispensers too!
+
+- Trying to use this item in ultrawarm dimensions like Nether will place Glistering Honey Crystal block instead of the fluid.
 </blockquote></details>
 
 <details>
@@ -100,6 +105,8 @@
 - In quite a few structures, a third form of this Honey Compass can be found where it will point to the closest "mystery" structure. Explore to see what that mystery structure is!
 
 - Honey Compasses can be renamed by Anvil if you want to keep track of what the compass is pointing at!
+
+- Turn on advanced tooltips to see distance to whatever the compass is locked onto. This is more of a debug thing but can be used if you want to see how far you have to travel.
 </blockquote></details>
 
 <details>
@@ -515,7 +522,7 @@
 
 - An endgame item only obtainable by defeating the green Sempiternal Sanctum's event!
 
-- Holding this item in offhand will grow crops and saplings nearby, heal mobs tamed by you, and heal other mobs or players on the same team as you! Also, will cure Poison and Wither effect from the healed mobs. It will also cure Poison and Wither effect from the player themselves too. 
+- Holding this item in offhand will grow crops and saplings nearby, revive Dead Buch into a random sapling, heal mobs tamed by you, and heal other mobs or players on the same team as you! Also, will cure Poison and Wither effect from the healed mobs. It will also cure Poison and Wither effect from the player themselves too. 
 
 - It has 1000 use before it is depleted and needs 10 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past.
 
@@ -526,6 +533,14 @@
  - [`the_bumblezone:essence/life/grow_plants`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/life/grow_plants.json)
 
  - [`the_bumblezone:essence/life/force_disallowed_grow_plant`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/life/force_disallowed_grow_plant.json)
+
+ - [`the_bumblezone:essence/life/three_high_pillar_plant`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/life/three_high_pillar_plant.json)
+
+ - [`the_bumblezone:essence/life/is_dead_bush`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/life/is_dead_bush.json)
+
+ - [`the_bumblezone:essence/life/dead_bush_revives_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/life/dead_bush_revives_to.json)
+
+ - [`the_bumblezone:essence/life/force_disallowed_dead_bush_revives_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/life/force_disallowed_dead_bush_revives_to.json)
 </blockquote></details>
 
 <details>
