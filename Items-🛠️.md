@@ -528,7 +528,7 @@
 
 - Add more effects to [`the_bumblezone:essence/life/cure_effects`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/essence/life/cure_effects.json) mob effects tag for this item to be able to remove said tagged effects from allies, pets, and yourself!
 
-- Use the following two tags to control what plants can be grown or not with this item. Let me know if a modded plant is not able to be grown:
+- Use the following two tags to control what plants can be grown or not with this item (All blocks must be in the grow_plants tag for any reviving or growing to activate). Let me know if a modded plant is not able to be grown:
  
  - [`the_bumblezone:essence/life/grow_plants`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/life/grow_plants.json)
 
