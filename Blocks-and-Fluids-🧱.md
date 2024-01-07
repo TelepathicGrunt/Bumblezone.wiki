@@ -5,7 +5,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222825768-5b533e34-0ff2-4d8f-80ac-12be77bad546.png" width="400" />
 
-- Flows slowly in a cool unique way downwards but does not renew itself like Water does.
+- Flows slowly in a cool unique way downwards but does not renew itself like Water does. In warmer biomes, the fluid will flow even faster! In colder biomes, it'll flower slower. Trying to place this fluid by bucket in ultrawarm dimensions like Nether will turn this into Glistering Honey Crystal block.
 
 - Heals bees that touch source Honey Fluid while slowing all mobs in it.
 
@@ -21,7 +21,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222826101-a4677f75-1862-4765-b007-12cc98e653f3.png" width="400" />
 
-- Flows slowly in a cool unique way downwards but does not renew itself like Water does.
+- Flows slowly in a cool unique way downwards but does not renew itself like Water does. In warmer biomes, the fluid will flow even faster! In colder biomes, it'll flower slower. Trying to place this fluid by bucket in ultrawarm dimensions like Nether will turn this into Glistering Honey Crystal block.
 
 - Heal any hurt bee that flies into the fluid and give them a Beenergized and Regenerative effect.
 
@@ -181,7 +181,7 @@
 
 - A very sticky block that can be placed on multiple solid surfaces at once and is created by smelting the following in a Furnace: Honey Crystal blocks, Honey Crystal Shards items, Honey Crystal Shields, or vanilla's Honey blocks. Breaking this block will drop nothing.
 
-- When any entity touches this block, they move extremely lowly. This block can also be climbed if it is on a wall.
+- When any entity touches this block, they move extremely slowly unless the mob is in this entity type tag: [the_bumblezone:sticky_honey_residue/cannot_slow](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/sticky_honey_residue/cannot_slow.json). This block can also be climbed if it is on a wall.
 
 - You can quickly delete this block by right clicking it with water bucket, sugar water bottle, bottle of water, or a wet sponge in your hand as if you are washing away the stickiness. The item will not be consumed. (In 1.20+, you can add items to the `the_bumblezone:washing_items` item tag to allow them to wash this block away)
 
@@ -211,7 +211,7 @@
 
 - Also a very sticky block that can be placed anywhere and does not need to be attached to a block! Can be crafted from 3 Sticky Honey Residues in a vertical row. Breaking this block will drop nothing.
 
-- When any entity touches this block, they move extremely lowly. Bees can fly through without slowness. This block can also be climbed if it is on a wall.
+- When any entity touches this block, they move extremely slowly unless the mob is in this entity type tag: [the_bumblezone:honey_web/cannot_slow](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/honey_web/cannot_slow.json). Bees can fly through without slowness. This block can also be climbed if it is on a wall.
 
 - You can quickly delete this block by right clicking it with water bucket, sugar water bottle, bottle of water, or a wet sponge in your hand as if you are washing away the stickiness. The item will not be consumed. (In 1.20+, you can add items to the `the_bumblezone:washing_items` item tag to allow them to wash this block away)
 
@@ -287,7 +287,7 @@
 
 - Some patterns will face a different direction depending on how you place it. Mining this block will drop the item form of its pattern!
 
-- Patterns are Uncarved, Wavy, Flower, Chisled, Diamond, Bricks, Chains, Music, and Grate. The last two are only available in 1.20+.
+- Patterns are Uncarved, Wavy, Flower, Chiseled, Diamond, Bricks, Chains, Music, and Grate. The last two are only available in 1.20+.
 </blockquote></details>
 
 <details>
@@ -317,7 +317,7 @@
 
 - Players who never consumed Essence of the Bees item before and are standing on these Ancient Wax blocks will get Slowness, Weakness, and Mining Fatigue. However, for player do did consume Essence of the Bees, standing on the light form of these blocks will give a short-lived Speed, Damage Resistance, and Beenergized effects!
 
-- The light forms will scare away both Piglins and Hoglins and also will count towards empowering Enchanting Table like Bookshelves do. Lightless form will not have these beenfits.
+- The light forms will scare away both Piglins and Hoglins and also will count towards empowering Enchanting Table like Bookshelves do. Lightless form will not have these benfits.
 
 - Only found in certain structures as the main source of this non-renewable block. Treasure it or make a large build with it as bragging rights!
 </blockquote></details>
