@@ -8,15 +8,15 @@ _Note: Short summaries of **Protection of the Hive** and **Wrath of the Hive eff
 
   Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`. You can add or remove items that can be fed to bees by overriding the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tags.
 
-  - Feeding bees a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
+  - Feeding bees a Sugar Water Bottle has a 10% of granting you Protection of the Hive effect. 
 
-  - Feeding the bee a Honey Bottle instead has a 30% chance of granting you Protection of the Hive effect.
+  - Feeding the bee a Honey Bottle, Bee Bread, or any food with "honey" in name has a 30% chance of granting you Protection of the Hive effect.
   
   - Feeding a bee a Honey Bucket will fully heal the bee and put it and nearby bees into love mode (along with 80% chance of granting you Protection of the Hive effect) Feeding the Honey Bucket to a child bee will fully heal it and have a chance of growing it into an adult bee. 
 
   - Royal Jelly Bottle and Bucket also fully heals bees, grows baby bees into adults, and will always grant you Protection of the Hive effect.
 
-  - Other tagged bee feedable items will have a 10% chance unless they have "honey" in the name, then they have 20% chance of giving the Protection of the Hive effect.
+  - Any other food that is tagged for bee-feeding but does not have "honey" in name will have 10% chance of giving protection.
 
 <br />
 
