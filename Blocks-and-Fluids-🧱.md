@@ -83,15 +83,7 @@
 
 - Feeding this block gives a chance of getting Protection of the Hive effect! Not always but there is a chance! (In 1.20+, spawning a bee from the block will always give the protection effect)
 
-  - Feeding brood blocks a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
-
-  - Feeding brood blocks a Honey Bottle instead has a 30% chance of granting you Protection of the Hive effect.
-  
-  - Feeding brood blocks a Honey Bucket has a 80% chance of giving you Protection of the Hive.
-
-  - Feeding brood blocks a Royal Jelly Bottle or Royal Jelly Bucket will always grant you Protection of the Hive effect.
-
-  - Other tagged bee feedable items will have a 10% chance unless they have "honey" in the name, then they have 20% chance of giving the Protection of the Hive effect.
+  - Every time the block grows up in one stage, you have 30% chance of getting Protection of the Hive.
 
 - If you use a Glass Bottle on this block, you will get a Honey Bottle, turn this block into an Empty Honeycomb Brood Block, and you will get Wrath of the Hive effect. A Dispenser with a Glass Bottle can also pull honey out of this block and turn it into an Empty Honeycomb Brood Block.
 
