@@ -4,7 +4,7 @@ _Note: Short summaries of **Protection of the Hive** and **Wrath of the Hive eff
 
 <br />
 
-- 🛡️ Bees can be fed Sugar Water Bottles and various honey based foods (like Honey bottles) to heal them and have a chance of giving you **Protection of the Hive** effect. (You can feed Honeycomb Brood Blocks as well for a chance of getting Protection effect!) **This Protection effect will remove Wrath of the Hive effect if you have it.**
+- 🛡️ Bees can be fed Sugar Water Bottles and various honey based foods (like Honey bottles) to heal them and have a chance of giving you **Protection of the Hive** effect (even if the bees are angry, you can still feed them.) You can feed Honeycomb Brood Blocks as well for a chance of getting Protection effect! **This Protection effect will remove Wrath of the Hive effect if you have it.**
 
   Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`. You can add or remove items that can be fed to bees by overriding the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tags.
 
