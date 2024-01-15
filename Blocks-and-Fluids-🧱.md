@@ -481,11 +481,9 @@
 
 - Magical glowing blocks of essence! These are found in the heart of Sempiternal Sanctums and their color will match the sanctum's color. 
 
-- After you had consumed Essence of the Bees in the past, touching these Essence Blocks will trigger an arena event! Each color has their own event. Come prepared as these events are difficult to beat but will give an endgame reward when you win!
+- After you had consumed Essence of the Bees in the past, touching these Essence Blocks will trigger an arena event! Each color has their own event. Come prepared as these events are difficult to beat but will give an endgame reward when you win! (See Sempiternal Sanctum under the [Structures](https://github.com/TelepathicGrunt/Bumblezone/wiki/Structures-%F0%9F%8F%B0) section for more info on the events)
 
 - By default, these events can be repeated after winning. Set repeatableEssenceEvents to false in config to disable being able to repeat the event after winning.
-
-- For the Blue Sanctum arena, you can modify the [`the_bumblezone:essence/calming_drowned_bonus_held_item`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/essence/calming_drowned_bonus_held_item.json) item tag to make the Drowned enemies spawn with more or less kinds of mini loot items in their hands!
 
 - The endgame items that can be obtained from each Essence Blocks are (See their entry in Item section for more info on them): 
 
