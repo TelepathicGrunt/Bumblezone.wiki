@@ -95,7 +95,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222838054-01081bbf-3148-4bdc-8241-43e05308b264.png" width="400" />
 
-- Obtained when hit by a weapon that has Neurotoxins Enchantment.
+- Obtained when hit by a weapon that has Neurotoxins Enchantment or when hit many times rapidly by shot Bee Stingers from bows/crossbows. Also can be obtained sometimes by eating Bee Soup or drinking Neurotoxin Potion.
 
 - Sets the mob to be immobile which will usually disable the mob's AI and movements. Some mobs may still be able to resist the effect and do actions such as Witches drinking potions.
 
