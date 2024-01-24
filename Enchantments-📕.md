@@ -27,7 +27,7 @@
 
 - Max enchantment level is **2**!
 
-- Will cause the weapon to have a chance of causing Paralysis Effect on non-undead mobs for **5** seconds per enchantment level. Also will not apply Paralysis on Iron Golem and Snow Golem.
+- Will cause the weapon to have a chance of causing Paralyzed Effect on non-undead mobs for **5** seconds per enchantment level. Also will not apply Paralyzed Effect on Iron Golem and Snow Golem.
 
 - Has a lower chance of paralyzing if the mob has more health remaining with 10% chance at its lowest.
 
