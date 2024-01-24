@@ -25,9 +25,9 @@
 
 - Only applies to Stinger Spear item. 
 
-- Max enchantment level is **2** in 1.19.2. The max enchantment level was raised to **3** in 1.20.1 and newer
+- Max enchantment level is **2**!
 
-- Will cause the weapon to have a chance of causing Paralysis Effect on non-undead mobs for **5** seconds per enchantment level.
+- Will cause the weapon to have a chance of causing Paralysis Effect on non-undead mobs for **5** seconds per enchantment level. Also will not apply Paralysis on Iron Golem and Snow Golem.
 
 - Has a lower chance of paralyzing if the mob has more health remaining with 10% chance at its lowest.
 
