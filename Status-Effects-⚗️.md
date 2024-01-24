@@ -98,4 +98,6 @@
 - Obtained when hit by a weapon that has Neurotoxins Enchantment.
 
 - Sets the mob to be immobile which will usually disable the mob's AI and movements. Some mobs may still be able to resist the effect and do actions such as Witches drinking potions.
+
+- Undead mobs along with Iron and Snow Golems are immune to this status effect.
 </blockquote></details>
