@@ -503,7 +503,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/abd379d8-ca97-480a-9a0b-6b05f031ec91" width="500" />
 
-- The [`the_bumblezone:essence_arena_does_not_replace`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/arena_does_not_replace.json) block tag can be used if you have a new graves mod whose block is getting lost when the arena event ends. Add the block to the tag and the blocks when places during the event will persistent to even after the event is over and arena despawns.
+- The [`the_bumblezone:essence/arena_does_not_replace`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/arena_does_not_replace.json) block tag can be used if you have a new graves mod whose block is getting lost when the arena event ends. Add the block to the tag and the blocks when places during the event will persistent to even after the event is over and arena despawns.
 </blockquote></details>
 
 <details>
