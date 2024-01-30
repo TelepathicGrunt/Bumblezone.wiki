@@ -497,6 +497,8 @@
 - It has 28 use (highlighted kills) before it is depleted and needs 30 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past. It will set cooldown on all other Essence of Raging that player has as well due to how powerful this item is.
 
 - Add or remove the stacking effects that this item gives players by editing [`the_bumblezone:essence/raging/rage_effects`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/essence/raging/rage_effects.json) mob effects tag.
+
+- The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
 
 <details>
@@ -513,6 +515,8 @@
 - Add or remove effects to give to player by editing [`the_bumblezone:essence/radiance/sun_effects`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/essence/radiance/sun_effects.json) mob effects tag.
 
 - Add armor items to [`the_bumblezone:essence/radiance/cannot_repair`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/essence/radiance/cannot_repair.json) item tag if you have armor that should not be repaired for balance reasons.
+
+- The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
 
 <details>
@@ -541,6 +545,8 @@
  - [`the_bumblezone:essence/life/dead_bush_revives_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/life/dead_bush_revives_to.json)
 
  - [`the_bumblezone:essence/life/force_disallowed_dead_bush_revives_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/life/force_disallowed_dead_bush_revives_to.json)
+
+- The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
 
 <details>
@@ -557,6 +563,8 @@
 - It has 600 use (seconds) before it is depleted and needs 10 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past.
 
 - The entity type tag [`the_bumblezone:essence/calming/allow_anger_through`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/calming/allow_anger_through.json) can be used to mark entities that should keep staying angry at players with this calming effect active. Note, due to a mob's implementations, this tag may not always work but let me know if it fails so I can investigate the specific use case.
+
+- The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
 
 <details>
@@ -596,6 +604,8 @@ The block tags you can edit are these. Disable highlight tag overrides all tags 
  - [`the_bumblezone:essence/knowing/block_entity_forced_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/knowing/block_entity_forced_highlighting.json)
 
  - [`the_bumblezone:essence/knowing/block_entity_prevent_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/knowing/block_entity_prevent_highlighting.json)
+
+- The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
 
 <details>
@@ -610,5 +620,7 @@ The block tags you can edit are these. Disable highlight tag overrides all tags 
 - It only has 1 use before it is depleted and needs 40 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past. Upon use, it will also set cooldown on all other Essence of Continuity that player has as well due to how powerful this item is.
 
 - Upon prevention of death, the item will also give you a Written Book with details of where you were and how you almost died.
+
+- The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
 
