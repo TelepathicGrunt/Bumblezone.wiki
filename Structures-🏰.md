@@ -74,7 +74,7 @@
 
 - The Cosmic Crystal Entity bosses that spawn in the White Sanctum arena can have its health adjusted by editing cosmicCrystalHealth in the config. See the [entities wiki page](https://github.com/TelepathicGrunt/Bumblezone/wiki/Entities-%F0%9F%90%BE) for more info on the Cosmic Crystal Entity.
 
-- The [`the_bumblezone:essence_arena_does_not_replace`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/arena_does_not_replace.json) block tag can be used if you have a new graves mod whose block is getting lost when the arena event ends. Add the block to the tag and the blocks when places during the event will persistent to even after the event is over and arena despawns.
+- The [`the_bumblezone:essence/arena_does_not_replace`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/arena_does_not_replace.json) block tag can be used if you have a new graves mod whose block is getting lost when the arena event ends. Add the block to the tag and the blocks when places during the event will persistent to even after the event is over and arena despawns.
 
 - The Sanctums themselves has a ton of tags for customizing what flowers, logs and leaves show up in them per sanctum type. See this folder for all options: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sempiternal_sanctum](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sempiternal_sanctum)
 </blockquote></details>
