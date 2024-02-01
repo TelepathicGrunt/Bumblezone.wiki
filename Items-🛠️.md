@@ -320,7 +320,6 @@
  
   - "forcedMaxFlyingTickTime", if present, will always apply if "requiredWearablesCountForForcedFlyingTime" is not present.
 
-  - Currently only supported in 1.19.2 Bumblezone.
 </blockquote></details>
 
 <details>
