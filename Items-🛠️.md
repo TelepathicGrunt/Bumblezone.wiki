@@ -224,7 +224,7 @@
 
 - A shield that starts off super weak but becomes much stronger the more you repair it with Honey Crystal Shards to the point it has about double the durability of vanilla's Shield! But beware, trying to block fire damage and explosive damage with the shield will destroy the shield very quickly! Yes, Fireballs and Fireworks will also greatly damage the shield so be careful!
 
-- Every time you substantially repair it with Honey Crystal Shards, it'll increase in some levels. Level 10 is maximum level.
+- Every time you substantially repair it with Honey Crystal Shards, it'll increase in some levels. Level 10 is maximum level. For every 20% you repair, the level will increased by 1. So repairing 60% of the shield all at once in anvil will increase level by 3.
 
 - The recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
 
