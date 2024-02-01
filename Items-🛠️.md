@@ -316,7 +316,7 @@
 
   - Add "forcedMaxFlyingTickTime" int to the item's nbt to set the new maximum flight time for that item.
 
-  - Add "requiredWearablesCountForForcedFlyingTime" to make the above nbt only apply if player has the correct number of bee wearables equipped.
+  - Add "requiredWearablesCountForForcedFlyingTime" int to make the above nbt only apply if player has the correct number of bee wearables equipped.
  
   - "forcedMaxFlyingTickTime", if present, will always apply if "requiredWearablesCountForForcedFlyingTime" is not present.
 
