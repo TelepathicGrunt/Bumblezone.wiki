@@ -34,4 +34,6 @@
 - Every hit that does not cause paralysis will increase the chance of the next hit causing paralysis.
 
 - Maximum possible duration for Paralyzed effect can be set with the `paralyzedMaxTickDuration` config option. Note, actions that re-apply Paralyzed effect will refresh the timer for it. 
+
+- If on Stinger Spear, it'll cost 4 durability every time the spear hits a mob that is not immune to Paralyzed effect.
 </blockquote></details>
