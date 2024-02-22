@@ -250,7 +250,7 @@
 
 - Inflicts short weak poison on any non-undead mob it hits. The poison can be greatly boosted with the Potent Poison enchantment. 
 
-- This item can be enchanted with Impaling, Loyalty, Potent Poison, Neurotoxins, Smite, Unbreaking, Mending, and Curse of the Vanishing!
+- This item can be enchanted with Impaling, Loyalty, Potent Poison, Neurotoxins, Smite, Unbreaking, Mending, and Curse of the Vanishing! If it has Neurotoxin enchantment on, it'll cost 4 durability every time the spear hits a mob that is not immune to Paralyzed effect.
 
 - Has 1 dedicated enchantment for it called Neurotoxins that can paralyze non-undead mobs. See Enchantment section for more info.
 </blockquote></details>
