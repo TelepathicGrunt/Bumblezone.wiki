@@ -489,9 +489,9 @@
 - An endgame item only obtainable by defeating the red Sempiternal Sanctum's event!
 
 - Holding this item in offhand will highlight 4 nearby hostile mobs in red. Killing them will grant you Strength status effect and it will highlight more hostile mobs nearby
- (never more than 4 at a time). Each highlighted kill makes Strength effect stronger and maxes out at Strength 16 after killing 7 highlighted mobs! This makes this a powerful boss destroyer weapon if the boss summons minions around as at the last stage, every hit is a super blow! 
+ (never more than 4 at a time). Each highlighted kill makes Strength effect stronger and maxes out at Strength 16 after killing 7 highlighted mobs! This makes this a powerful boss destroyer weapon if the boss summons minions around as at the last stage, every hit is a super blow! You can change how many rage levels there are and how high Strength level each rage level grants by editing the `ragingEssenceStrengthLevels` config option.
 
-- The Strength only lasts 15 seconds between kills. If time runs out or you kill a non-highlighted mob, the item goes into 10 second cooldown. Making any kill after maxed Strength will also set the item onto 10 second cooldown. 
+- The Strength only lasts 15 seconds between kills. If time runs out, the rage level is reset. Making any kill after maxed Strength will also reset the rage level. 
 
 - It has 28 use (highlighted kills) before it is depleted and needs 30 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past. It will set cooldown on all other Essence of Raging that player has as well due to how powerful this item is.
 
