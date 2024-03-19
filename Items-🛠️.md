@@ -60,7 +60,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222828067-16b499fa-3d17-4173-a304-fc4f26f82c80.png" width="200" />
 
-- Obtainable by completing The Queen's Desire advancements you get from the Bee Queen.
+- Obtainable by completing The Queen's Desire advancements you get from the Bee Queen. When you finished all the The Queen's Desire advancements, you can double right click the Bee Queen to reset this advancement line to repeat for more Royal Jelly bottles!
 
 - Drinking this item will restore huge amounts of Hunger and gives Speed Boost 2, Jump Boost 4, Slow Falling 1, and Beenergized 2!
 
