@@ -3,7 +3,7 @@
 <details>
 <summary><b>Honey Fluid</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222825768-5b533e34-0ff2-4d8f-80ac-12be77bad546.png" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/1bc999ee-346e-4971-8fbc-41e808c52b28" width="400" />
 
 - Flows slowly in a cool unique way downwards but does not renew itself like Water does. In warmer biomes, the fluid will flow even faster! In colder biomes, it'll flower slower. Trying to place this fluid by bucket in ultrawarm dimensions like Nether will turn this into Glistering Honey Crystal block.
 
@@ -19,7 +19,7 @@
 <details>
 <summary><b>Royal Jelly Fluid</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222826101-a4677f75-1862-4765-b007-12cc98e653f3.png" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/3638782c-6a03-4245-8c08-dbd8472d8f78" width="400" />
 
 - Flows slowly in a cool unique way downwards but does not renew itself like Water does. In warmer biomes, the fluid will flow even faster! In colder biomes, it'll flower slower. Trying to place this fluid by bucket in ultrawarm dimensions like Nether will turn this into Glistering Honey Crystal block.
 
