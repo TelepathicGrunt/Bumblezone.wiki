@@ -443,11 +443,18 @@
 </blockquote></details>
 
 <details>
-<summary><b>Projectile Damage Attribute- <a href="https://www.curseforge.com/minecraft/mc-mods/projectile-damage-attribute">https://www.curseforge.com/minecraft/mc-mods/projectile-damage-attribute</a></b></summary><blockquote>
+<summary><b>Projectile Damage Attribute - <a href="https://www.curseforge.com/minecraft/mc-mods/projectile-damage-attribute">https://www.curseforge.com/minecraft/mc-mods/projectile-damage-attribute</a></b></summary><blockquote>
 
 <br/>
 
 - Added compat with this attribute mod with Bumblezone's Crystal Cannon. This means that if mods or datapacks add `projectile_damage:generic` attribute to any armor item or the Crystal Cannon, it'll now change the damage power of the weapon! Good for modpack customizing.
+</blockquote></details>
+
+<details>
+<summary><b>Eating Animation - <a href="https://www.curseforge.com/minecraft/mc-mods/eating-animation-forge">https://www.curseforge.com/minecraft/mc-mods/eating-animation-forge</a></b></summary><blockquote>
+
+<br/>
+- They added support for when eating Bumblezone items!
 </blockquote></details>
 </blockquote></details>
 
@@ -535,6 +542,13 @@
 <br/>
 
 - Added compat with this attribute mod with Bumblezone's Crystal Cannon. This means that if mods or datapacks add `projectile_damage:generic` attribute to any armor item or the Crystal Cannon, it'll now change the damage power of the weapon! Good for modpack customizing.
+</blockquote></details>
+
+<details>
+<summary><b>Eating Animation - <a href="https://www.curseforge.com/minecraft/mc-mods/eating-animation-fabric">https://www.curseforge.com/minecraft/mc-mods/eating-animation-fabric</a></b></summary><blockquote>
+
+<br/>
+- They added support for when eating Bumblezone items!
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
