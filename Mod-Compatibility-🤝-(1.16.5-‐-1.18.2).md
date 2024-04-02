@@ -1,4 +1,4 @@
-# Compatibility between Bumblezone and other mods! 🤝
+# (1.16.5 ‐ 1.18.2) Compatibility between Bumblezone and other mods! 🤝
 
 
 <details>
