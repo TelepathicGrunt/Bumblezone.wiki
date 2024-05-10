@@ -440,6 +440,18 @@
 </blockquote></details>
 
 <details>
+<summary><b>Floral Tonics And Tinctures - <a href="https://modrinth.com/mod/floral-tonics-and-tinctures">https://modrinth.com/mod/floral-tonics-and-tinctures</a></b></summary><blockquote>
+
+<br/>
+
+- They added two potions that can be brewed with Bumblezone items! They are the Potion of Paralyzed and Potion of Protection of the Hive! Brewing recipe can be see in JEI or the below links to their GitHub sources:
+
+  - https://github.com/TrashElemental/Floral-Tonics-Tinctures/blob/main/src/main/resources/data/floral_tonics_and_tinctures/recipes/jei_paralyzed.json
+
+  - https://github.com/TrashElemental/Floral-Tonics-Tinctures/blob/main/src/main/resources/data/floral_tonics_and_tinctures/recipes/jei_protection_of_the_hive.json
+</blockquote></details>
+
+<details>
 <summary><b>Projectile Damage Attribute - <a href="https://www.curseforge.com/minecraft/mc-mods/projectile-damage-attribute">https://www.curseforge.com/minecraft/mc-mods/projectile-damage-attribute</a></b></summary><blockquote>
 
 <br/>
@@ -451,6 +463,7 @@
 <summary><b>Eating Animation - <a href="https://www.curseforge.com/minecraft/mc-mods/eating-animation-forge">https://www.curseforge.com/minecraft/mc-mods/eating-animation-forge</a></b></summary><blockquote>
 
 <br/>
+
 - They added support for when eating Bumblezone items!
 </blockquote></details>
 </blockquote></details>
