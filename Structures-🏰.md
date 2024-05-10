@@ -26,6 +26,8 @@
 
 - Within this Throne Pillar structure is a Bee Queen! Ready to do the pleasure of trading with you!
 
+  - If you go to a Throne Pillar that does not have a Bee Queen, the Honey Compasses locating the structure will respawn the Bee Queen. (Note, the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass)
+
 - Entering this structure while being near a Bee Queen will give you Mining fatigue unless you consumed an Essence of the Bees.
 
 - **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): [`the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/structures/disallowed_flowers_in_cocoon_loot.json)
