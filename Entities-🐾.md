@@ -124,7 +124,7 @@
 
 - Can be found in Throne Pillar structure only. You can find Throne Pillars by getting a special Honey Compass from the Cell Maze, Battle Cubes, or Honitel structures. This kind of Honey Compass will say it is locked onto the closest Throne Pillar structure.
 
-  - If you go to a Throne Pillar that does not have a Bee Queen, the compasses locating the structure will respawn the Bee Queen. (Note, the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass)
+  - If you go to a Throne Pillar that does not have a Bee Queen, the compasses locating the structure will respawn the Bee Queen. (Note, the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass) This is controlled by the `beeQueenRespawning` config option.
 
 - Cannot be pushed by entities and is calm until hit. When angered, it spawns bees over time to attack and has a very short melee attack. Guess all that honey made it too lethargic to be a menace!
 
