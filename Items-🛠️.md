@@ -102,7 +102,7 @@
 
 - A special form can be found rarely in the Honey Cocoon blocks in Cell Maze, Battle Cubes, and Honitel structures where it will only point to the closest Throne Pillar structure where a Bee Queen lives. This special compass will have the name "Honey Compass - Throne Pillar!" 
 
-  - If you go to a Throne Pillar that does not have a Bee Queen, the compasses locating the structure will respawn the Bee Queen. (Note, the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass)
+  - If you go to a Throne Pillar that does not have a Bee Queen, the compasses locating the structure will respawn the Bee Queen. (Note, the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass) This is controlled by the `beeQueenRespawning` config option.
 
 - In quite a few structures, a third form of this Honey Compass can be found where it will point to the closest "mystery" structure. Explore to see what that mystery structure is!
 
