@@ -26,7 +26,7 @@
 
 - Within this Throne Pillar structure is a Bee Queen! Ready to do the pleasure of trading with you!
 
-  - If you go to a Throne Pillar that does not have a Bee Queen, the Honey Compasses locating the structure will respawn the Bee Queen. (Note, the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass)
+  - If you go to a Throne Pillar that does not have a Bee Queen, the Honey Compasses locating the structure will respawn the Bee Queen. (Note, the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass) This is controlled by the `beeQueenRespawning` config option.
 
 - Entering this structure while being near a Bee Queen will give you Mining fatigue unless you consumed an Essence of the Bees.
 
