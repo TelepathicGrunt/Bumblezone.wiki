@@ -58,7 +58,7 @@
 <details>
 <summary><b>Royal Jelly Bottle</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222828067-16b499fa-3d17-4173-a304-fc4f26f82c80.png" width="200" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/f123579f-5325-44f6-9841-3bcab2c678cf" width="200" />
 
 - Obtainable by completing The Queen's Desire advancements you get from the Bee Queen. When you finished all the The Queen's Desire advancements, you can double right click the Bee Queen to reset this advancement line to repeat for more Royal Jelly bottles!
 
@@ -74,7 +74,7 @@
 <details>
 <summary><b>Royal Jelly Bucket</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222828112-94069f87-b816-46de-b8cb-01b5555952f2.png" width="200" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/fa030a4c-1887-4220-a8ce-ce86ac3bf47d" width="200" />
 
 - Obtained by using a Bucket on Royal Jelly Fluid source block or crafting 4 Royal Jelly Bottles together. Can also be crafted back into 4 Royal Jelly Bottles by crafting a Royal Jelly Bucket with 4 Glass Bottles.
 
