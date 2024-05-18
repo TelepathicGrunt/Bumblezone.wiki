@@ -35,7 +35,7 @@
 <details>
 <summary><b>Royal Jelly Block</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222825245-8a646c26-526f-481e-b8e8-01ac61a50cad.png" width="400" />
+<img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/16859a4b-a962-4a6f-bf4c-8a568b8ab8b6" width="400" />
 
 - A solidified storage form of Royal Jelly! Can be crafted from 4 Royal Jelly Bottles in a square. This block plus 4 Glass Bottles will craft 4 Royal Jelly Bottles again.
 
