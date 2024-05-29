@@ -26,5 +26,8 @@ All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to all
 - **Life by RenRen** <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/1029e2bf-c845-486f-a95e-18c2aaf9ed24" height="36" />
   - This fun song will play when attempting to do the green Sempiternal Sanctum's arena event. You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor structure might have it too!
 
+- **Drowning in Despair by Punpudle** <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/9bf6857c-21d6-45a9-a429-c9a278cad5bc" height="36" />
+  - This heavy feeling song will play when attempting to do the blue Sempiternal Sanctum's arena event. You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor structure might have it too!
+
 - **A Last First Last by Punpudle** <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/af027d81-7ca3-4f93-83e6-677af3bda8fa" height="36" />
   - This fun song will play when attempting to do the white Sempiternal Sanctum's arena event. You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor structure might have it too!
