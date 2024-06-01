@@ -240,7 +240,7 @@
 
 - ARRR!!! Hijack this ship and collect the loot! The bees here all have pirate names. Some real names. Some fictional names from a popular pirate movie. But in the captain's quarters, you'll find they have a very nice small stash of gold! And in the belly of the ship is a Honey Compass that points to another structure!
 
-- Can only be found in the Sugar Water Canal biome
+- Can only be found in the Sugar Water Floor biome
 </blockquote></details>
 
 <details>
