@@ -41,7 +41,7 @@
 
   - [`the_bumblezone:rootmin/forced_disallowed_flower`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/forced_disallowed_flower.json)
 
-- Rootmins in Floral Field will spawn initially using these block tags for what flowers they spawn with:
+- Rootmins in Floral Meadow will spawn initially using these block tags for what flowers they spawn with:
   
   - [`the_bumblezone:biomes/floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/floral_meadow_rootmin_flowers.json)
 
