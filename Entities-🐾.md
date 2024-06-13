@@ -45,7 +45,7 @@
   
   - [`the_bumblezone:biomes/floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_rootmin_flowers.json)
 
-  - [`the_bumblezone:biomes/floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_rootmin_flowers.json)
+  - [`the_bumblezone:biomes/disallowed_floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_rootmin_flowers.json)
 
 - Rootmins are fearful of Iron Golems, Blazes, Wither, and Warden to the point they will try to run away if too close to those mobs!
 
