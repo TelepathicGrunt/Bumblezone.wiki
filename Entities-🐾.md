@@ -41,6 +41,12 @@
 
   - [`the_bumblezone:rootmin/forced_disallowed_flower`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/forced_disallowed_flower.json)
 
+- Rootmins in Floral Field will spawn initially using these block tags for what flowers they spawn with:
+  
+  - [`the_bumblezone:biomes/floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_rootmin_flowers.json)
+
+  - [`the_bumblezone:biomes/floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_rootmin_flowers.json)
+
 - Rootmins are fearful of Iron Golems, Blazes, Wither, and Warden to the point they will try to run away if too close to those mobs!
 
 - What mobs the Rootmin can shoot at can be controlled by these entity tags:
