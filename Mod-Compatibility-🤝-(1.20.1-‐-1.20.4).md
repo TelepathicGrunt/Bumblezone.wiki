@@ -1,4 +1,4 @@
-# Compatibility between Bumblezone and other mods in 1.20.1 and 1.20.4! 🤝
+## Compatibility between Bumblezone and other mods in 1.20.1 and 1.20.4! 🤝
 
 <details>
 <summary><b>🟠🏃‍♀️🔵 Dimension teleportation compatibility with other mods:</b></summary><blockquote>
