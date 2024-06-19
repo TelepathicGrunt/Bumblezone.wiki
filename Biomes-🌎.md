@@ -67,15 +67,15 @@
 
 - The chosen Flowers that spawn in this biome is determined by these block tags:
   
-  - [`the_bumblezone:biomes/floral_meadow_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/floral_meadow_flowers.json)
+  - [`the_bumblezone:biomes/floral_meadow_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/floral_meadow_flowers.json)
 
-  - [`the_bumblezone:biomes/disallowed_floral_meadow_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_flowers.json)
+  - [`the_bumblezone:biomes/disallowed_floral_meadow_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_flowers.json)
 
 - Rootmins in Floral Field will spawn initially using these block tags for what flowers they spawn with:
   
-  - [`the_bumblezone:biomes/floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/floral_meadow_rootmin_flowers.json)
+  - [`the_bumblezone:biomes/floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/floral_meadow_rootmin_flowers.json)
 
-  - [`the_bumblezone:biomes/disallowed_floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_rootmin_flowers.json)
+  - [`the_bumblezone:biomes/disallowed_floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_rootmin_flowers.json)
 
 </blockquote></details>
 
