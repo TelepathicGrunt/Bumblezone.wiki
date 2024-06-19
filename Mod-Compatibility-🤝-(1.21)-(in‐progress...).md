@@ -156,6 +156,12 @@
 - Bee Queen trades are visible in both recipe viewers mods! Left click on an item to see what trades gives that item. Right click on an item to see what rewards a trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
 </blockquote></details>
 
+<details>
+<summary><b>SlimyBoyos - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></b></summary><blockquote>
+
+- Honey Slime will now pickup and hold an item until death!
+</blockquote></details>
+
 </blockquote></details>
 
 
@@ -176,6 +182,19 @@
 - All of Bumblezone’s blocks, items, and fluids have an info page about them in both recipe viewer mods. Can see details of Bumblezone’s stuff while in-game!
 
 - Bee Queen trades are visible in both recipe viewers mods! Left click on an item to see what trades gives that item. Right click on an item to see what rewards a trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
+</blockquote></details>
+
+<details>
+<summary><b>SlimyBoyos - <a href="https://www.curseforge.com/minecraft/mc-mods/slimyboyos">https://www.curseforge.com/minecraft/mc-mods/slimyboyos</a></b></summary><blockquote>
+
+- Honey Slime will now pickup and hold an item until death!
+</blockquote></details>
+
+<details>
+<summary><b>Eating Animation - <a href="https://www.curseforge.com/minecraft/mc-mods/eating-animation-fabric">https://www.curseforge.com/minecraft/mc-mods/eating-animation-fabric</a></b></summary><blockquote>
+
+<br/>
+- They added support for when eating Bumblezone items!
 </blockquote></details>
 
 </blockquote></details>
