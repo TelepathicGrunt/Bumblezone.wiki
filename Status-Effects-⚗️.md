@@ -5,7 +5,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2317b25b-f87b-48c5-865e-dabc738896dd" width="400" />
 
-- Obtained when feeding bees or Honeycomb Brood Blocks with any item from [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
+- Obtained when feeding bees or Honeycomb Brood Blocks with any item from [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/bee_feedable_items.json) tag. However, hitting a bee or killing a Honeycomb brood Block will remove Protection of the Hive effect.
 
   - Feeding bees or brood blocks a Sugar Water Bottle has a 7% of granting you Protection of the Hive effect. 
 
@@ -99,7 +99,7 @@
 
 - Sets the mob to be immobile which will usually disable the mob's AI and movements. Some mobs may still be able to resist the effect and do actions such as Witches drinking potions.
 
-- Undead mobs along with Iron and Snow Golems are immune to this status effect. Additional mobs can be made immune to this effect by adding them to the [the_bumblezone:paralyzed/immune](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/paralyzed/immune.json) entity type tag. Can add `minecraft:player` to the tag to make players immune to Paralyzed effect.
+- Undead mobs along with Iron and Snow Golems are immune to this status effect. Additional mobs can be made immune to this effect by adding them to the [the_bumblezone:paralyzed/immune](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/paralyzed/immune.json) entity type tag. Can add `minecraft:player` to the tag to make players immune to Paralyzed effect.
 
 - Maximum possible duration for Paralyzed effect can be set with the `paralyzedMaxTickDuration` config option. Note, actions that re-apply Paralyzed effect will refresh the timer for it. 
 </blockquote></details>
