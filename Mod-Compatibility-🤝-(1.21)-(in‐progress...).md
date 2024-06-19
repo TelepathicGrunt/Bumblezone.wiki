@@ -4,11 +4,15 @@
 <summary><b>🟠🏃‍♀️🔵 Dimension teleportation compatibility with other mods:</b></summary><blockquote>
 <details>
 <summary><b>Neoforge/Forge mods:</b></summary><blockquote>
+- [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism)'s Meka Tool with Teleporting Module will teleport players to Bumblezone if used on Beehive/Bee Nest block.
+
+- [Xtra Arrows](https://www.curseforge.com/minecraft/mc-mods/xtra-arrows)'s Ender Arrow variants when shot at Beehive/Bee Nest block or tagged entity
 
 </blockquote></details>
 
 <details>
 <summary><b>Fabric/Quilt mods:</b></summary><blockquote>
+- [Xtra Arrows](https://www.curseforge.com/minecraft/mc-mods/xtra-arrows)'s Ender Arrow variants when shot at Beehive/Bee Nest block or tagged entity
 
 </blockquote></details>
 
