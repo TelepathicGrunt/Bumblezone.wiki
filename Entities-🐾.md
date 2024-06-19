@@ -13,9 +13,9 @@
 
 - Using a Glass Bottle on Honey Slime will give you a Honey Bottle but make the Honey Slime angry! They will regain their honey state over time but can be sped up by having them move over Honey, Filled Porous Honeycomb, Sticky Honey Residue, Sticky Honey Redstone, or Honeycomb Brood blocks.
 
-- They can be lured with Sugar and fed it to breed with other Honey Slime mobs. Some mod's raw sugar items can also be used! See or edit the [the_bumblezone:mob_luring/honey_slime](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/mob_luring/honey_slime.json) item tag that controls what items the Honey Slime loves.
+- They can be lured with Sugar and fed it to breed with other Honey Slime mobs. Some mod's raw sugar items can also be used! See or edit the [the_bumblezone:mob_luring/honey_slime](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/items/mob_luring/honey_slime.json) item tag that controls what items the Honey Slime loves.
 
-- Using a Honey Block or Honey Bucket on vanilla's Slime mob that are small or medium sized will turn them into passive Honey Slimes! Making the Honey Slime available outside the Bumblezone dimension! You can control what items can create Honey Slime with the [the_bumblezone:turn_slime_to_honey_slime](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/turn_slime_to_honey_slime.json) tag.
+- Using a Honey Block or Honey Bucket on vanilla's Slime mob that are small or medium sized will turn them into passive Honey Slimes! Making the Honey Slime available outside the Bumblezone dimension! You can control what items can create Honey Slime with the [the_bumblezone:turn_slime_to_honey_slime](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/items/turn_slime_to_honey_slime.json) tag.
 
 - If adult is killed, it will split into 2 to 4 baby Honey Slimes! If adult had honey already harvested, then it will split into 2 to 4 tiny normal Slimes when killed. Nearby Honey Slimes will still get mad at you for splitting up the adult Honey Slime
 
@@ -35,27 +35,27 @@
  
 - Players can right-click this mob with another flower to swap the flower on its head or give it a name tag! Flowers that Rootmins naturally spawn with and what flower they can receive are controlled by these block tags:
 
-  - [`the_bumblezone:rootmin/default_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/default_flowers.json)
+  - [`the_bumblezone:rootmin/default_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/default_flowers.json)
 
-  - [`the_bumblezone:rootmin/allowed_flower`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/allowed_flower.json)
+  - [`the_bumblezone:rootmin/allowed_flower`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/allowed_flower.json)
 
-  - [`the_bumblezone:rootmin/forced_disallowed_flower`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/forced_disallowed_flower.json)
+  - [`the_bumblezone:rootmin/forced_disallowed_flower`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/rootmin/forced_disallowed_flower.json)
 
 - Rootmins in Floral Meadow will spawn initially using these block tags for what flowers they spawn with:
   
-  - [`the_bumblezone:biomes/floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/floral_meadow_rootmin_flowers.json)
+  - [`the_bumblezone:biomes/floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/floral_meadow_rootmin_flowers.json)
 
-  - [`the_bumblezone:biomes/disallowed_floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_rootmin_flowers.json)
+  - [`the_bumblezone:biomes/disallowed_floral_meadow_rootmin_flowers`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/biomes/disallowed_floral_meadow_rootmin_flowers.json)
 
 - Rootmins are fearful of Iron Golems, Blazes, Wither, and Warden to the point they will try to run away if too close to those mobs!
 
 - What mobs the Rootmin can shoot at can be controlled by these entity tags:
 
-  - [`the_bumblezone:rootmin/forced_do_not_target`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/rootmin/forced_do_not_target.json)
+  - [`the_bumblezone:rootmin/forced_do_not_target`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/rootmin/forced_do_not_target.json)
 
-  - [`the_bumblezone:rootmin/panic_avoid`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/rootmin/panic_avoid.json)
+  - [`the_bumblezone:rootmin/panic_avoid`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/rootmin/panic_avoid.json)
 
-  - [`the_bumblezone:rootmin/targets`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/rootmin/targets.json)
+  - [`the_bumblezone:rootmin/targets`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/rootmin/targets.json)
 
 </blockquote></details>
 
@@ -86,9 +86,9 @@
 
 - Donated to The Bumblezone from the folks who made Carrier Bees! Their texture and code has been ported to this mod. Thank you Aranaira, Alexthe666, and Nooby for allowing the new mob to have a home in The Bumblezone!
 
-- Beehemoth can be tamed with items such as Honey Buckets or Honey Bottles and other honey/sugar water stuff from the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag.  Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
+- Beehemoth can be tamed with items such as Honey Buckets or Honey Bottles and other honey/sugar water stuff from the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/items/bee_feedable_items.json) tag.  Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
 
-- They will only follow you if you hold Honey Bucket items. (Any mod's honey bucket works as long as their honey bucket is also in c:buckets/honey or forge:buckets/honey item tag) If you feed them, you can eventually tame them, put on a saddle, and ride them! The luring items are controlled by these item tags:<br /> [the_bumblezone:mob_luring/beehemoth](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/mob_luring/beehemoth.json)<br /> [the_bumblezone:mob_luring/beehemoth_fast_luring](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/items/mob_luring/beehemoth_fast_luring.json)
+- They will only follow you if you hold Honey Bucket items. (Any mod's honey bucket works as long as their honey bucket is also in c:buckets/honey or forge:buckets/honey item tag) If you feed them, you can eventually tame them, put on a saddle, and ride them! The luring items are controlled by these item tags:<br /> [the_bumblezone:mob_luring/beehemoth](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/items/mob_luring/beehemoth.json)<br /> [the_bumblezone:mob_luring/beehemoth_fast_luring](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/items/mob_luring/beehemoth_fast_luring.json)
 
 - If tamed, the Beehemoth will only follow their owner if their owner is holding a Honey Bucket as the two are now bonded! In fact, tamed Beehemoths will stop sitting and fly quickly to their owners holding Honey Buckets up to 200 blocks away even without a line of sight!
 
@@ -114,7 +114,9 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222837791-3902ae12-d4a6-4525-ba9f-4a11ad5fb452.png" width="300" />
 
-- A massive passive Bee that wants to trade! Right click while holding items or drop items in front of the Queen Bee to trade. Try trading various items to see what kind of items are possible to receive based what you give! Seriously, there's a lot of possible lists of items you can get but only when you trade certain items. You can add more trades by adding json file to this folder in a datapack: [\data\the_bumblezone\bz_bee_queen_trades](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/bz_bee_queen_trades)
+- A massive passive Bee that wants to trade! Right click while holding items or drop items in front of the Queen Bee to trade. Try trading various items to see what kind of items are possible to receive based what you give! Seriously, there's a lot of possible lists of items you can get but only when you trade certain items. You can add more trades by adding json file to this folder in a datapack: [\data\the_bumblezone\bz_bee_queen_trades](https://github.com/TelepathicGrunt/Bumblezone/tree/1.21-Arch/common/src/main/resources/data/the_bumblezone/bz_bee_queen_trades)
+
+  - NOTE, for 1.20.6 and below, the reward part of the JSON cannot support item NBT. Only in 1.21 and newer are components supported in itemstack rewards. (Components being the replacement for nbt) 
 
 - With [JEI](https://www.curseforge.com/minecraft/mc-mods/jei), [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items), or [EMI](https://www.curseforge.com/minecraft/mc-mods/emi) mods on, you can find Bee Queen trades for items! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
 
@@ -146,21 +148,21 @@
 
 - A large undamageable, unkillable magical statue made of Ancient Wax that are often guarding Sempiternal Sanctums. (And will self-destruct if taking out of their sanctums or killed)
 
-- If any non-bee mob crosses this statue's view, the statue will accelerate foward, smashing through any weak blocks in its path to obliterate the transgresser! The faster the statue is when it hit the mob, the greater the damage!
+- If any non-bee mob crosses this statue's view, the statue will accelerate forward, smashing through any weak blocks in its path to obliterate the transgresser! The faster the statue is when it hit the mob, the greater the damage!
 
 - Wearing Bee Armor or Bee Curios/Trinkets will reduce some of the Sentry Watcher's damage as well.
 
 - Some tags to configure its behavior are:
 
- [`the_bumblezone:sentry_watcher/always_destroy`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sentry_watcher/always_destroy.json) (block tag)
+ [`the_bumblezone:sentry_watcher/always_destroy`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sentry_watcher/always_destroy.json) (block tag)
 
- [`the_bumblezone:sentry_watcher/forced_never_destroy`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sentry_watcher/forced_never_destroy.json) (block tag)
+ [`the_bumblezone:sentry_watcher/forced_never_destroy`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sentry_watcher/forced_never_destroy.json) (block tag)
 
- [`the_bumblezone:sentry_watcher/activates_when_seen`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/sentry_watcher/activates_when_seen.json) (entity tag)
+ [`the_bumblezone:sentry_watcher/activates_when_seen`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/sentry_watcher/activates_when_seen.json) (entity tag)
 
- [`the_bumblezone:sentry_watcher/forced_never_activates_when_seen`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/sentry_watcher/forced_never_activates_when_seen.json) (entity tag)
+ [`the_bumblezone:sentry_watcher/forced_never_activates_when_seen`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/sentry_watcher/forced_never_activates_when_seen.json) (entity tag)
 
- [`the_bumblezone:sentry_watcher/cannot_damage`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/sentry_watcher/cannot_damage.json) (entity tag)
+ [`the_bumblezone:sentry_watcher/cannot_damage`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_types/sentry_watcher/cannot_damage.json) (entity tag)
 
 - If a player crafts a Sentry Watcher Spawn Egg and spawns a Sentry Watcher, this statue will not self-destruct and will not charge at its owner and cannot destroy blocks. Owner can double right click the statue to turn it back into a Spawn Egg. Recipe to craft item is Ancient Wax blocks (**a**) and any lit Luminescent Wax Block (**l**) in this shape:<br />**&nbsp;a&nbsp;**<br />**ala**<br />**&nbsp;a&nbsp;**
 
