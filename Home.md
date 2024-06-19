@@ -74,7 +74,7 @@
 
 &nbsp;  However, most of the customizations for this mod are in JSON so you just need to make a datapack to override those settings. In fact, some tags used in this mod can be used to change many behaviors of this mod like armor repair items! Or change what blocks and items anger bees! Here's the files that a datapack can override: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.20.x-Arch/common/src/main/resources/data/the_bumblezone](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20.x-Arch/common/src/main/resources/data/the_bumblezone)
 
-The ID for the dimension is **the_bumblezone:the_bumblezone** if you need it. And if you need to see the lang file for this mod for translations, check out the [en_us.json file here](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20.x-Arch/common/src/main/resources/assets/the_bumblezone/lang/en_us.json).
+The ID for the dimension is **the_bumblezone:the_bumblezone** if you need it. And if you need to see the lang file for this mod for translations, check out the [en_us.json file here](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/assets/the_bumblezone/lang/en_us.json).
 
 
 ***
