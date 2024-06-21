@@ -79,6 +79,8 @@
 - The [`the_bumblezone:essence/arena_does_not_replace`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/essence/arena_does_not_replace.json) block tag can be used if you have a new graves mod whose block is getting lost when the arena event ends. Add the block to the tag and the blocks when places during the event will persistent to even after the event is over and arena despawns.
 
 - The Sanctums themselves has a ton of tags for customizing what flowers, logs and leaves show up in them per sanctum type. See this folder for all options: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sempiternal_sanctum](https://github.com/TelepathicGrunt/Bumblezone/tree/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/blocks/sempiternal_sanctum)
+
+- The rewards given when beating a Sempiternal Sanctum's arena can be increased or changed by datapack overriding the arena loot table files here: [https://github.com/TelepathicGrunt/Bumblezone/tree/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards](https://github.com/TelepathicGrunt/Bumblezone/tree/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards) 
 </blockquote></details>
 
 <details>
