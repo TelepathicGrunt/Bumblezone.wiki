@@ -488,7 +488,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/c479c6a1-c06e-42c4-ab5f-845435bb9652" width="200" />
 
-- An endgame item only obtainable by defeating the red Sempiternal Sanctum's event!
+- An endgame item only obtainable by defeating the red Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/red_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/red_arena_victory.json)
 
 - Holding this item in offhand will highlight 4 nearby hostile mobs in red. Killing them will grant you Strength status effect and it will highlight more hostile mobs nearby
  (never more than 4 at a time). Each highlighted kill makes Strength effect stronger and maxes out at Strength 16 after killing 7 highlighted mobs! This makes this a powerful boss destroyer weapon if the boss summons minions around as at the last stage, every hit is a super blow! You can change how many rage levels there are and how high Strength level each rage level grants by editing the `ragingEssenceStrengthLevels` config option.
@@ -507,7 +507,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/64cdf2e8-ab13-4b97-8b4e-957f4e23dcef" width="200" />
 
-- An endgame item only obtainable by defeating the yellow Sempiternal Sanctum's event!
+- An endgame item only obtainable by defeating the yellow Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/yellow_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/yellow_arena_victory.json)
 
 - Holding this item in offhand while being in a spot with sky brightness 13 or above (basically in view of the sky) will grant you Regeneration 1, Saturation 1, Speed 1, Haste 2, and Damage Resistance 2. It will also slowly heal your armor durability as well over time!
 
@@ -525,7 +525,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/64e2a449-254f-4029-8f37-35e2bc9bd8fa" width="200" />
 
-- An endgame item only obtainable by defeating the green Sempiternal Sanctum's event!
+- An endgame item only obtainable by defeating the green Sempiternal Sanctum's event Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/green_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/green_arena_victory.json)
 
 - Holding this item in offhand will grow crops and saplings nearby, revive Dead Buch into a random sapling, heal mobs tamed by you, and heal other mobs or players on the same team as you! Also, will cure Poison and Wither effect from the healed mobs. It will also cure Poison and Wither effect from the player themselves too. 
 
@@ -555,7 +555,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/90c7c1e2-7c6e-413f-9c0f-85a46b2b8c22" width="200" />
 
-- An endgame item only obtainable by defeating the blue Sempiternal Sanctum's event!
+- An endgame item only obtainable by defeating the blue Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/blue_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/blue_arena_victory.json)
 
 - Holding this item in offhand will make mobs nearby no longer get angry at you! (Let me know if a modded mob still attacks you while this essence is active)
 
@@ -573,7 +573,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b442854a-8e1f-474e-a34e-560d8726a22c" width="200" />
 
-- An endgame item only obtainable by defeating the purple Sempiternal Sanctum's event!
+- An endgame item only obtainable by defeating the purple Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/purple_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/purple_arena_victory.json)
 
 - Holding this item in offhand will highlight mobs and outline certain block entities near you! Allowing you to see what monster is nearby or hidden chests or suspicious blocks! 
 
@@ -614,7 +614,7 @@ The block tags you can edit are these. Disable highlight tag overrides all tags 
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2fae4c59-26a6-4834-9cff-cf00f44e4c88" width="200" />
 
-- An endgame item only obtainable by defeating the white Sempiternal Sanctum's event!
+- An endgame item only obtainable by defeating the white Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/white_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/white_arena_victory.json)
 
 - Holding this item in offhand will make dying not kill you and instead teleport you back to your respawn point with all health restored, hunger bar filled, neutral and negative status effects removed, and fire removed. Will work in hardcore worlds too!
 
