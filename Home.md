@@ -59,6 +59,8 @@
 
 - **[Music](https://github.com/TelepathicGrunt/Bumblezone/wiki/Music-%E2%99%AB)**
 
+- **[Mod Compatibility (1.21)](https://github.com/TelepathicGrunt/Bumblezone/wiki/Mod-Compatibility-%F0%9F%A4%9D-(1.21))**
+
 - **[Mod Compatibility (1.20.1-1.20.4)](https://github.com/TelepathicGrunt/Bumblezone/wiki/Mod-Compatibility-%F0%9F%A4%9D-(1.20.1-%E2%80%90-1.20.4))**
 
 - **[Mod Compatibility (1.19.2)](https://github.com/TelepathicGrunt/Bumblezone/wiki/Mod-Compatibility-%F0%9F%A4%9D-(1.19.2))**
