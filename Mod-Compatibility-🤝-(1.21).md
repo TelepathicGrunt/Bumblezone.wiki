@@ -162,6 +162,12 @@
 - Honey Slime will now pickup and hold an item until death!
 </blockquote></details>
 
+<details>
+<summary><b>Friends and Foes - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-forge</a></b></summary><blockquote>
+
+- Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
+</blockquote></details>
+
 </blockquote></details>
 
 
@@ -195,6 +201,12 @@
 
 <br/>
 - They added support for when eating Bumblezone items!
+</blockquote></details>
+
+<details>
+<summary><b>Friends and Foes - <a href="https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt">https://www.curseforge.com/minecraft/mc-mods/friends-and-foes-quilt</a></b></summary><blockquote>
+
+- Bumblezone items will now appear in Friends and Foes's Beekeeper Villager's trades! This can be turned off in Bumblezone's mod compat config.
 </blockquote></details>
 
 </blockquote></details>
