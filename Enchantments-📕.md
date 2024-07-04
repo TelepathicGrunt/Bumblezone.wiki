@@ -42,11 +42,11 @@
 
   - Additional mobs can be made immune to this effect by adding them to the [the_bumblezone:paralyzed/immune](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/paralyzed/immune.json) entity type tag. Can add `minecraft:player` to the tag to make players immune to Paralyzed effect.
 
-- Has a lower chance of paralyzing if the mob has more health remaining with 10% chance at its lowest.
+  - Has a lower chance of paralyzing if the mob has more health remaining with 10% chance at its lowest.
 
-- Every hit that does not cause paralysis will increase the chance of the next hit causing paralysis.
+  - Every hit that does not cause paralysis will increase the chance of the next hit causing paralysis.
 
-- Maximum possible duration for Paralyzed effect can be set with the `paralyzedMaxTickDuration` config option. Note, actions that re-apply Paralyzed effect will refresh the timer for it. 
+  - Maximum possible duration for Paralyzed effect can be set with the `paralyzedMaxTickDuration` config option. Note, actions that re-apply Paralyzed effect will refresh the timer for it. 
 
 - If on Stinger Spear, it'll cost 4 durability every time the spear hits a mob that is not immune to Paralyzed effect.
 </blockquote></details>
