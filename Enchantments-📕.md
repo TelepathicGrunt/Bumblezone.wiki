@@ -34,7 +34,9 @@
 
   - Other items can be added to [`the_bumblezone:enchantable/neurotoxins`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/neurotoxins.json) item tag
 
-- Max enchantment level is **2**! The max level for the enchantment can be raised or lowered by editing the `neurotoxinMaxLevel` config option. Note, existing items with higher Neurotoxin levels will not be retroactively fixed to be a lower level.
+- Max enchantment level is **2**!
+
+  - The max level for the enchantment can be raised or lowered by editing the `neurotoxinMaxLevel` config option. Note, existing items with higher Neurotoxin levels will not be retroactively fixed to be a lower level.
 
 - Will cause the weapon to have a chance of causing Paralyzed Effect on non-undead mobs for **5** seconds per enchantment level. Also will not apply Paralyzed Effect on Iron Golem and Snow Golem.
 
