@@ -3,17 +3,20 @@
 <details>
 <summary><b>Comb Cutter</b></summary><blockquote>
 
-- Can be applied to Swords and Shears
+- Can be applied to Swords and Shears. (Other items can be added to [`the_bumblezone:enchantable/comb_cutter`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/comb_cutter.json) item tag)
 
 - Only 1 level but will make the tool mine all comb based blocks super fast! It will also mine wax, hive, and nest blocks slightly faster.
 
 - Can be used to double the Honeycomb output from Beehives and Bee Nests.
+
 </blockquote></details>
 
 <details>
 <summary><b>Potent Poison</b></summary><blockquote>
 
-- Can be applied to all trident-like items including Stinger Spear. (Max enchantment level is 3)
+- Can be applied to all trident-like items including Stinger Spear. (Other items can be added to [`the_bumblezone:enchantable/potent_poison`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/potent_poison.json) item tag)
+
+- Maximum level is 3 for this enchantment.
 
 - When the weapon hits a non-undead mob, it inflicts a nasty poison effect on them. 
 
@@ -23,7 +26,7 @@
 <details>
 <summary><b>Neurotoxins</b></summary><blockquote>
 
-- Only applies to Stinger Spear item. 
+- Only applies to Stinger Spear item. (Other items can be added to [`the_bumblezone:enchantable/neurotoxins`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/neurotoxins.json) item tag)
 
 - Max enchantment level is **2**! The max level for the enchantment can be raised or lowered by editing the `neurotoxinMaxLevel` config option. Note, existing items with higher Neurotoxin levels will not be retroactively fixed to be a lower level.
 
