@@ -473,7 +473,7 @@
 
   - (1.20+) Allows usage of endgame Bumblezone Essence items. Their abilities are now usable by the player.
 
-- The Essence of the Bees effect will persist through death. (Can be set to be lost on death by editing the keepEssenceOfTheBeesOnRespawning config option)
+- The Essence of the Bees effect will persist through death.
 
 - If you forget if you have this essence active, do this command in the chat: **\bumblezone_read_self_data is_bee_essenced**<br />&nbsp;For op players, you can use the **\bumblezone_read_data** and **\bumblezone_modify_data** commands to see or change the essence data of other players.
 
