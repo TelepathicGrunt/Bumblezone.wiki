@@ -28,6 +28,8 @@
 - Works on many waterloggable blocks to make them waterlogged with vanilla Water even if they only support vanilla Water. 
 
 - Attempting to place the Sugar Water into Nether or other dimensions that disallows Water will empty the Sugar Water Bucket and spawn a Sugar item at the spot instead of the fluid. The Sugar drop is controlled by this loot table if you want to change the drops: [the_bumblezone:fluids/sugar_water_evaporates](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/fluids/sugar_water_evaporates.json)
+
+- (1.20.1 and newer) Placing Sugar Water above Dripstone will make the Dripstone fill a Cauldron below with Water!
 </blockquote></details>
 
 <details>
