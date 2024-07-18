@@ -1,6 +1,23 @@
 # New blocks and fluids with lots of uses! 🧱
 
 <details>
+<summary><b>Sugar Water</b></summary><blockquote>
+
+<img src="https://github.com/user-attachments/assets/9ba7acd6-6428-4222-8291-d6c9d04ce341" width="400" />
+
+- A Water-like block found commonly in Bumblezone! It has nearly all the traits of normal Water down to allowing fishing, have Bubble Columns from Soul Sand/Magma Blocks, hydrate Farmland, keeps Coral alive, and in 1.20.1 or newer is when it works with Dripstone to create Water Cauldrons below, and more! 
+
+- Speeds up the growth of Sugar Cane when placed next to it! The effect stacks for the Sugar Cane for every adjacent Sugar Water next to it up to 4.
+
+- Reacts with Lava to be a renewable source of Sugar Water Cobblestone or Sugar Water Stone which is used in some Bumblezone recipes.
+
+- Sugar Water Bottle is made when using Glass Bottle on this fluid. And Sugar Water Bucket is obtained by using a Bucket on Sugar Water source block or crafting a Water Bucket with 1 Sugar. Can be used to move the water around. Normal Water can be turned into Sugar Water when it is touching Glistering Honey Crystal or when Honey Crystal is waterlogged.
+
+- Attempting to place the Sugar Water into Nether or other dimensions that disallows Water will empty the Sugar Water Bucket and spawn a Sugar item at the spot instead of the fluid. The Sugar drop is controlled by this loot table if you want to change the drops: [the_bumblezone:fluids/sugar_water_evaporates](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/fluids/sugar_water_evaporates.json)
+
+</blockquote></details>
+
+<details>
 <summary><b>Honey Fluid</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/1bc999ee-346e-4971-8fbc-41e808c52b28" width="400" />
