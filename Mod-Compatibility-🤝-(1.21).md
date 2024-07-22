@@ -5,6 +5,8 @@
 <details>
 <summary><b>Neoforge/Forge mods:</b></summary><blockquote>
 
+- [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) when using a spell with **Blink**. **Projectile + Blink** will work. **Orbit + Sensitive + Blink** will work. **Touch + Blink** will work if crouch clicking Beehive/Bee Nest. **Underfoot + Blink** will also work if standing on Beehive/Bee Nest. The projectiles are controlled by [the_bumblezone:dimension_teleportation/teleport_projectiles](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/dimension_teleportation/teleport_projectiles.json) entity type tag. Touch and Underfoot are controlled by [the_bumblezone:dimension_teleportation/item_right_clicked_beehive](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/dimension_teleportation/item_right_clicked_beehive.json) item tag only if player is holding the tagged spell books.
+
 - [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism)'s Meka Tool with Teleporting Module will teleport players to Bumblezone if used on Beehive/Bee Nest block.
 
 - [Xtra Arrows](https://www.curseforge.com/minecraft/mc-mods/xtra-arrows)'s Ender Arrow variants when shot at Beehive/Bee Nest block or tagged entity
@@ -199,6 +201,14 @@
 
 <br/>
 
+</blockquote></details>
+
+<details>
+<summary><b>Potion of Bees - <a href="https://www.curseforge.com/minecraft/mc-mods/potion-of-bees">https://www.curseforge.com/minecraft/mc-mods/potion-of-bees</a></b></summary><blockquote>
+
+- Bee potions can be used to revive Empty Honeycomb Brood Blocks into the living larva form! Can be done by hand or with dispensers.
+
+- Splash will revive brood blocks in a 3x3x3 area. Lingering will revive brood blocks in a 7x7x7 area.
 </blockquote></details>
 
 <details>
