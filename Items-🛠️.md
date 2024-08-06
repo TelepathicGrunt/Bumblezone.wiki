@@ -250,7 +250,7 @@
 
 - Can be crafted from 1 Bee Stinger and 2 Sticks in a line in any direction in Crafting Table
 
-- Can be repaired by Bee Stinger or Flint. (Repair items can be changed with a datapack overriding the [the_bumblezone:repair_items/stinger_spear](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/stinger_spear.json) item tag)
+- Can be repaired by Bee Stinger or Flint. (Repair items can be changed with a datapack overriding the [`the_bumblezone:repair_items/stinger_spear`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/stinger_spear.json) item tag)
 
 - Inflicts short weak poison on any non-undead mob it hits. The poison can be greatly boosted with the Potent Poison enchantment. 
 
@@ -258,7 +258,7 @@
 
 - Has 1 dedicated enchantment for it called Neurotoxins that can paralyze non-undead mobs. See Enchantment section for more info.
 
-- (1.21+) Use the `the_bumblezone:enchantables/stinger_spear_forced_disallowed` enchantment tag to allow preventing unwanted enchantments on Stinger Spear.
+- (1.21+) Use the [`the_bumblezone:enchantables/stinger_spear_forced_disallowed`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/enchantables/stinger_spear_forced_disallowed.json) enchantment tag to allow preventing unwanted enchantments on Stinger Spear.
 </blockquote></details>
 
 <details>
@@ -614,7 +614,9 @@ The block tags you can edit are these. Disable highlight tag overrides all tags 
 
 - [`the_bumblezone:essence/knowing/block_forced_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_forced_highlighting.json)
 
-- [`the_bumblezone:essence/knowing/prevent_displaying_name`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/prevent_displaying_name.json)
+This structure tag lets you hide certain structures from displaying their name on screen when using this item:
+
+- [`the_bumblezone:essence/knowing/prevent_displaying_name`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/worldgen/structure/essence/knowing/prevent_displaying_name.json)
 
 - The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
