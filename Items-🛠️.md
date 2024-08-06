@@ -257,6 +257,8 @@
 - This item can be enchanted with Impaling, Loyalty, Potent Poison, Neurotoxins, Smite, Unbreaking, Mending, and Curse of the Vanishing! If it has Neurotoxin enchantment on, it'll cost 4 durability every time the spear hits a mob that is not immune to Paralyzed effect.
 
 - Has 1 dedicated enchantment for it called Neurotoxins that can paralyze non-undead mobs. See Enchantment section for more info.
+
+- (1.21+) Use the `the_bumblezone:enchantables/stinger_spear_forced_disallowed` enchantment tag to allow preventing unwanted enchantments on Stinger Spear.
 </blockquote></details>
 
 <details>
@@ -607,6 +609,12 @@ The block tags you can edit are these. Disable highlight tag overrides all tags 
  - [`the_bumblezone:essence/knowing/block_entity_forced_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_entity_forced_highlighting.json)
 
  - [`the_bumblezone:essence/knowing/block_entity_prevent_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_entity_prevent_highlighting.json)
+
+- [`the_bumblezone:essence/knowing/block_disable_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_disable_highlighting.json)
+
+- [`the_bumblezone:essence/knowing/block_forced_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_forced_highlighting.json)
+
+- [`the_bumblezone:essence/knowing/prevent_displaying_name`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/prevent_displaying_name.json)
 
 - The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
