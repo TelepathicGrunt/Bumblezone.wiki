@@ -28,6 +28,10 @@
 - [AdventureZ](https://www.curseforge.com/minecraft/mc-mods/adventurez)'s Prime Eye thrown at Beehive/Bee Nest block or tagged entity
 
 - [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees)'s Bee Helmet when worn by an entity will teleport anyone that throws a tagged projectile at the top half of the armor wearer. (Also works with Armor Stands) And throwing an tagged projectile at a Bee Hive mob will teleport players to Bumblezone dimension! 
+
+- [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge)'s Earthdiver Spear when right clicking Beehive/Bee Nest block or tagged entity. Their Charged Ender Pearl also works when thrown at Beehive/Bee Nest block or tagged entity.
+
+- [Mutant Monsters](https://www.curseforge.com/minecraft/mc-mods/mutant-monsters)'s Endersoul Hands when crouch right clicking Beehive/Bee Nest block or tagged entity.
 </blockquote></details>
 
 <details>
@@ -46,6 +50,10 @@
 - [AdventureZ](https://www.curseforge.com/minecraft/mc-mods/adventurez)'s Prime Eye thrown at Beehive/Bee Nest block or tagged entity
 
 - [MC Dungeons Armors](https://www.curseforge.com/minecraft/mc-mods/mcda)'s Bee Armor when worn by an entity will teleport anyone that throws a tagged projectile at the armor wearer. (Also works with Armor Stands)
+
+- [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction)'s Earthdiver Spear when right clicking Beehive/Bee Nest block or tagged entity. Their Charged Ender Pearl also works when thrown at Beehive/Bee Nest block or tagged entity.
+
+- [Mutant Monsters](https://www.curseforge.com/minecraft/mc-mods/mutant-monsters)'s Endersoul Hands when crouch right clicking Beehive/Bee Nest block or tagged entity.
 
 </blockquote></details>
 
