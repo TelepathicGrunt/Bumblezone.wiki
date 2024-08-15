@@ -11,12 +11,20 @@
 
 - [Xtra Arrows](https://www.curseforge.com/minecraft/mc-mods/xtra-arrows)'s Ender Arrow variants when shot at Beehive/Bee Nest block or tagged entity
 
+- [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge)'s Earthdiver Spear when right clicking Beehive/Bee Nest block or tagged entity. Their Charged Ender Pearl also works when thrown at Beehive/Bee Nest block or tagged entity.
+
+- [Mutant Monsters](https://www.curseforge.com/minecraft/mc-mods/mutant-monsters)'s Endersoul Hands when crouch right clicking Beehive/Bee Nest block or tagged entity.
+
 </blockquote></details>
 
 <details>
 <summary><b>Fabric/Quilt mods:</b></summary><blockquote>
 
 - [Xtra Arrows](https://www.curseforge.com/minecraft/mc-mods/xtra-arrows)'s Ender Arrow variants when shot at Beehive/Bee Nest block or tagged entity
+
+- [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction)'s Earthdiver Spear when right clicking Beehive/Bee Nest block or tagged entity. Their Charged Ender Pearl also works when thrown at Beehive/Bee Nest block or tagged entity.
+
+- [Mutant Monsters](https://www.curseforge.com/minecraft/mc-mods/mutant-monsters)'s Endersoul Hands when crouch right clicking Beehive/Bee Nest block or tagged entity.
 
 </blockquote></details>
 
