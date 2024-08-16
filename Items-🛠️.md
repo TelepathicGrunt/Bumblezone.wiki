@@ -479,7 +479,7 @@
 
 - The Essence of the Bees effect will persist through death.
 
-- If you forget if you have this essence active, do this command in the chat: **\bumblezone_read_self_data is_bee_essenced**<br /><br />&nbsp;For op players, you can use the **\bumblezone_read_data** and **\bumblezone_modify_data** commands to see or change the essence data of other players.
+- If you forget if you have this essence active, do this command in the chat: **\bumblezone_read_self_data is_bee_essenced**<br /><br />For op players, you can use the **\bumblezone_read_data** and **\bumblezone_modify_data** commands to see or change the essence data of other players.
 
 - In 1.20+, this item should not burn in lava/fire just like Netherite Armor
 
