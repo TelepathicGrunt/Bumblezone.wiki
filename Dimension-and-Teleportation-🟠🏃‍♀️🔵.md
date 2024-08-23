@@ -16,6 +16,8 @@
 
 - (1.20+) Snow Golems will melt in this dimension because beehives are usually roughly 95°F!
 
+- (1.20+) You can use the `/bumblezone_teleport <entity>` op command to teleport living entities to and from Bumblezone dimension! The command will check if entity is not in Bumblezone and if not, teleport them to it. And if the entity is already in Bumblezone, will teleport them out. This is using the beehive teleporting mechanics behind the scenes. 
+
 - **Mod Compat Bonus:** Enderpearls thrown at entities/Armor Stands wearing certain mod's Bee Nest/Beehive armor or thrown at mobs that have Bee Nests in their model can also teleport you into Bumblezone dimension! There's some compat with other mod's teleporting projectiles, teleporting enchantments, and teleporting item right click behaviors so check out the Mod Compat section on the sidebar for what mod teleportation methods is known to work to send you to Bumblezone! This behavior is controlled by the following tags which you can configure to work with more mod's items or projectiles:
 
 
