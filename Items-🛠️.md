@@ -37,7 +37,7 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222828002-5e82d487-1308-4610-aca4-77185b231cf1.png" width="200" />
 
-- A sticky delicious fluid that can be crafted from 1 Empty Bucket + 4 Honey Bottles. Can also be reversed by crafting 1 Honey Bucket + 4 Glass Bottle together back into 4 Honey Bottles.
+- A sticky delicious fluid that can be crafted from 1 Empty Bucket + 4 Honey Bottles. Can also be reversed by crafting 1 Honey Bucket + 4 Glass Bottle together back into 4 Honey Bottles. Same for 1 Honey Block + 1 Empty Bucket and can be reversed!
 
 - Can place Honey Fluid anywhere and can also be obtained by using a Empty Bucket on a Honey Fluid source block. (Works with Dispensers too)
 
