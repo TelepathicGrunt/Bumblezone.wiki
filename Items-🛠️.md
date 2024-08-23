@@ -258,7 +258,7 @@
 
 - Has 1 dedicated enchantment for it called Neurotoxins that can paralyze non-undead mobs. See Enchantment section for more info.
 
-- (1.21+) Use the [`the_bumblezone:enchantables/stinger_spear_forced_disallowed`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/enchantables/stinger_spear_forced_disallowed.json) enchantment tag to allow preventing unwanted enchantments on Stinger Spear.
+- (1.21+) Use the [`the_bumblezone:enchantables/stinger_spear_forced_disallowed`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/enchantables/stinger_spear_forced_disallowed.json) enchantment tag to prevent unwanted enchantments on Stinger Spear. And use [`the_bumblezone:enchantables/stinger_spear_extra_allow`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/enchantables/stinger_spear_extra_allow.json) to allow extra enchantments on the spear!
 </blockquote></details>
 
 <details>
