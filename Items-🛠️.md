@@ -64,7 +64,9 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/f123579f-5325-44f6-9841-3bcab2c678cf" width="200" />
 
-- Obtainable by completing The Queen's Desire advancements you get from the Bee Queen. When you finished all the The Queen's Desire advancements, you can double right click the Bee Queen to reset this advancement line to repeat for more Royal Jelly bottles!
+- Obtainable by completing The Queen's Desire advancements you get from the Bee Queen as each advancement will give one Royal Jelly Bottle. The advancements unlock when you first trade with the Bee Queen. When you finished all the The Queen's Desire advancements, you can double right click the Bee Queen to reset this advancement line to repeat for more Royal Jelly Bottles!
+
+- Very rarely appears in Honey Cocoons in Sempiternal Sanctums structures.
 
 - Drinking this item will restore huge amounts of Hunger and gives Speed Boost 2, Jump Boost 4, Slow Falling 1, and Beenergized 2!
 
