@@ -7,7 +7,9 @@
 
   - Other items can be added to [`the_bumblezone:enchantable/comb_cutter`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/comb_cutter.json) item tag.
 
-- Only 1 level but will make the tool mine all comb based blocks super fast! It will also mine wax, hive, and nest blocks slightly faster.
+- Will make the tool mine all comb based blocks super fast! It will also mine wax, hive, and nest blocks slightly faster.
+
+- Level 2 Comb Cutter will not show in Enchanting Table so either use Max Tier Crystalline Flower or combine 2 Level 1 Comb Cutters. Level 2 mines combs at an absurd speed.
 
 - Can be used to double the Honeycomb output from Beehives and Bee Nests.
 
