@@ -12,4 +12,4 @@
 
 - Note, it might be best to play with a mod like [Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements) to make the advancement screen bigger and easier to view! (Note, image below is stitched together)
 
-![image](https://github.com/user-attachments/assets/6455d2a5-5da5-44bf-8319-0e141b289e47)
+![image](https://github.com/user-attachments/assets/6a37d878-6505-4c29-a8f8-9599394369d3)
