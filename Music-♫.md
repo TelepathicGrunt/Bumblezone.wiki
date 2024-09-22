@@ -29,7 +29,7 @@ All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to all
 - **Drowning in Despair by Punpudle** <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/9bf6857c-21d6-45a9-a429-c9a278cad5bc" height="36" />
   - This heavy feeling song will play when attempting to do the blue Sempiternal Sanctum's arena event. You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor or Gazebuzz Cluster structure might have it too!
 
-- **Beenna Box by Punpudle** <img src="https://github.com/user-attachments/assets/d587ce53-9792-4deb-b111-8fa180c208a1" height="36" />
+- **Beenna Box by Punpudle** <img src="https://github.com/user-attachments/assets/d8a6b46a-a132-4943-b427-a1e030137639" height="36" />
   - This motivating song will play when attempting to do the red Sempiternal Sanctum's arena event. You can get a Music Disc of the song from Wandering Traders to play in Jukeboxes! Sometimes the Dance Floor or Gazebuzz Cluster structure might have it too!
 
 - **A Last First Last by Punpudle** <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/af027d81-7ca3-4f93-83e6-677af3bda8fa" height="36" />
