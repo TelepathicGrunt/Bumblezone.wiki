@@ -33,7 +33,7 @@
 
 ## **🐝 WHAT DOES THIS MOD ADD IN LATEST VERSIONS? 🐝**
 
-![An image that organizes and shows off all of the items and blocks that The Bumblezone has added](https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/67da5c23-0e47-4d12-8918-2e99831cc9b6)
+![An image that organizes and shows off all of the items and blocks that The Bumblezone has added](https://github.com/user-attachments/assets/61ccdfdf-58a0-447b-91d7-5f7f1ebe5b78)
 
 <u><b>Latest version info. Click the links below to see the page categories or check out the sidebar as well!</b></u>
 
