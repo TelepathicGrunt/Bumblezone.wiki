@@ -156,6 +156,8 @@
 - A fancy place of gatherings! Wonder what bees celebrate here...
 
 - Fly your way between the many plaforms and see what puzzles and loot you can salvage here!
+
+- You may find Bumblezone exclusive Music Discs one some uncommon platforms! Sometime a different mod's Music Disc might spawn. Search `$the_bumblezone:structures/dance_floor_music_discs` (will be fixed soon) in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all Music Discs that can spawn in Gazebuzz Cluster structure in-game!
 </blockquote></details>
 
 <details>
@@ -292,7 +294,9 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222783038-dccfaea4-f6ab-4767-96a5-70dfc906c13b.png" width="525" />
 
-- A tiny stage ready for some grooving to happen! You will usually find Bumblezone exclusive Music Disc next to a Jukebox on the DJ platform. Sometime a different mod's Music Disc might spawn. And don't forget to check out the wardrobe behind you for a good costume to wear during the party! Search `$the_bumblezone:structures/dance_floor_music_discs` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all Music Discs that can spawn in Dance Floor structure in-game!
+- A tiny stage ready for some grooving to happen! Check out the wardrobe behind you for a good costume to wear during the party!
+
+- You will usually find Bumblezone exclusive Music Disc next to a Jukebox on the DJ platform. Sometime a different mod's Music Disc might spawn.  Search `$the_bumblezone:structures/dance_floor_music_discs` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all Music Discs that can spawn in Dance Floor structure in-game!
 </blockquote></details>
 
 <details>
