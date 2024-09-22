@@ -149,6 +149,48 @@
 </blockquote></details>
 
 <details>
+<summary><b>(1.20+) Gazebuzz Cluster</b></summary><blockquote>
+
+<img src="https://github.com/user-attachments/assets/6891f6ff-2058-4822-8d6d-2bbb43530e76" width="525" />
+
+- A fancy place of gatherings! Wonder what bees celebrate here...
+
+- Fly your way between the many plaforms and see what puzzles and loot you can salvage here!
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Goliath Honey Fountain</b></summary><blockquote>
+
+<img src="https://github.com/user-attachments/assets/df04100f-dad8-4fe4-88dd-a49faa21d78a" width="525" />
+
+- Flowing like a raging river, this fountain of honey is a magnificant sight to behold!
+
+- Some say there's a hidden entrance to the interior but none could find it!
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Mite Fortress</b></summary><blockquote>
+
+<img src="https://github.com/user-attachments/assets/a5007594-9c74-4f27-b083-d2c2a4830c15" width="525" />
+
+- The evil Endmites have created a rift to flood the bee's dimension with endless waves of mites! This fortress has held up for years against the bee's attempt to purge this incursion!
+
+- One of the harder structures to clear out and oot. Be careful as there are many spawners!
+</blockquote></details>
+
+<details>
+<summary><b>(1.20+) Phantasm Aviary</b></summary><blockquote>
+
+<img src="https://github.com/user-attachments/assets/affa6410-9b02-4a55-964f-29a010dffb3f" width="525" />
+
+- A massive hanging building that houses and breeds Phantoms! Makes one wonder what Bees could've been doing with Phantoms...
+
+- Check every nook and cranny from some ores!
+
+- Special thanks to Biban_Auriu for donating this structure for Bumblezone to use!
+</blockquote></details>
+
+<details>
 <summary><b>(1.20+) Ancient Hoops</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/5fa9d927-1bbb-434f-804e-25068cd2ab0e" width="525" />
