@@ -175,7 +175,7 @@
 
 - The evil Endmites have created a rift to flood the bee's dimension with endless waves of mites! This fortress has held up for years against the bee's attempt to purge this incursion!
 
-- One of the harder structures to clear out and oot. Be careful as there are many spawners!
+- One of the harder structures to clear out and loot. Be careful as there are many spawners!
 </blockquote></details>
 
 <details>
