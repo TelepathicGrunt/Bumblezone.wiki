@@ -66,6 +66,10 @@
 
 - A mob that is exactly like the vanilla Bee in all of its behavior except for the fact that Variant bees have different skins! There are 16 skins currently.
 
+- When bred, the offspring with be the same variant as one of its parent.
+
+- Can be bred with vanilla Bees! The offspring will be randomly chosen to be either a normal Bee or Variant Bee.
+
 - Because this is a custom mob, the variant's types are exposed by a "variant" string tag in their nbt so pack makers can detect what variant a player interacts with.
 
 - You can add or remove variants to spawn by editing the [variantBeeTypes config entry](https://github.com/TelepathicGrunt/Bumblezone/blob/9ce0f5bc94bfc0a8f4d3326b4b1cbfc96bc90fcd/common/src/main/java/com/telepathicgrunt/the_bumblezone/configs/BzGeneralConfigs.java#L7-L18) (Server config takes priority over client's). Be sure to add new bee textures to these files for the new bee variant you added to spawn with the textures it needs!
