@@ -57,6 +57,8 @@
 
   - [`the_bumblezone:rootmin/targets`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/rootmin/targets.json)
 
+- Rootmins can be "tamed" by using a Name Tag on them! Once named, they are owned by that player and will not shoot that specific owner player anymore. The tamed Rootmin will also now try to shoot at any monster that is not owned by the Rootmin's owner and is not tagged `the_bumblezone:rootmin/forced_do_not_target`.
+
 </blockquote></details>
 
 <details>
