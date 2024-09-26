@@ -157,7 +157,7 @@
 
 - Fly your way between the many plaforms and see what puzzles and loot you can salvage here!
 
-- You may find Bumblezone exclusive Music Discs one some uncommon platforms! Sometime a different mod's Music Disc might spawn. Search `$the_bumblezone:structures/dance_floor_music_discs` (will be fixed soon) in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all Music Discs that can spawn in Gazebuzz Cluster structure in-game!
+- You may find Bumblezone exclusive Music Discs one some uncommon platforms! Sometime a different mod's Music Disc might spawn. Search `$the_bumblezone:structures/gazebuzz_cluster_music_discs` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a>, and <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> to see all Music Discs that can spawn in Gazebuzz Cluster structure in-game!
 </blockquote></details>
 
 <details>
