@@ -537,7 +537,7 @@
 
 - An endgame item only obtainable by defeating the green Sempiternal Sanctum's event Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/green_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/green_arena_victory.json)
 
-- Holding this item in offhand will grow crops and saplings nearby, revive Dead Buch into a random sapling, heal mobs tamed by you, and heal other mobs or players on the same team as you! Also, will cure Poison and Wither effect from the healed mobs. It will also cure Poison and Wither effect from the player themselves too. 
+- Holding this item in offhand will grow crops and saplings nearby, revives Dead Bush into a random sapling, heal mobs tamed by you, and heal other mobs or players on the same team as you! Also, will cure Poison and Wither effect from the healed mobs. It will also cure Poison and Wither effect from the player themselves too. 
 
 - It has 1000 use before it is depleted and needs 10 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past.
 
