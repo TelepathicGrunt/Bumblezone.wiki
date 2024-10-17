@@ -518,7 +518,7 @@
 <details>
 <summary><b>Spectrum - <a href="https://www.curseforge.com/minecraft/mc-mods/spectrum">https://www.curseforge.com/minecraft/mc-mods/spectrum</a></b></summary><blockquote>
 
-- Using the Potion Brewing Workshop, you can brew potions using Bumblezone's ingredients! The Bumblezone potion recipes here are the same as Brewing Stand's.
+- Using the Potion Brewing Workshop, you can brew Luck and Long Poison potions using Bumblezone's ingredients! The Bumblezone potion recipes here are the same as Brewing Stand's.
   
 - All 6 Bumblezone end-game essence items can be converted into 25000 ink of the same color.
 
