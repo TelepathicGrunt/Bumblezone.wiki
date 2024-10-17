@@ -518,17 +518,11 @@
 <details>
 <summary><b>Spectrum - <a href="https://www.curseforge.com/minecraft/mc-mods/spectrum">https://www.curseforge.com/minecraft/mc-mods/spectrum</a></b></summary><blockquote>
 
-- Using the Potion Brewing Workshop, you can brew potions using Bumblezone's ingredients!
-  
-  - Luck Potion from Nether Wart, Glistering Honey Crystal, and 2 Light Blue Ink.
-  
-  - Paralyzed Potion from Nether Wart, Bee Soup, and 2 Yellow Ink.
-  
-  - Long Poison Potion from Nether Wart, Bee Stinger, and 2 Pink Ink.
+- Using the Potion Brewing Workshop, you can brew potions using Bumblezone's ingredients! The Bumblezone potion recipes here are the same as Brewing Stand's.
   
 - All 6 Bumblezone end-game essence items can be converted into 25000 ink of the same color.
 
-- Titration Barrel can turn 2 Honeycombs, 4 Honey Crystal Shards, and Royal Jelly Fluid into 4 Crown Jewel beverage that gives Swiftness, Beenergized, Strength, Slowness, and Paralyzed effects.
+- Titration Barrel can turn 2 Honeycombs, 4 Honey Crystal Shards, and Royal Jelly Fluid into 4 Crown Jewel beverage that can give Swiftness, Beenergized, Strength, Slowness, and Paralyzed effects depending on how long it was brewing and how many extra ingredients you add.
 
 </blockquote></details>
 
