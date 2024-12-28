@@ -120,7 +120,11 @@
 
 <img src="https://user-images.githubusercontent.com/40846040/222837791-3902ae12-d4a6-4525-ba9f-4a11ad5fb452.png" width="300" />
 
-- A massive passive Bee that wants to trade! Right click while holding items or drop items in front of the Queen Bee to trade. Try trading various items to see what kind of items are possible to receive based what you give! Seriously, there's a lot of possible lists of items you can get but only when you trade certain items. You can add more trades by adding json file to this folder in a datapack: [\data\the_bumblezone\bz_bee_queen_trades](https://github.com/TelepathicGrunt/Bumblezone/tree/1.21-Arch/common/src/main/resources/data/the_bumblezone/bz_bee_queen_trades)
+- Bee Queens can be found in Throne Pillar structure only. You can find Throne Pillars by getting a special Honey Compass from the Cell Maze, Battle Cubes, or Honitel structures. This kind of Honey Compass will say it is locked onto the closest Throne Pillar structure.
+
+  - If you go to a Throne Pillar that does not have a Bee Queen, the compasses locating the structure will respawn the Bee Queen. (Note, the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass) This is controlled by the `beeQueenRespawning` config option.
+
+- This is a massive passive Bee that wants to trade! Right click while holding items or drop items in front of the Queen Bee to trade. Try trading various items to see what kind of items are possible to receive based what you give! Seriously, there's a lot of possible lists of items you can get but only when you trade certain items. You can add more trades by adding json file to this folder in a datapack: [\data\the_bumblezone\bz_bee_queen_trades](https://github.com/TelepathicGrunt/Bumblezone/tree/1.21-Arch/common/src/main/resources/data/the_bumblezone/bz_bee_queen_trades)
 
   - NOTE, for 1.20.6 and below, the reward part of the JSON cannot support item NBT. Only in 1.21 and newer are components supported in itemstack rewards. (Components being the replacement for nbt) Please see here for the older format: [\data\the_bumblezone\bz_bee_queen_trades](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/bz_bee_queen_trades)
 
@@ -135,10 +139,6 @@
   - After the advancement line is finished, visit the Bee Queen and right click to reset that advancement line to retry for the same rewards! It is like a replay-able quest!
 
   - If you need to see your progress towards certain Queen Desire Advancements, run these commands in the chat (replace the x with whatever shows up in autocomplete): **/bumblezone_read_self_data queen_desire_xxxxxxxx**<br />&nbsp;For op players, you can use the **/bumblezone_read_data** commands to see the queen desire progress of other players if needed.
-
-- Can be found in Throne Pillar structure only. You can find Throne Pillars by getting a special Honey Compass from the Cell Maze, Battle Cubes, or Honitel structures. This kind of Honey Compass will say it is locked onto the closest Throne Pillar structure.
-
-  - If you go to a Throne Pillar that does not have a Bee Queen, the compasses locating the structure will respawn the Bee Queen. (Note, the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass) This is controlled by the `beeQueenRespawning` config option.
 
 - Cannot be pushed by entities and is calm until hit. When angered, it spawns bees over time to attack and has a very short melee attack. Guess all that honey made it too lethargic to be a menace!
 
