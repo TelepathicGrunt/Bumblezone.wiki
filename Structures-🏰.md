@@ -275,6 +275,8 @@
 
 - A strange oddity in this hive dimension. 3 bees and 3 Beehemoths are trapped frozen in ice! Free them!
 
+- There are also 3 Lapis Blocks stuck inside.
+
 - (1.20+) Some Ice Monoliths might contain Endermites and Phantoms trapped inside instead!
 
 </blockquote></details>
