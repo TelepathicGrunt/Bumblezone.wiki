@@ -27,7 +27,7 @@
 
 - Works on many waterloggable blocks to make them waterlogged with vanilla Water even if they only support vanilla Water. 
 
-- Attempting to place the Sugar Water into Nether or other dimensions that disallows Water will empty the Sugar Water Bucket and spawn a Sugar item at the spot instead of the fluid. The Sugar drop is controlled by this loot table if you want to change the drops: [the_bumblezone:fluids/sugar_water_evaporates](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/fluids/sugar_water_evaporates.json)
+- Attempting to place the Sugar Water into Nether or other dimensions that disallows Water will empty the Sugar Water Bucket and spawn a Sugar item at the spot instead of the fluid. The Sugar drop is controlled by this loot table if you want to change the drops: [the_bumblezone:fluids/sugar_water_evaporates](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/loot_table/fluids/sugar_water_evaporates.json)
 
 - (1.20.1 and newer) Placing Sugar Water above Dripstone will make the Dripstone fill a Cauldron below with Water!
 </blockquote></details>
@@ -130,9 +130,9 @@
 
 - When thrown or shot like a Snowball, the Dirt Pellet deals 1 point of damage. However, it will deal 3 points of damage to most flying mobs (modded included)! Controlled by these entity tags to change what will receive bonus damage:
  
-  [`the_bumblezone:dirt_pellet/extra_damage_dealt_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/dirt_pellet/extra_damage_dealt_to.json)
+  [`the_bumblezone:dirt_pellet/extra_damage_dealt_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/dirt_pellet/extra_damage_dealt_to.json)
 
-  [`the_bumblezone:dirt_pellet/forced_no_extra_damage_dealt_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/dirt_pellet/forced_no_extra_damage_dealt_to.json)
+  [`the_bumblezone:dirt_pellet/forced_no_extra_damage_dealt_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/dirt_pellet/forced_no_extra_damage_dealt_to.json)
 </blockquote></details>
 
 <details>
@@ -146,9 +146,9 @@
 
 - Will make pandas sneeze if thrown at them.
 
-- If it hits an unpollinated bee, it will pollinate them (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated)
+- If it hits an unpollinated bee, it will pollinate them (Modded bees can be added to the [the_bumblezone:pollen_puff/can_pollinate](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/pollen_puff/can_pollinate.json) tag that controls what bee can be pollinated)
 
-- If it hits a flower, the flower may reproduce! Use [the_bumblezone:pollen_puff/multiplying_forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/pollen_puff/multiplying_forced_disallowed_flowers.json) block tag to prevent certain flowers from being able to be reproduced by pollen puff. (NOTE: Pollen Puff will not multiply Pitcher Plants, Wither Rose, or Chorus Flower for balance reasons)
+- If it hits a flower, the flower may reproduce! Use [the_bumblezone:pollen_puff/multiplying_forced_disallowed_flowers](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/pollen_puff/multiplying_forced_disallowed_flowers.json) block tag to prevent certain flowers from being able to be reproduced by pollen puff. (NOTE: Pollen Puff will not multiply Pitcher Plants, Wither Rose, or Chorus Flower for balance reasons)
 
 - If it hits Mooshrooms, it may spawn small mushrooms nearby if the mushroom can be placed! Red Mooshrooms spawns Red Mushrooms and Brown Mooshrooms spawn Brown Mushrooms. More mobs that spawn plants when hit can be introduced by adding new json files to \data\the_bumblezone\bz_pollen_puff_entity_flowers\ folder in a datapack. (Also, did you know a Red Mooshroom turns into a brown Mooshroom when struck by lighting??? I sure as heck didn't lol...)
 
@@ -196,7 +196,7 @@
 
 - A common gift from the Queen Bee! But can also be found uncommonly in some Honey Cocoons in Bumblezone.
 
-- Adult Bees with their stinger still attached will drop the stinger upon death. (Also works with many modded Bees that extends the Bee class in code). Can be turned off in config if desired. The item drop is controlled by this loot table: [the_bumblezone:entities/bee_stinger_drops](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_tables/entities/bee_stinger_drops.json)
+- Adult Bees with their stinger still attached will drop the stinger upon death. (Also works with many modded Bees that extends the Bee class in code). Can be turned off in config if desired. The item drop is controlled by this loot table: [the_bumblezone:entities/bee_stinger_drops](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/loot_table/entities/bee_stinger_drops.json)
 
 - Can be used as low-damage ammo for Bows, Crossbows, or any modded weapon that takes `minecraft:arrows` tagged items. When fired, it has a chance of inflicting poison, weakness, slowness, or paralysis effects on non-undead mobs. Poison is inflicted first. If it hits mob with poison, it has chance of inflicting weakness. And chance of slowness if mob has weakness. And finally, chance of paralysis if the mob still has slowness. Basically the effects stack up but only if the mob has the previous effects still active. So fire quickly!
 
@@ -236,7 +236,7 @@
 
 - The recipe to craft the shield is the following with # being Honey Crystal Shards:<br />**# # #**<br />**# # #**<br />&nbsp;&nbsp;&nbsp;**#**
 
-- Honey Crystal Shards is the required item for repairing this shield. The valid items for repairing the shield can be changed with a datapack overriding the [the_bumblezone:repair_items/honey_crystal_shield](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/honey_crystal_shield.json) item tag.
+- Honey Crystal Shards is the required item for repairing this shield. The valid items for repairing the shield can be changed with a datapack overriding the [the_bumblezone:repair_items/honey_crystal_shield](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/honey_crystal_shield.json) item tag.
 
 - Any mob that physically hits your shield when you're blocking will apply a 8 second strong slowness effect on the mob due to the honey's stickiness!
 
@@ -254,7 +254,7 @@
 
 - Can be crafted from 1 Bee Stinger and 2 Sticks in a line in any direction in Crafting Table
 
-- Can be repaired by Bee Stinger or Flint. (Repair items can be changed with a datapack overriding the [`the_bumblezone:repair_items/stinger_spear`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/stinger_spear.json) item tag)
+- Can be repaired by Bee Stinger or Flint. (Repair items can be changed with a datapack overriding the [`the_bumblezone:repair_items/stinger_spear`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/stinger_spear.json) item tag)
 
 - Inflicts short weak poison on any non-undead mob it hits. The poison can be greatly boosted with the Potent Poison enchantment. 
 
@@ -262,7 +262,7 @@
 
 - Has 1 dedicated enchantment for it called Neurotoxins that can paralyze non-undead mobs. See Enchantment section for more info.
 
-- (1.21+) Use the [`the_bumblezone:enchantables/stinger_spear_forced_disallowed`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/enchantables/stinger_spear_forced_disallowed.json) enchantment tag to prevent unwanted enchantments on Stinger Spear. And use [`the_bumblezone:enchantables/stinger_spear_extra_allow`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/enchantment/enchantables/stinger_spear_extra_allow.json) to allow extra enchantments on the spear!
+- (1.21+) Use the [`the_bumblezone:enchantables/stinger_spear_forced_disallowed`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/enchantment/enchantables/stinger_spear_forced_disallowed.json) enchantment tag to prevent unwanted enchantments on Stinger Spear. And use [`the_bumblezone:enchantables/stinger_spear_extra_allow`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/enchantment/enchantables/stinger_spear_extra_allow.json) to allow extra enchantments on the spear!
 </blockquote></details>
 
 <details>
@@ -296,9 +296,9 @@
 
 - Nausea effect duration will also decrease twice as fast when this armor is on and Poison status effect duration will be slightly decreased.
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/bee_armor.json) item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/bee_armor.json) item tag)
 
-- As you put on more bee armor or bee wearables/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/bee_armors/bz_armor_ability_enhancing_wearables.json), the bee outlining range and glowing duration will be increased, Nausea and Poison effect duration being decreased much faster, and bees on your head will stay on your head for longer. Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all bee wearables that can boost this armor's abilities in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables`
+- As you put on more bee armor or bee wearables/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/bee_armors/bz_armor_ability_enhancing_wearables.json), the bee outlining range and glowing duration will be increased, Nausea and Poison effect duration being decreased much faster, and bees on your head will stay on your head for longer. Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all bee wearables that can boost this armor's abilities in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables`
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
 </blockquote></details>
@@ -314,9 +314,9 @@
 
 - Getting Beenergized effect from consuming Bee Bread will improve flight speed and duration!
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/bee_armor.json) item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/bee_armor.json) item tag)
 
-- As you put on more bee armor or bee wearables/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/bee_armors/bz_armor_ability_enhancing_wearables.json), flight time will be increased! With tons of bee armor and related wearables equipped, you can fly quite a bit! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all bee wearables that can boost this armor's abilities in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables`
+- As you put on more bee armor or bee wearables/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/bee_armors/bz_armor_ability_enhancing_wearables.json), flight time will be increased! With tons of bee armor and related wearables equipped, you can fly quite a bit! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all bee wearables that can boost this armor's abilities in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables`
 
 - Can be crafted into a trans styled form by putting this armor into a crafting table with 2 cyan dye, 2 pink dye, and 1 white dye!
 
@@ -347,9 +347,9 @@
 
 - Slowness status effect duration will be slightly decreased.
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/bee_armor.json) item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/bee_armor.json) item tag)
 
-- As you put on more bee armor or bee wearables/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/bee_armors/bz_armor_ability_enhancing_wearables.json), the chance of collecting pollen from flowers is increased and Slowness effect duration will decrease much faster! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> to see all bee wearables that can boost this armor's abilities in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables`
+- As you put on more bee armor or bee wearables/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/bee_armors/bz_armor_ability_enhancing_wearables.json), the chance of collecting pollen from flowers is increased and Slowness effect duration will decrease much faster! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> to see all bee wearables that can boost this armor's abilities in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables`
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
 </blockquote></details>
@@ -361,15 +361,15 @@
 
 - Found in Cell Maze structure and comes in 2 variants.
 
-- These boots will automine many kinds of wood, beehive, honeycomb blocks that you are standing on when you look down and hold crouch while standing in center of the block! (What blocks the boots can mine is controlled by the [the_bumblezone:carpenter_bee_boots/mineables](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/carpenter_bee_boots/mineables.json) block tag)
+- These boots will automine many kinds of wood, beehive, honeycomb blocks that you are standing on when you look down and hold crouch while standing in center of the block! (What blocks the boots can mine is controlled by the [the_bumblezone:carpenter_bee_boots/mineables](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/carpenter_bee_boots/mineables.json) block tag)
 
 - The boots can be enchanted with the normal boot enchantments but can also be enchanted with Efficiency, Silk Touch, and Fortune. To go with Efficiency, the boots also mines faster when you have the full bee armor set on or have Beenergized status effect. These mining speed boosts do stack.
 
-- The boots will also let you briefly hang on walls made of wood, beehive, or honeycomb blocks allowing you to wall jump or wall run! (What blocks the boots can wallhang on is by the [the_bumblezone:carpenter_bee_boots/climbables](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/carpenter_bee_boots/climbables.json) block tag)
+- The boots will also let you briefly hang on walls made of wood, beehive, or honeycomb blocks allowing you to wall jump or wall run! (What blocks the boots can wallhang on is by the [the_bumblezone:carpenter_bee_boots/climbables](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/carpenter_bee_boots/climbables.json) block tag)
 
-- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/bee_armor.json) item tag)
+- Can be repaired by Honeycomb, Leather, Wool, or Rabbit Hide. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_armor](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/bee_armor.json) item tag)
 
-- As you put on more bee armor or bee wearables/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/bee_armors/bz_armor_ability_enhancing_wearables.json), the boots mining speed and wallhanging time is increased! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all bee wearables  that can boost this armor's abilities in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables`
+- As you put on more bee armor or bee wearables/curios/trinkets](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/bee_armors/bz_armor_ability_enhancing_wearables.json), the boots mining speed and wallhanging time is increased! Search `$the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all bee wearables  that can boost this armor's abilities in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_armors/bz_armor_ability_enhancing_wearables`
 
 - Also is added to `minecraft:freeze_immune_wearables` tag so wearing this should make you immune to freeze effects that blocks like Powder Snow gives! Stay warm my friends!
 </blockquote></details>
@@ -383,7 +383,7 @@
 
 - This can be crafted from Sugar Infused Stone (**s**), Sugar Infused Cobblestone (**c**), and Gunpowder (**g**) in this shape:<br />**s&nbsp;&nbsp;&nbsp;s**<br />**sgs**<br />**csc**
 
-- Can be repaired by Sugar Infused Stone and Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/bee_cannon.json) item tag)
+- Can be repaired by Sugar Infused Stone and Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/bee_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/bee_cannon.json) item tag)
 
 - Can also be enchanted with Unbreaking, Mending, Curse of the Vanishing, and Quick Charge.
 </blockquote></details>
@@ -401,7 +401,7 @@
 
 - This can be crafted from Honey Crystal Shards (**c**), Honey Crystal (**h**), and Bee Cannon (**b**) in this shape:<br />**cbc**<br />**&nbsp;&nbsp;h**
 
-- Can be repaired by Honey Crystal Shards, Sugar Infused Stone, or Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/crystal_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/crystal_cannon.json) item tag)
+- Can be repaired by Honey Crystal Shards, Sugar Infused Stone, or Sugar Infused Cobblestone. (Can be changed with a datapack overriding the [the_bumblezone:repair_items/crystal_cannon](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/repair_items/crystal_cannon.json) item tag)
 
 - Can also be enchanted with Quick Charge, Punch, Power, and Piercing enchantments along with Unbreaking, Curse of the Vanishing, and Mending.
 </blockquote></details>
@@ -498,7 +498,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/c479c6a1-c06e-42c4-ab5f-845435bb9652" width="200" />
 
-- An endgame item only obtainable by defeating the red Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/red_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/red_arena_victory.json)
+- An endgame item only obtainable by defeating the red Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/red_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/red_arena_victory.json)
 
 - Holding this item in offhand will highlight 4 nearby hostile mobs in red. Killing them will grant you Strength status effect and it will highlight more hostile mobs nearby
  (never more than 4 at a time). Each highlighted kill makes Strength effect stronger and maxes out at Strength 16 after killing 7 highlighted mobs! This makes this a powerful boss destroyer weapon if the boss summons minions around as at the last stage, every hit is a super blow! You can change how many rage levels there are and how high Strength level each rage level grants by editing the `ragingEssenceStrengthLevels` config option.
@@ -507,7 +507,7 @@
 
 - It has 28 use (highlighted kills) before it is depleted and needs 30 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past. It will set cooldown on all other Essence of Raging that player has as well due to how powerful this item is.
 
-- Add or remove the stacking effects that this item gives players by editing [`the_bumblezone:essence/raging/rage_effects`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/essence/raging/rage_effects.json) mob effects tag.
+- Add or remove the stacking effects that this item gives players by editing [`the_bumblezone:essence/raging/rage_effects`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/mob_effect/essence/raging/rage_effects.json) mob effects tag.
 
 - The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
@@ -517,15 +517,15 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/64cdf2e8-ab13-4b97-8b4e-957f4e23dcef" width="200" />
 
-- An endgame item only obtainable by defeating the yellow Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/yellow_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/yellow_arena_victory.json)
+- An endgame item only obtainable by defeating the yellow Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/yellow_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/yellow_arena_victory.json)
 
 - Holding this item in offhand while being in a spot with sky brightness 13 or above (basically in view of the sky) will grant you Regeneration 1, Saturation 1, Speed 1, Haste 2, and Damage Resistance 2. It will also slowly heal your armor durability as well over time!
 
 - It has 4800 uses before it is depleted and needs 10 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past.
 
-- Add or remove effects to give to player by editing [`the_bumblezone:essence/radiance/sun_effects`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/essence/radiance/sun_effects.json) mob effects tag.
+- Add or remove effects to give to player by editing [`the_bumblezone:essence/radiance/sun_effects`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/mob_effect/essence/radiance/sun_effects.json) mob effects tag.
 
-- Add armor items to [`the_bumblezone:essence/radiance/cannot_repair`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/essence/radiance/cannot_repair.json) item tag if you have armor that should not be repaired for balance reasons.
+- Add armor items to [`the_bumblezone:essence/radiance/cannot_repair`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/essence/radiance/cannot_repair.json) item tag if you have armor that should not be repaired for balance reasons.
 
 - The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
@@ -535,27 +535,27 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/64e2a449-254f-4029-8f37-35e2bc9bd8fa" width="200" />
 
-- An endgame item only obtainable by defeating the green Sempiternal Sanctum's event Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/green_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/green_arena_victory.json)
+- An endgame item only obtainable by defeating the green Sempiternal Sanctum's event Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/green_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/green_arena_victory.json)
 
 - Holding this item in offhand will grow crops and saplings nearby, revives Dead Bush into a random sapling, heal mobs tamed by you, and heal other mobs or players on the same team as you! Also, will cure Poison and Wither effect from the healed mobs. It will also cure Poison and Wither effect from the player themselves too. 
 
 - It has 1000 use before it is depleted and needs 10 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past.
 
-- Add more effects to [`the_bumblezone:essence/life/cure_effects`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/mob_effect/essence/life/cure_effects.json) mob effects tag for this item to be able to remove said tagged effects from allies, pets, and yourself!
+- Add more effects to [`the_bumblezone:essence/life/cure_effects`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/mob_effect/essence/life/cure_effects.json) mob effects tag for this item to be able to remove said tagged effects from allies, pets, and yourself!
 
 - Use the following two tags to control what plants can be grown or not with this item (All blocks must be in the **grow_plants** tag for any reviving or growing to activate). Let me know if a modded plant is not able to be grown:
  
- - [`the_bumblezone:essence/life/grow_plants`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/grow_plants.json)
+ - [`the_bumblezone:essence/life/grow_plants`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/grow_plants.json)
 
- - [`the_bumblezone:essence/life/force_disallowed_grow_plant`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/force_disallowed_grow_plant.json)
+ - [`the_bumblezone:essence/life/force_disallowed_grow_plant`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/force_disallowed_grow_plant.json)
 
- - [`the_bumblezone:essence/life/three_high_pillar_plant`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/three_high_pillar_plant.json)
+ - [`the_bumblezone:essence/life/three_high_pillar_plant`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/three_high_pillar_plant.json)
 
- - [`the_bumblezone:essence/life/is_dead_bush`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/is_dead_bush.json)
+ - [`the_bumblezone:essence/life/is_dead_bush`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/is_dead_bush.json)
 
- - [`the_bumblezone:essence/life/dead_bush_revives_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/dead_bush_revives_to.json)
+ - [`the_bumblezone:essence/life/dead_bush_revives_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/dead_bush_revives_to.json)
 
- - [`the_bumblezone:essence/life/force_disallowed_dead_bush_revives_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/force_disallowed_dead_bush_revives_to.json)
+ - [`the_bumblezone:essence/life/force_disallowed_dead_bush_revives_to`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/essence/life/force_disallowed_dead_bush_revives_to.json)
 
 - The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
@@ -565,7 +565,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/90c7c1e2-7c6e-413f-9c0f-85a46b2b8c22" width="200" />
 
-- An endgame item only obtainable by defeating the blue Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/blue_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/blue_arena_victory.json)
+- An endgame item only obtainable by defeating the blue Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/blue_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/blue_arena_victory.json)
 
 - Holding this item in offhand will make mobs nearby no longer get angry at you! (Let me know if a modded mob still attacks you while this essence is active)
 
@@ -573,7 +573,7 @@
 
 - It has 600 use (seconds) before it is depleted and needs 10 minutes to recharge by being in the inventory of a player that had consumed Essence of the Bees in the past.
 
-- The entity type tag [`the_bumblezone:essence/calming/allow_anger_through`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/calming/allow_anger_through.json) can be used to mark entities that should keep staying angry at players with this calming effect active. Note, due to a mob's implementations, this tag may not always work but let me know if it fails so I can investigate the specific use case.
+- The entity type tag [`the_bumblezone:essence/calming/allow_anger_through`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/calming/allow_anger_through.json) can be used to mark entities that should keep staying angry at players with this calming effect active. Note, due to a mob's implementations, this tag may not always work but let me know if it fails so I can investigate the specific use case.
 
 - The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
@@ -583,7 +583,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b442854a-8e1f-474e-a34e-560d8726a22c" width="200" />
 
-- An endgame item only obtainable by defeating the purple Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/purple_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/purple_arena_victory.json)
+- An endgame item only obtainable by defeating the purple Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/purple_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/purple_arena_victory.json)
 
 - Holding this item in offhand will highlight mobs and outline certain block entities near you! Allowing you to see what monster is nearby or hidden chests or suspicious blocks! 
 
@@ -594,35 +594,35 @@
 - This highlighting can be configured on client side by config. Server owners can use the block and entity tags to force things to be highlighted or not regardless of what the client 
  config is set as. (The tags can be used to also correct highlighting issues on other mod's mobs with this item on) The entity type tags you can edit are these. Disable highlight tag overrides all tags and configs:
 
- - [`the_bumblezone:essence/knowing/prevent_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/prevent_highlighting.json)
+ - [`the_bumblezone:essence/knowing/prevent_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/prevent_highlighting.json)
 
- - [`the_bumblezone:essence/knowing/forced_green_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_green_highlight.json)
+ - [`the_bumblezone:essence/knowing/forced_green_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_green_highlight.json)
 
- - [`the_bumblezone:essence/knowing/forced_cyan_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_cyan_highlight.json)
+ - [`the_bumblezone:essence/knowing/forced_cyan_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_cyan_highlight.json)
 
- - [`the_bumblezone:essence/knowing/forced_purple_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_purple_highlight.json)
+ - [`the_bumblezone:essence/knowing/forced_purple_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_purple_highlight.json)
 
- - [`the_bumblezone:essence/knowing/forced_red_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_red_highlight.json)
+ - [`the_bumblezone:essence/knowing/forced_red_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_red_highlight.json)
 
- - [`the_bumblezone:essence/knowing/forced_orange_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_orange_highlight.json)
+ - [`the_bumblezone:essence/knowing/forced_orange_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_orange_highlight.json)
 
- - [`the_bumblezone:essence/knowing/forced_yellow_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_yellow_highlight.json)
+ - [`the_bumblezone:essence/knowing/forced_yellow_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_yellow_highlight.json)
 
- - [`the_bumblezone:essence/knowing/forced_white_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_white_highlight.json)
+ - [`the_bumblezone:essence/knowing/forced_white_highlight`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/essence/knowing/forced_white_highlight.json)
 
 The block tags you can edit are these. Disable highlight tag overrides all tags and configs:
 
- - [`the_bumblezone:essence/knowing/block_entity_forced_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_entity_forced_highlighting.json)
+ - [`the_bumblezone:essence/knowing/block_entity_forced_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_entity_forced_highlighting.json)
 
- - [`the_bumblezone:essence/knowing/block_entity_prevent_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_entity_prevent_highlighting.json)
+ - [`the_bumblezone:essence/knowing/block_entity_prevent_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_entity_prevent_highlighting.json)
 
-- [`the_bumblezone:essence/knowing/block_disable_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_disable_highlighting.json)
+- [`the_bumblezone:essence/knowing/block_disable_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_disable_highlighting.json)
 
-- [`the_bumblezone:essence/knowing/block_forced_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_forced_highlighting.json)
+- [`the_bumblezone:essence/knowing/block_forced_highlighting`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/essence/knowing/block_forced_highlighting.json)
 
 This structure tag lets you hide certain structures from displaying their name on screen when using this item:
 
-- [`the_bumblezone:essence/knowing/prevent_displaying_name`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/worldgen/structure/essence/knowing/prevent_displaying_name.json)
+- [`the_bumblezone:essence/knowing/prevent_displaying_name`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/worldgen/structure/essence/knowing/prevent_displaying_name.json)
 
 - The visual HUD effects of the item can be adjusted with the `essenceItemHUDVisualEffectLayers` and `essenceItemHUDVisualEffectSpeed` config options. This is the spinning spikes being the hotbar that shows up when item is equipped in offhand. You can slow down effect, stop the spinning, reduce the layers, or set `essenceItemHUDVisualEffectLayers` to 0 to turn off the effect entirely.
 </blockquote></details>
@@ -632,7 +632,7 @@ This structure tag lets you hide certain structures from displaying their name o
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2fae4c59-26a6-4834-9cff-cf00f44e4c88" width="200" />
 
-- An endgame item only obtainable by defeating the white Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/white_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/white_arena_victory.json)
+- An endgame item only obtainable by defeating the white Sempiternal Sanctum's event! Specifically the item comes from this loot table: [the_bumblezone:gameplay/rewards/white_arena_victory](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards/white_arena_victory.json)
 
 - Holding this item in offhand will make dying not kill you and instead teleport you back to your respawn point with all health restored, hunger bar filled, neutral and negative status effects removed, and fire removed. Will work in hardcore worlds too!
 
