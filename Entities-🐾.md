@@ -74,7 +74,7 @@
 
 - Because this is a custom mob, the variant's types are exposed by a "variant" string tag in their nbt so pack makers can detect what variant a player interacts with.
 
-- You can add or remove variants to spawn by editing the [variantBeeTypes config entry](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/java/com/telepathicgrunt/the_bumblezone/configs/BzGeneralConfigs.java#L7-L18) (Server config takes priority over client's). Be sure to add new bee textures to these files for the new bee variant you added to spawn with the textures it needs!
+- You can add or remove variants to spawn by editing the [variantBeeTypes config entry](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/java/com/telepathicgrunt/the_bumblezone/configs/BzGeneralConfigs.java#L7-L23) (Server config takes priority over client's). Be sure to add new bee textures to these files for the new bee variant you added to spawn with the textures it needs!
 
  `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee.png`
 
