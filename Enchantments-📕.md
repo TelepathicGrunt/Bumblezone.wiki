@@ -5,7 +5,7 @@
 
 - Can be applied to Swords and Shears. 
 
-  - Other items can be added to [`the_bumblezone:enchantable/comb_cutter`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/comb_cutter.json) item tag.
+  - Other items can be added to [`the_bumblezone:enchantable/comb_cutter`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/comb_cutter.json) item tag.
 
 - Will make the tool mine all comb based blocks super fast! It will also mine wax, hive, and nest blocks slightly faster.
 
@@ -20,7 +20,7 @@
 
 - Can be applied to all trident-like items including Stinger Spear. 
 
-  - Other items can be added to [`the_bumblezone:enchantable/potent_poison`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/potent_poison.json) item tag.
+  - Other items can be added to [`the_bumblezone:enchantable/potent_poison`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/potent_poison.json) item tag.
 
 - Maximum level is 3 for this enchantment.
 
@@ -34,7 +34,7 @@
 
 - Only applies to Stinger Spear item. 
 
-  - Other items can be added to [`the_bumblezone:enchantable/neurotoxins`](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/neurotoxins.json) item tag
+  - Other items can be added to [`the_bumblezone:enchantable/neurotoxins`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/neurotoxins.json) item tag
 
 - Max enchantment level is **2**!
 
@@ -42,7 +42,7 @@
 
 - Will cause the weapon to have a chance of causing Paralyzed Effect on non-undead mobs for **5** seconds per enchantment level. Also will not apply Paralyzed Effect on Iron Golem and Snow Golem.
 
-  - Additional mobs can be made immune to this effect by adding them to the [the_bumblezone:paralyzed/immune](https://github.com/TelepathicGrunt/Bumblezone/blob/1.21-Arch/common/src/main/resources/data/the_bumblezone/tags/entity_type/paralyzed/immune.json) entity type tag. Can add `minecraft:player` to the tag to make players immune to Paralyzed effect.
+  - Additional mobs can be made immune to this effect by adding them to the [the_bumblezone:paralyzed/immune](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/paralyzed/immune.json) entity type tag. Can add `minecraft:player` to the tag to make players immune to Paralyzed effect.
 
   - Has a lower chance of paralyzing if the mob has more health remaining with 10% chance at its lowest.
 
