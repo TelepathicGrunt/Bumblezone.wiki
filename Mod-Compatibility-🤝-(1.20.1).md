@@ -290,9 +290,7 @@
 <details>
 <summary><b>Configuration options with Productive Bees compat</b></summary><blockquote>
 
-- In 1.19.2, see the mod compatibility config file in the config folder above the mod folder. There are lots of options about what compat to turn on or off for this mod and what combs are allowed to spawn. The config has comments to explain what each config option is for.
-
-- In 1.19.4, the mod compatibility config file has many options still but more fine-tuning options are now available by datapacking for spawning comb veins in Bumblezone. Here's the rundown:
+- See the mod compatibility config file in the config folder above the mod folder. There are lots of options about what compat to turn on or off for this mod as well as what combs are allowed to spawn. The config has comments to explain what each config option is for. Controlling comb rarity/placement are also available by datapacking for spawning comb veins in Bumblezone. Here's the rundown:
 
   - Worldgen combs veins can be disabled by overriding this [the_bumblezone:productive_bees_combs](https://github.com/TelepathicGrunt/Bumblezone/blob/1.20-Arch/forge/src/main/resources/data/the_bumblezone/tags/worldgen/placed_feature/productive_bees_combs.json) PlacedFeature tag file, set replace to true, and remove the entry. 
 
