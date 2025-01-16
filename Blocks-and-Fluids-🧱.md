@@ -419,7 +419,7 @@
 
   - Note: Search `$the_bumblezone:crystalline_flower/xp_2_when_consumed` or other above item tags in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all the items in that tag in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:crystalline_flower/xp_2_when_consumed`
 
-  - In 1.21 and newer, you now can have finer control over how much xp items give. You can also disable the 1xp by default for most items too. To do this, visit this folder and override the files here or add brand new files to allow other kinds of xp amounts: [/data/the_bumblezone/bz_crystalline_flower_data](https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/bz_crystalline_flower_data)
+  - In 1.21 and newer, you now can have finer control over how much xp items give. You can also disable the 1xp by default for most items too. To do this, visit this folder and override the files here or add brand new files to allow other kinds of xp amounts: [/data/the_bumblezone/bz_crystalline_flower_data](https://github.com/TelepathicGrunt/Bumblezone/tree/HEAD/common/src/main/resources/data/the_bumblezone/bz_crystalline_flower_data)
 
 - There are 4 config options as well to turn off item entity consuming, experience orb consuming, UI item consuming button, and UI experience consuming button. Letting you control exactly how to grow the plant.
 
