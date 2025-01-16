@@ -351,6 +351,12 @@
 </blockquote></details>
 
 <details>
+<summary><b>Forestry: Community Edition - <a href="https://www.curseforge.com/minecraft/mc-mods/forestry-community-edition">https://www.curseforge.com/minecraft/mc-mods/forestry-community-edition</a></b></summary><blockquote>
+
+- Honey Bee Combs and Dripping Bee Combs will spawn on new spikes in Bumblezone! Honey is on bottom and Dripping is on top of dimension.
+</blockquote></details>
+
+<details>
 <summary><b>Potion of Bees - <a href="https://www.curseforge.com/minecraft/mc-mods/potion-of-bees">https://www.curseforge.com/minecraft/mc-mods/potion-of-bees</a></b></summary><blockquote>
 
 - Bee potions can be used to revive Empty Honeycomb Brood Blocks into the living larva form! Can be done by hand or with dispensers.
