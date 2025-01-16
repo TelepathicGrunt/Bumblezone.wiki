@@ -32,6 +32,10 @@
 - [Bosses of Mass Destruction](https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction-forge)'s Earthdiver Spear when right clicking Beehive/Bee Nest block or tagged entity. Their Charged Ender Pearl also works when thrown at Beehive/Bee Nest block or tagged entity.
 
 - [Mutant Monsters](https://www.curseforge.com/minecraft/mc-mods/mutant-monsters)'s Endersoul Hands when crouch right clicking Beehive/Bee Nest block or tagged entity.
+
+- [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic)'s Teleportation Wand when right clicking Beehive/Bee Nest block or tagged entity.
+
+- [Legendary Monsters](https://www.curseforge.com/minecraft/mc-mods/legendary-monsters)'s Chorus Blade when right clicking Beehive/Bee Nest block or tagged entity.
 </blockquote></details>
 
 <details>
@@ -190,6 +194,8 @@
   - [Jonn's Trophies](https://www.curseforge.com/minecraft/mc-mods/jonns-trophies)'s Bee, Beehemoth, Bee Queen, or other Bee-based mob trophies on your head.
 
   - [Dungeons Content](https://www.curseforge.com/minecraft/mc-mods/minecraft-dungeons-content)'s Bee Nest and Beehive armor set.
+
+  - [Special Drops](https://www.curseforge.com/minecraft/mc-mods/special-drops)'s Bee Helmet.
 
 </blockquote></details>
 <details>
