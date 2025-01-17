@@ -140,7 +140,7 @@
 
   - If you need to see your progress towards certain Queen Desire Advancements, run these commands in the chat (replace the x with whatever shows up in autocomplete): **/bumblezone_read_self_data queen_desire_xxxxxxxx**<br />&nbsp;For op players, you can use the **/bumblezone_read_data** commands to see the queen desire progress of other players if needed.
 
-- Cannot be pushed by entities and is calm until hit. When angered, it spawns bees over time to attack and has a very short melee attack. Guess all that honey made it too lethargic to be a menace!
+- Cannot be pushed by entities and is calm until hit. When angered, it spawns bees over time to attack and has a very short melee attack. Trading is also disabled when angry. After a few minutes of not being attacked, the Bee Queen will calm down and stop being angry. 
 
 - Note: the first time a Bee Queen is pushed out of Bumblezone to teleport out, it will be put at 0,0 center of the Overworld at top solid block. This is where all mobs that initially spawned in Bumblezone will teleport to when exiting Bumblezone. After that, they get the normal teleporting location mechanics. 
 
