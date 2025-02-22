@@ -7,7 +7,7 @@
 
 - A Water-like block found commonly in Bumblezone! It has nearly all the traits of normal Water down to allowing fishing, have Bubble Columns over Soul Sand/Magma Blocks, hydrates Farmland, keeps Coral alive, and in 1.20.1+ is when it works with Dripstone to create Water Cauldrons below, and more! 
 
-- Speeds up the growth of Sugar Cane when placed next to it! The effect stacks for the Sugar Cane for every adjacent Sugar Water next to it up to 4. It will also grow Sugar Cane to a height of 5 blocks too!
+- Speeds up the growth of Sugar Cane when placed next to it! The effect stacks for the Sugar Cane for every adjacent Sugar Water next to it up to 4. It will also grow Sugar Cane to a height of 5 blocks too! Add more crops to [the_bumblezone:sugar_water/grows_plant_faster](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/sugar_water/grows_plant_faster.json) block tag to allow Sugar Water to grow them faster as well.
 
 - Reacts with Lava to be a renewable source of Sugar Water Cobblestone or Sugar Water Stone which is used in some Bumblezone recipes.
 
