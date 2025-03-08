@@ -300,7 +300,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Ancient Wax</b></summary><blockquote>
+<summary><b>Ancient Wax (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/17e06ecb-2d51-4378-a2e5-70c58ffe6a6a" width="500" />
 
@@ -314,7 +314,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Luminescent Wax</b></summary><blockquote>
+<summary><b>Luminescent Wax (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/9852e711-7d5c-445d-9036-a1249e8e6c0b" width="500" />
 
@@ -455,7 +455,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Suspicious Pile of Pollen</b></summary><blockquote>
+<summary><b>Suspicious Pile of Pollen (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/784b4edb-12a7-4170-a55e-f4c502024a2c" width="260" />
 
@@ -467,7 +467,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Windy Air</b></summary><blockquote>
+<summary><b>Windy Air (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/604881cc-ebd7-458e-8219-7d6711d8ee7c" width="500" />
 
@@ -483,7 +483,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Heavy Air</b></summary><blockquote>
+<summary><b>Heavy Air (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/66623400-ffdd-4d5a-81da-45e90090be66" width="500" />
 
@@ -497,7 +497,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Essence Blocks</b></summary><blockquote>
+<summary><b>Essence Blocks (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/782ddfad-7878-4b14-b8d7-8f8c734b7aa6" width="500" />
 
@@ -529,7 +529,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Infinity Barrier</b></summary><blockquote>
+<summary><b>Infinity Barrier (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/56c231a1-f53a-4c0c-a3ba-a0600f98c896" width="500" />
 
