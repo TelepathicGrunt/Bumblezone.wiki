@@ -25,7 +25,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Rootmin (1.20)</b></summary><blockquote>
+<summary><b>Rootmin (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/fbb4645f-5cf5-4cf9-a42c-641c5b1df080" width="600" />
 
@@ -62,7 +62,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Variant Bee (1.20)</b></summary><blockquote>
+<summary><b>Variant Bee (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/cf853ff5-b26d-43b4-9548-1d736c4b6d13" width="800" />
 
@@ -151,7 +151,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Sentry Watcher (1.20)</b></summary><blockquote>
+<summary><b>Sentry Watcher (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/6146c54d-6b2f-44a0-8a93-2aa102e19b61" width="500" />
 
@@ -185,7 +185,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Cosmic Crystal Entity (1.20)</b></summary><blockquote>
+<summary><b>Cosmic Crystal Entity (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/83d728c4-0345-4394-8468-d9dbcc3f72d0" width="800" />
 
