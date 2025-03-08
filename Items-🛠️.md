@@ -118,7 +118,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Dirt Pellet</b></summary><blockquote>
+<summary><b>Dirt Pellet (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/1102c39b-9be9-4325-9238-87861bb4ae3c" width="200" />
 
@@ -174,7 +174,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Bee Soup</b></summary><blockquote>
+<summary><b>Bee Soup (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b0470a16-8b96-4f27-9212-60e5d649565f" width="200" />
 
@@ -266,7 +266,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Flower Headwear</b></summary><blockquote>
+<summary><b>Flower Headwear (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/8f1366d6-b2e1-4e61-8760-17502386812a" width="350" />
 
@@ -407,7 +407,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Buzzing Briefcase</b></summary><blockquote>
+<summary><b>Buzzing Briefcase (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/c791bb1b-3e02-46d4-bf9d-aa293a156940" width="200" />
 
@@ -425,7 +425,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Banner Patterns</b></summary><blockquote>
+<summary><b>Banner Patterns (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/6581fb81-2dfb-400d-85b9-462fff8406c3" width="700" />
 
@@ -435,7 +435,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Sentry Watcher Spawn Egg</b></summary><blockquote>
+<summary><b>Sentry Watcher Spawn Egg (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/8d18f60e-d934-47c2-9af8-29b5c0ed4d20" width="200" />
 
@@ -494,7 +494,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Essence of Raging</b></summary><blockquote>
+<summary><b>Essence of Raging (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/c479c6a1-c06e-42c4-ab5f-845435bb9652" width="200" />
 
@@ -513,7 +513,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Essence of Radiance</b></summary><blockquote>
+<summary><b>Essence of Radiance (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/64cdf2e8-ab13-4b97-8b4e-957f4e23dcef" width="200" />
 
@@ -531,7 +531,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Essence of Life</b></summary><blockquote>
+<summary><b>Essence of Life (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/64e2a449-254f-4029-8f37-35e2bc9bd8fa" width="200" />
 
@@ -561,7 +561,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Essence of Calming</b></summary><blockquote>
+<summary><b>Essence of Calming (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/90c7c1e2-7c6e-413f-9c0f-85a46b2b8c22" width="200" />
 
@@ -579,7 +579,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Essence of Knowing</b></summary><blockquote>
+<summary><b>Essence of Knowing (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b442854a-8e1f-474e-a34e-560d8726a22c" width="200" />
 
@@ -628,7 +628,7 @@ This structure tag lets you hide certain structures from displaying their name o
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Essence of Continuity</b></summary><blockquote>
+<summary><b>Essence of Continuity (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/2fae4c59-26a6-4834-9cff-cf00f44e4c88" width="200" />
 
