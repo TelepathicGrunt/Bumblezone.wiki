@@ -130,9 +130,9 @@
 
 - With [JEI](https://www.curseforge.com/minecraft/mc-mods/jei), [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items), or [EMI](https://www.curseforge.com/minecraft/mc-mods/emi) mods on, you can find Bee Queen trades for items! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
 
-- The Bee Queen will also choose one item that's tradeable with it and tell any player very close by that the Queen wants that item over the next 20 minutes (This is a Trade Bonus system). If the player trades that item with the queen, they get 3 times the reward and xp! They can do this up to 24 times before the Queen is satisfied and the Bonus Trade is depleted until the 20 minutes runs out. Then the Queen picks a new item for Bonus Trading! (**You can still trade other items with the queen for normal amount of rewards at any time even when the Queen is not asking for that item!** The translucent desired item rendering can be turned off with renderBeeQueenSuperTradeItem clientside config entry)
+- On certain days of the year, the Bee Queen will allow for specific special trades just for those days! You can still do normal trades with other items during this time. These special hidden trades do not show up in recipe viewers. (You can disable these special day trades by config if you wish)
 
-- On certain days of the year, the Bonus Trade system will turn off and the Bee Queen will ask for specific items to do special trades just for those days! You can still do normal trades with other items during this time. These special hidden trades do not show up in recipe viewers. (You can disable these special day trades by config if you wish)
+- When looking at the Bee Queen, she will show a brief speech bubble with a small view of a random possible trade you can do out of all the available trades that can be done. You can still do the other trades. This is more like just a reminder of trades she can take.
 
 - Upon the first successful trade, you will be given The Queen's Desires advancement line which gives a Royal Jelly Bottle reward for each advancement completed. After completing the entire advancement line, you get the Essence of the Bees item! (See this item in Item section for more info about it)
 
@@ -145,6 +145,9 @@
 - Note: the first time a Bee Queen is pushed out of Bumblezone to teleport out, it will be put at 0,0 center of the Overworld at top solid block. This is where all mobs that initially spawned in Bumblezone will teleport to when exiting Bumblezone. After that, they get the normal teleporting location mechanics. 
 
 - Immune to Sweet Berry Bush thorn damaging just like regular Bees.
+
+- **(LEGACY only in v7.5.16 or below for 1.20.1 MC. And only v7.7.20 or below for 1.21.1 MC)** The Bee Queen will also choose one item that's tradeable with it and tell any player very close by that the Queen wants that item over the next 20 minutes (This is a Trade Bonus system). If the player trades that item with the queen, they get 3 times the reward and xp! They can do this up to 24 times before the Queen is satisfied and the Bonus Trade is depleted until the 20 minutes runs out. Then the Queen picks a new item for Bonus Trading! (**You can still trade other items with the queen for normal amount of rewards at any time even when the Queen is not asking for that item!** The translucent desired item rendering can be turned off with renderBeeQueenSuperTradeItem clientside config entry)
+
 </blockquote></details>
 
 <details>
