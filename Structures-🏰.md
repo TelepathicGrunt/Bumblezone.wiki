@@ -253,6 +253,16 @@
 </blockquote></details>
 
 <details>
+<summary><b>Bumbling Beepartments</b></summary><blockquote>
+
+<img src="https://github.com/user-attachments/assets/39921de5-19e1-4f84-912b-b05751283f45" width="525" />
+
+- A rare biome/structure hybrid! Visit the various apartment buildings in this bee city! There are gyms, flower shops, grocery stores, and even clothing shops here!
+
+- **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
+</blockquote></details>
+
+<details>
 <summary><b>Candle Parkour</b></summary><blockquote>
 
 <img src="https://user-images.githubusercontent.com/40846040/222783253-73605f06-b827-46ff-ab8a-46bc1e255852.png" width="525" />
