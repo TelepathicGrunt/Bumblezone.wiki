@@ -34,7 +34,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Sempiternal Sanctums (1.20)</b></summary><blockquote>
+<summary><b>Sempiternal Sanctums (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/f54f3c8d-a8ad-49ad-8ceb-097875cf7524" width="525" />
 
@@ -139,7 +139,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Subway (1.20)</b></summary><blockquote>
+<summary><b>Subway (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/e2652cf3-f8f2-4fa6-8f76-afd7947660fa" width="525" />
 
@@ -149,7 +149,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Gazebuzz Cluster (1.20)</b></summary><blockquote>
+<summary><b>Gazebuzz Cluster (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/6891f6ff-2058-4822-8d6d-2bbb43530e76" width="525" />
 
@@ -161,7 +161,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Goliath Honey Fountain (1.20)</b></summary><blockquote>
+<summary><b>Goliath Honey Fountain (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/df04100f-dad8-4fe4-88dd-a49faa21d78a" width="525" />
 
@@ -171,7 +171,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Mite Fortress (1.20)</b></summary><blockquote>
+<summary><b>Mite Fortress (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/a5007594-9c74-4f27-b083-d2c2a4830c15" width="525" />
 
@@ -181,7 +181,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Phantasm Aviary (1.20)</b></summary><blockquote>
+<summary><b>Phantasm Aviary (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/affa6410-9b02-4a55-964f-29a010dffb3f" width="525" />
 
@@ -193,7 +193,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Bumbling Beepartments (1.20)</b></summary><blockquote>
+<summary><b>Bumbling Beepartments (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/39921de5-19e1-4f84-912b-b05751283f45" width="525" />
 
@@ -203,7 +203,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Ancient Hoops (1.20)</b></summary><blockquote>
+<summary><b>Ancient Hoops (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/5fa9d927-1bbb-434f-804e-25068cd2ab0e" width="525" />
 
@@ -213,7 +213,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Ancient Shrine (1.20)</b></summary><blockquote>
+<summary><b>Ancient Shrine (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/9da1210e-fd04-4c28-a969-3782ec0dfba9" width="525" />
 
@@ -223,7 +223,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Slime Ranch (1.20)</b></summary><blockquote>
+<summary><b>Slime Ranch (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/fb2dd569-524a-4bce-91ce-85f9e80c8ec3" width="525" />
 
@@ -340,7 +340,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Cherry Veteran Tree (1.20)</b></summary><blockquote>
+<summary><b>Cherry Veteran Tree (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/ef8667fe-f983-4cc6-a224-ca46035ae37f" width="525" />
 
@@ -374,7 +374,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Tree Dungeons (1.20)</b></summary><blockquote>
+<summary><b>Tree Dungeons (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/8cc8d9ae-8afd-4b3b-a3c7-cb36fa332ae2" width="525" />
 
@@ -390,7 +390,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Floaters (1.20)</b></summary><blockquote>
+<summary><b>Floaters (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/5faf42d6-75b8-48be-bcca-c22e9a831226" width="525" />
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/08ec4fef-b54d-4648-b13a-9bbb7122462b" width="425" />
@@ -403,7 +403,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Gear Columns (1.20)</b></summary><blockquote>
+<summary><b>Gear Columns (1.20+)</b></summary><blockquote>
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/d0e49882-f57a-4cd7-9560-fbec4d8298dd" width="500" />
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b4ddfc0c-953e-42e1-8c91-238806659fb2" width="494" />
 
@@ -415,7 +415,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Hive Voyager (1.20)</b></summary><blockquote>
+<summary><b>Hive Voyager (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/7bb01076-619d-4264-897c-4964ee804ad6" width="525" />
 
@@ -425,7 +425,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>Ore Balloon (1.20)</b></summary><blockquote>
+<summary><b>Ore Balloon (1.20+)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/e160b035-8618-4596-ac86-8e3f7e9600cf" width="525" />
 
