@@ -34,7 +34,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Sempiternal Sanctums</b></summary><blockquote>
+<summary><b>Sempiternal Sanctums (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/f54f3c8d-a8ad-49ad-8ceb-097875cf7524" width="525" />
 
@@ -139,7 +139,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Subway</b></summary><blockquote>
+<summary><b>Subway (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/e2652cf3-f8f2-4fa6-8f76-afd7947660fa" width="525" />
 
@@ -149,7 +149,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Gazebuzz Cluster</b></summary><blockquote>
+<summary><b>Gazebuzz Cluster (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/6891f6ff-2058-4822-8d6d-2bbb43530e76" width="525" />
 
@@ -161,7 +161,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Goliath Honey Fountain</b></summary><blockquote>
+<summary><b>Goliath Honey Fountain (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/df04100f-dad8-4fe4-88dd-a49faa21d78a" width="525" />
 
@@ -171,7 +171,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Mite Fortress</b></summary><blockquote>
+<summary><b>Mite Fortress (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/a5007594-9c74-4f27-b083-d2c2a4830c15" width="525" />
 
@@ -181,7 +181,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Phantasm Aviary</b></summary><blockquote>
+<summary><b>Phantasm Aviary (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/affa6410-9b02-4a55-964f-29a010dffb3f" width="525" />
 
@@ -193,7 +193,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Bumbling Beepartments</b></summary><blockquote>
+<summary><b>Bumbling Beepartments (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/user-attachments/assets/39921de5-19e1-4f84-912b-b05751283f45" width="525" />
 
@@ -203,7 +203,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Ancient Hoops</b></summary><blockquote>
+<summary><b>Ancient Hoops (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/5fa9d927-1bbb-434f-804e-25068cd2ab0e" width="525" />
 
@@ -213,7 +213,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Ancient Shrine</b></summary><blockquote>
+<summary><b>Ancient Shrine (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/9da1210e-fd04-4c28-a969-3782ec0dfba9" width="525" />
 
@@ -223,7 +223,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Slime Ranch</b></summary><blockquote>
+<summary><b>Slime Ranch (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/fb2dd569-524a-4bce-91ce-85f9e80c8ec3" width="525" />
 
@@ -340,7 +340,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Cherry Veteran Tree</b></summary><blockquote>
+<summary><b>Cherry Veteran Tree (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/ef8667fe-f983-4cc6-a224-ca46035ae37f" width="525" />
 
@@ -374,7 +374,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Tree Dungeons</b></summary><blockquote>
+<summary><b>Tree Dungeons (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/8cc8d9ae-8afd-4b3b-a3c7-cb36fa332ae2" width="525" />
 
@@ -390,7 +390,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Floaters</b></summary><blockquote>
+<summary><b>Floaters (1.20)</b></summary><blockquote>
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/5faf42d6-75b8-48be-bcca-c22e9a831226" width="525" />
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/08ec4fef-b54d-4648-b13a-9bbb7122462b" width="425" />
@@ -403,7 +403,7 @@
 </blockquote></details>
 
 <details>
-<summary><b>(1.20+) Gear Columns</b></summary><blockquote>
+<summary><b>Gear Columns (1.20)</b></summary><blockquote>
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/d0e49882-f57a-4cd7-9560-fbec4d8298dd" width="500" />
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/b4ddfc0c-953e-42e1-8c91-238806659fb2" width="494" />
 
@@ -412,4 +412,26 @@
 - In Floral Meadow biome, the Gear Column holds 4 Flower Headwear in different colors!
 
 - In Crystal Canyon biome, the Gear Column holds 2 Crystal Cannons and 2 Bee Cannons!
+</blockquote></details>
+
+<details>
+<summary><b>Hive Voyager (1.20)</b></summary><blockquote>
+
+<img src="https://github.com/user-attachments/assets/7bb01076-619d-4264-897c-4964ee804ad6" width="525" />
+
+- Not technically a structure (it is a feature like vanilla dungeons) but can be found flying in mid-air throughout Bumblezone
+
+- Inside, you will find an adventurous bee piloting this tiny helicopter! Open up its Honey Cocoon to find several Honey Compasses pointing to structures! If you had consumed Essence of the Bees in past, this cocoon is guaranteed to have a Honey Compass pointing to a Sempiternal Sanctum.
+</blockquote></details>
+
+<details>
+<summary><b>Ore Balloon (1.20)</b></summary><blockquote>
+
+<img src="https://github.com/user-attachments/assets/e160b035-8618-4596-ac86-8e3f7e9600cf" width="525" />
+
+- Not technically a structure (it is a feature like vanilla dungeons) but can be found floating in mid-air throughout Bumblezone!
+
+- A tiny balloon holding 1 ore and a long burning Smoker! It can hold Coal Ore, Iron Ore, Lapis Ore, Redstone Ore, Gold Ore, Emerald Ore, or Diamond Ore. Some ores are more rare than others. Additional ores or disabling of ores can be done by datapacking this file: [data/the_bumblezone/worldgen/processor_list/ore_balloon.json](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/worldgen/processor_list/ore_balloon.json)
+
+- Some bees must had constructed this balloon to carry ores throughout the dimension. Surely they won't mind if you borrow the ore for yourself! 
 </blockquote></details>
