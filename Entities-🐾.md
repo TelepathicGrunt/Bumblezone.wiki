@@ -110,7 +110,7 @@
 
 - Immune to Sweet Berry Bush thorn damaging/slowness just like regular Bees.
 
-- Note: Crouch right click to put the tamed Beehemoth into sitting mode (where it stays still in midair). Crouch right click a sitting Beehemoth with an empty hand to remove the saddle if it has one. Otherwise, crouch right clicking a sitting Beehemoth will make it be no longer sitting.
+- **Note:** Crouch right click to put the tamed Beehemoth into sitting mode (where it stays still in midair). Crouch right click a sitting Beehemoth with an empty hand to remove the saddle if it has one. Otherwise, crouch right clicking a sitting Beehemoth will make it be no longer sitting.
 
 - If you find a mod that has an item that is supposed to do a behavior on entities but does not work with Beehemoth, please let me know so I can add dedicated mod compat with that mod.
 </blockquote></details>
@@ -122,11 +122,11 @@
 
 - Bee Queens can be found in Throne Pillar structure only. You can find Throne Pillars by getting a special Honey Compass from the Cell Maze, Battle Cubes, or Honitel structures. This kind of Honey Compass will say it is locked onto the closest Throne Pillar structure.
 
-  - If you go to a Throne Pillar that does not have a Bee Queen, the compasses locating the structure will respawn the Bee Queen. (Note, the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass) This is controlled by the `beeQueenRespawning` config option.
+  - If you go to a Throne Pillar that does not have a Bee Queen, the compasses locating the structure will respawn the Bee Queen. (**Note**: the compasses will become marked in your inventory if you enter the structure it was locating regardless of if the Bee Queen is there or not. And once marked, that compass cannot respawn the Bee Queen. You'll need a new fresh compass) This is controlled by the `beeQueenRespawning` config option.
 
 - This is a massive passive Bee that wants to trade! Right click while holding items or drop items in front of the Queen Bee to trade (ground trading can be disabled with `beeQueenGroundPickup` config). Try trading various items to see what kind of items are possible to receive based what you give! Seriously, there's a lot of possible lists of items you can get but only when you trade certain items. You can add more trades by adding json file to this folder in a datapack: [\data\the_bumblezone\bz_bee_queen_trades](https://github.com/TelepathicGrunt/Bumblezone/tree/HEAD/common/src/main/resources/data/the_bumblezone/bz_bee_queen_trades)
 
-  - NOTE, for 1.20.6 and below, the reward part of the JSON cannot support item NBT. Only in 1.21 and newer are components supported in itemstack rewards. (Components being the replacement for nbt) Please see here for the older format: [\data\the_bumblezone\bz_bee_queen_trades](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/bz_bee_queen_trades)
+  - **NOTE**: for 1.20.6 and below, the reward part of the JSON cannot support item NBT. Only in 1.21 and newer are components supported in itemstack rewards. (Components being the replacement for nbt) Please see here for the older format: [\data\the_bumblezone\bz_bee_queen_trades](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/bz_bee_queen_trades)
 
 - On certain days of the year, the Bee Queen will allow for specific special trades just for those days! You can still do normal trades with other items during this time. These special hidden trades do not show up in recipe viewers. (You can disable these special day trades by config if you wish)
 
@@ -142,7 +142,7 @@
 
 - Cannot be pushed by entities and is calm until hit. When angered, it spawns bees over time to attack and has a very short melee attack. Trading is also disabled when angry. After a few minutes of not being attacked, the Bee Queen will calm down and stop being angry. 
 
-- Note: the first time a Bee Queen is pushed out of Bumblezone to teleport out, it will be put at 0,0 center of the Overworld at top solid block. This is where all mobs that initially spawned in Bumblezone will teleport to when exiting Bumblezone. After that, they get the normal teleporting location mechanics. 
+- **Note**: the first time a Bee Queen is pushed out of Bumblezone to teleport out, it will be put at 0,0 center of the Overworld at top solid block. This is where all mobs that initially spawned in Bumblezone will teleport to when exiting Bumblezone. After that, they get the normal teleporting location mechanics. 
 
 - Immune to Sweet Berry Bush thorn damaging just like regular Bees.
 
@@ -181,7 +181,7 @@
 
 - If you set "quarterTurns" in the entity's nbt to true or 1b, the entity will now make quarter turns instead of half turns after it finished ramming at a mob.
 
-- Technical Note: This entity extends Entity. It is not a Living Entity nor Mob. And its Spawn Egg is not a true Spawn Egg either.
+- **Technical Note**: This entity extends Entity. It is not a Living Entity nor Mob. And its Spawn Egg is not a true Spawn Egg either.
 </blockquote></details>
 
 <details>
