@@ -128,11 +128,11 @@
 
   - NOTE, for 1.20.6 and below, the reward part of the JSON cannot support item NBT. Only in 1.21 and newer are components supported in itemstack rewards. (Components being the replacement for nbt) Please see here for the older format: [\data\the_bumblezone\bz_bee_queen_trades](https://github.com/TelepathicGrunt/Bumblezone/tree/1.20-Arch/common/src/main/resources/data/the_bumblezone/bz_bee_queen_trades)
 
-- With [JEI](https://www.curseforge.com/minecraft/mc-mods/jei), [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items), or [EMI](https://www.curseforge.com/minecraft/mc-mods/emi) mods on, you can find Bee Queen trades for items! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
-
 - On certain days of the year, the Bee Queen will allow for specific special trades just for those days! You can still do normal trades with other items during this time. These special hidden trades do not show up in recipe viewers. (You can disable these special day trades by config if you wish)
 
-- When looking at the Bee Queen, she will show a brief speech bubble with a small view of a random possible trade you can do out of all the available trades that can be done. You can still do the other trades. This is more like just a reminder of trades she can take.
+- When looking at the Bee Queen, she will show a brief speech bubble with a small view of a random possible trade you can do out of all the available trades that can be done. You can still do the other trades. This is more like just a reminder of trades she can take. This speech bubble can be disabled client-side by turning off the `showBeeQueenSpeechBubble` config.
+
+- With [JEI](https://www.curseforge.com/minecraft/mc-mods/jei), [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items), or [EMI](https://www.curseforge.com/minecraft/mc-mods/emi) mods on, you can find Bee Queen trades for items! Left click on an item to see what trades gives that item. Right click on an item to see what trade will give you in exchange for the item. If you right click on the Bee Queen Spawn Egg, you can see all the Bee Queen trades!
 
 - Upon the first successful trade, you will be given The Queen's Desires advancement line which gives a Royal Jelly Bottle reward for each advancement completed. After completing the entire advancement line, you get the Essence of the Bees item! (See this item in Item section for more info about it)
 
