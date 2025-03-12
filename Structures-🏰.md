@@ -68,7 +68,11 @@
 
 - Enemies that spawn in the Blue Sanctum arena can be controlled by these entity tags in this folder: [https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/calming_arena](https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/calming_arena)
 
+  - **Note:** The enemies gets increasingly bigger health and attack boosts if the players manages to kill enemies at a too face pace for the arena in order to make the arena more balanced against modded overpowered gear.
+
 - Enemies that spawn in the Red Sanctum arena can be controlled by these entity tags in this folder: [https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/raging_arena](https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/raging_arena)
+
+  - **Note:** The enemies gets increasingly bigger health and attack boosts if the players manages to kill enemies at a too face pace for the arena in order to make the arena more balanced against modded overpowered gear.
 
 - Enemies that spawn in the Yellow Sanctum arena can be controlled by these entity tags in this folder: [https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/radiance_arena](https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/radiance_arena)
 
