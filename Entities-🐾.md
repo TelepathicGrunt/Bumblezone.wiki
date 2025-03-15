@@ -102,9 +102,15 @@
 
 - The more you feed and ride them, the more friendship they get which makes them move faster. When friendship is finally maxed out, Beehemoth becomes a Queen Beehemoth and can fly at maximum speed! However, friendship will decrease if Beehemoth takes damage from any source and if they lose all friendship, they will become unhappy and refuse to let you ride it until you can bring up the friendship again. :(
 
-- Reaching Queen status requires 1000 friendship points. Feeding Honey Bucket or Bee Bread gives 5 points. Honey named items gives 3 points. And any other bee feeding item gives 1 point. Riding Beehemoth and moving for a minute gives about 10 points over that time. Every point of damage Beehemoth takes also lowers friendship by that amount. If the player damages Beehemoth directly, friendship decreases three times the damage received. (In 1.20+, you can set beehemothFriendlyFire config to false to prevent accidentally hurting your Beehemoth)
+- Reaching Queen status requires 1000 friendship points. Feeding Beehemoth various honey-related foods will increase friendship. Riding Beehemoth and moving for a minute gives about 10 friendship points over that time. Every point of damage Beehemoth takes also lowers friendship by that amount. If the player damages Beehemoth directly, friendship decreases three times the damage received. (In 1.20+, you can set beehemothFriendlyFire config to false to prevent accidentally hurting your Beehemoth)
 
-- Feeding them Royal Jelly Bottle will give 250 friendship points and Royal Jelly Bucket is a full 1000 points! Both of these give a very strong and long living Beenergized effect to the Beehemoth with the bucket giving over an hour of time!
+  - Feeding Honey Bucket will grant 5 friendship points. Honey named items gives 3 points. And any other bee feeding item gives 1 point.
+
+  - Feeding Bee Bread will give 5 friendship points and a short lived Beenergized effect that makes Beehemoth fly faster. Feed multiple Bee bread to increase the Beenergized effect level up to a max of level 3 for faster speeds.
+
+  - (New) Feeding them Royal Jelly Bottle will give 250 friendship points and an infinite duration level 4 Beenergized effect!
+
+  - (New) Feeding Royal Jelly Bucket gives a full 1000 points and a infinite duration level 5 Beenergized effect! Super speed!
 
 - These cool giant bees can be found rarely in the Bumblezone from natural mob spawning but several structures in the dimension has Beehemoths that won't despawn.
 
