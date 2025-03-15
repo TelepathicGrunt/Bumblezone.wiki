@@ -74,7 +74,9 @@
 
 - You can trade this item back to the Bee Queen for a chance at some valuable rewards!
 
-- Can be fed to bees to give extremely high and long lived Beenergized effect (and also grants very high friendship points with Beehemoths). 
+- Can be fed to bees to give extremely high and long lived Beenergized effect 
+
+- (New) If feed to Beehemoths, will grant high friendship points and give them an infinite duration Level 4 Beenergized effect for faster flying!
 </blockquote></details>
 
 <details>
@@ -85,6 +87,8 @@
 - Obtained by using a Bucket on Royal Jelly Fluid source block or crafting 4 Royal Jelly Bottles together. Can also be crafted back into 4 Royal Jelly Bottles by crafting a Royal Jelly Bucket with 4 Glass Bottles.
 
 - Can be fed to bees to give extremely high and insanely long lived Beenergized effect (and also turns Beehemoths straight into Queen Behemoths).
+
+- (New) If feed to Beehemoths, will max out friendship and give them an infinite duration Level 5 Beenergized effect for super fast flying!
 
 - Trading this back to the Bee Queen can give you a chance at extremely valuable rewards!
 
