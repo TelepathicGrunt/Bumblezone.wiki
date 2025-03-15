@@ -92,19 +92,23 @@
 
 - Donated to The Bumblezone from the folks who made Carrier Bees! Their texture and code has been ported to this mod. Thank you Aranaira, Alexthe666, and Nooby for allowing the new mob to have a home in The Bumblezone!
 
-- Beehemoth can be tamed with items such as Honey Buckets or Honey Bottles and other honey/sugar water stuff from the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/bee_feedable_items.json) tag.  Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
+- Beehemoth can be tamed with items such as Honey Buckets or Honey Bottles and other honey/sugar water stuff from the [the_bumblezone:bee_feedable_items](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/bee_feedable_items.json) tag. Search `$the_bumblezone:bee_feedable_items` in <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items">REI</a> to see all feedable items in-game! <a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a> search requires `#the_bumblezone:bee_feedable_items`
 
-- They will only follow you if you hold Honey Bucket items. (Any mod's honey bucket works as long as their honey bucket is also in c:buckets/honey or forge:buckets/honey item tag) If you feed them, you can eventually tame them, put on a saddle, and ride them! The luring items are controlled by these item tags:<br /> [the_bumblezone:mob_luring/beehemoth](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/mob_luring/beehemoth.json)<br /> [the_bumblezone:mob_luring/beehemoth_fast_luring](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/mob_luring/beehemoth_fast_luring.json)
+  - If you feed them, you can eventually tame them, put on a saddle, and ride them!
 
-- If tamed, the Beehemoth will only follow their owner if their owner is holding a Honey Bucket as the two are now bonded! In fact, tamed Beehemoths will stop sitting and fly quickly to their owners holding Honey Buckets up to 200 blocks away even without a line of sight!
+  - When riding a Beehemoth, hold Spacebar to fly upward and Caps Lock to fly downward! The keys for moving up or down can be changed in the Options -&gt; Controls -&gt; Key Binds menu.
 
-- When riding a Beehemoth, hold Spacebar to fly upward and Caps Lock to fly downward! The keys for moving up or down can be changed in the Options -&gt; Controls -&gt; Key Binds menu.
+  - **Note:** Crouch right click to put the tamed Beehemoth into sitting mode (where it stays still in midair). Crouch right click a sitting Beehemoth with an empty hand to remove the saddle if it has one. Otherwise, crouch right clicking a sitting Beehemoth will make it be no longer sitting.
 
-- The more you feed and ride them, the more friendship they get which makes them move faster. When friendship is finally maxed out, Beehemoth becomes a Queen Beehemoth and can fly at maximum speed! However, friendship will decrease if Beehemoth takes damage from any source and if they lose all friendship, they will become unhappy and refuse to let you ride it until you can bring up the friendship again. :(
+- Untamed Beehemoths will follow you if you hold Honey Bucket or Royal Jelly Bucket items. If tamed, the Beehemoth will only follow their owner if their owner is holding these buckets as the two are now bonded! In fact, tamed Beehemoths will stop sitting and fly quickly to their owners holding Honey Buckets up to 200 blocks away even without a line of sight! The luring items are controlled by these item tags:<br /> [the_bumblezone:mob_luring/beehemoth](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/mob_luring/beehemoth.json)<br /> [the_bumblezone:mob_luring/beehemoth_fast_luring](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/mob_luring/beehemoth_fast_luring.json)
 
-- Reaching Queen status requires 1000 friendship points. Feeding Beehemoth various honey-related foods will increase friendship. Riding Beehemoth and moving for a minute gives about 10 friendship points over that time. Every point of damage Beehemoth takes also lowers friendship by that amount. If the player damages Beehemoth directly, friendship decreases three times the damage received. (In 1.20+, you can set beehemothFriendlyFire config to false to prevent accidentally hurting your Beehemoth)
+- The more you feed and ride them, the more friendship they get which makes them move faster. When friendship is finally maxed out, Beehemoth becomes a Queen Beehemoth and can fly at maximum speed! However, friendship will decrease if Beehemoth takes damage from any source and if they lose all friendship, they will become unhappy and refuse to let you ride it until you can bring up the friendship again!
 
-  - Feeding Honey Bucket will grant 5 friendship points. Honey named items gives 3 points. And any other bee feeding item gives 1 point.
+  - Reaching Queen status requires 1000 friendship points.
+
+  - Riding Beehemoth and moving for a minute gives about 10 friendship points over that time.
+
+  - Feeding Beehemoth various honey-related foods will increase friendship. For example, Honey Bucket will grant 5 friendship points, Honey named items gives 3 points, and any other bee feeding item gives 1 point.
 
   - Feeding Bee Bread will give 5 friendship points and a short lived Beenergized effect that makes Beehemoth fly faster. Feed multiple Bee bread to increase the Beenergized effect level up to a max of level 3 for faster speeds.
 
@@ -112,11 +116,11 @@
 
   - (New) Feeding Royal Jelly Bucket gives a full 1000 points and a infinite duration level 5 Beenergized effect! Super speed!
 
-- These cool giant bees can be found rarely in the Bumblezone from natural mob spawning but several structures in the dimension has Beehemoths that won't despawn.
+  - Every point of damage Beehemoth takes also lowers friendship by that amount. If the player damages Beehemoth directly, friendship decreases three times the damage received. (In 1.20+, you can set beehemothFriendlyFire config to false to prevent accidentally hurting your Beehemoth)
+
+- These cool giant bees can be found rarely in the Bumblezone from natural mob spawning and also can be found in various structures too.
 
 - Immune to Sweet Berry Bush thorn damaging/slowness just like regular Bees.
-
-- **Note:** Crouch right click to put the tamed Beehemoth into sitting mode (where it stays still in midair). Crouch right click a sitting Beehemoth with an empty hand to remove the saddle if it has one. Otherwise, crouch right clicking a sitting Beehemoth will make it be no longer sitting.
 
 - If you find a mod that has an item that is supposed to do a behavior on entities but does not work with Beehemoth, please let me know so I can add dedicated mod compat with that mod.
 </blockquote></details>
