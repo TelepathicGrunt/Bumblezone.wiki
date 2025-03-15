@@ -108,9 +108,9 @@
 
   - Riding Beehemoth and moving for a minute gives about 10 friendship points over that time.
 
-  - Feeding Beehemoth various honey-related foods will increase friendship. For example, Honey Bucket will grant 5 friendship points, Honey named items gives 3 points, and any other bee feeding item gives 1 point.
+  - Feeding Beehemoth various honey-related foods will increase friendship. For example, Honey Bucket will grant 5 friendship points, honey named items gives 3 points, and any other bee feeding item gives 1 point.
 
-  - Feeding Bee Bread will give 5 friendship points and a short lived Beenergized effect that makes Beehemoth fly faster. Feed multiple Bee bread to increase the Beenergized effect level up to a max of level 3 for faster speeds.
+  - Feeding Bee Bread will give 5 friendship points and a short lived Beenergized effect that makes Beehemoth fly faster. Feed multiple Bee Bread to increase the Beenergized effect level up to a max of level 3 for faster speeds.
 
   - (New) Feeding them Royal Jelly Bottle will give 250 friendship points and an infinite duration level 4 Beenergized effect!
 
