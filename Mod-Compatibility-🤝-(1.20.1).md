@@ -488,6 +488,12 @@
 
 - They added support for when eating Bumblezone items!
 </blockquote></details>
+
+<details>
+<summary><b>Create - <a href="https://www.curseforge.com/minecraft/mc-mods/create">https://www.curseforge.com/minecraft/mc-mods/create</a></b></summary><blockquote>
+
+- Honey Fluid and Royal Jelly Fluid, when they touch Lava, will now spawn Create's Limestone block! This automatic compat can be disabled in config by turning off `allowCreateLimestoneForHoneyLavaCompat` config option.
+</blockquote></details>
 </blockquote></details>
 
 
@@ -593,4 +599,17 @@
 <br/>
 - They added support for when eating Bumblezone items!
 </blockquote></details>
+
+<details>
+<summary><b>Create - <a href="https://www.curseforge.com/minecraft/mc-mods/create-fabric">https://www.curseforge.com/minecraft/mc-mods/create-fabric</a></b></summary><blockquote>
+
+- Honey Fluid and Royal Jelly Fluid, when they touch Lava, will now spawn Create's Limestone block! This automatic compat can be disabled in config by turning off `allowCreateLimestoneForHoneyLavaCompat` config option.
+</blockquote></details>
+
+<details>
+<summary><b>EnvironmentZ - <a href="https://www.curseforge.com/minecraft/mc-mods/environmentz">https://www.curseforge.com/minecraft/mc-mods/environmentz</a></b></summary><blockquote>
+
+- By incorporating KrimZik's EnvironmentZ compat JSON file, Bumblezone dimension will now try to be around 96 degrees Fahrenheit!
+</blockquote></details>
+
 </blockquote></details>
