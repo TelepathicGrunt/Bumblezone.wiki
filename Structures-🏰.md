@@ -85,6 +85,15 @@
 - The Sanctums themselves has a ton of tags for customizing what flowers, logs and leaves show up in them per sanctum type. See this folder for all options: [https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/blocks/sempiternal_sanctum](https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/blocks/sempiternal_sanctum)
 
 - The rewards given when beating a Sempiternal Sanctum's arena can be increased or changed by datapack overriding the arena loot table files here: [https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards](https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/loot_table/gameplay/rewards) 
+
+- All entities spawned during the arena events will have one of the following tags applied to them. (Can be detected on the entity by doing `/tag <entity> list`)
+
+  - `the_bumblezone.red_essence_arena`
+  - `the_bumblezone.yellow_essence_arena`
+  - `the_bumblezone.green_essence_arena`
+  - `the_bumblezone.blue_essence_arena`
+  - `the_bumblezone.purple_essence_arena`
+  - `the_bumblezone.white_essence_arena`
 </blockquote></details>
 
 <details>
