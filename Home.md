@@ -1,4 +1,4 @@
-![The banner logo for The Bumblezone with a friendly and hostile bee shown below the mod name](https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/968c8470-6ff7-4b11-8f45-da255d1de7ca)
+![The banner logo for The Bumblezone with a friendly and hostile bee shown below the mod name](https://github.com/user-attachments/assets/d98ca987-3f53-47ef-a1dc-6276f07101d0)
 
 ## **🐝 WHAT IS BUMBLEZONE? 🐝**
 
