@@ -55,7 +55,7 @@
 
 
 <details>
-<summary><b>Hive Lifeline</b></summary><blockquote>
+<summary><b>Hive Lifeline (1.20+)</b></summary><blockquote>
 
 - A treasure enchantment that can be applied to Bumblezone armor or to certain modded bee-themed armor. Only has 1 level.
 
