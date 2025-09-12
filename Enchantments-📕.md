@@ -52,3 +52,23 @@
 
 - If on Stinger Spear, it'll cost 4 durability every time the spear hits a mob that is not immune to Paralyzed effect.
 </blockquote></details>
+
+
+<details>
+<summary><b>Hive Lifeline</b></summary><blockquote>
+
+- A treasure enchantment that can be applied to Bumblezone armor or to certain modded bee-themed armor. 
+
+  - Other items can be added to [`the_bumblezone:enchantable/hive_lifeline`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/enchantable/hive_lifeline.json) item tag.
+
+- Will make it so that if the player takes damage from another entity, the damage will be moved to a nearby bee instead.
+
+  - Entities whose damage can bypass this enchantment can be added to this tag: <https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/hive_lifeline/cannot_trigger_lifeline.json>
+
+  - More bees or other entities to receive the transferred damage can be added to this tag: <https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/entity_type/hive_lifeline/takes_player_damage.json>
+
+  - Damage will not be transferred to entities that are invulnerable, have AI disabled, or are already dead/dying.
+
+- Can be obtained from max tier Crystalline Flower, rarely in any Suspicious Pile of Pollen in Bumblezone dimension, or rarely in libraries in Buzzing Beepartment structure.
+
+</blockquote></details>
