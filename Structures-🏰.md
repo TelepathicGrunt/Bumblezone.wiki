@@ -212,6 +212,8 @@
 
 - A rare biome/structure hybrid! Visit the various apartment buildings in this bee city! There are gyms, flower shops, grocery stores, and even clothing shops here!
 
+- The library rooms will spawn Chiseled Bookshelves randomly that can have a random enchantment at a random level. The enchantments that are possible to show up are these in this tag: <https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/enchantment/structures/bumbling_beepartments_library.json>
+
 - **Note:** The Honey Cocoons in this structure has chances of spawning any `minecraft:flowers` tagged item. Flowers you don't want to spawn in these Honey Cocoon such as modded flowers that doesn't really work as loot can be disallowed by adding them to this item tag (This is already set to disallow Botania's Special flowers): `the_bumblezone:structures/disallowed_flowers_in_cocoon_loot`
 </blockquote></details>
 
