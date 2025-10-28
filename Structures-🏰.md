@@ -64,6 +64,8 @@
 
   - Essence of Continuity (white) 
 
+- Every arena has a time limit. Some arenas require you to survive till the clock runs out. Others require completing an objective before the time runs out. The time frame for the arenas can be changed by editing these config entries: `blueArenaTimeFrameInTicks`, `greenArenaTimeFrameInTicks`, `purpleArenaTimeFrameInTicks`, `redArenaTimeFrameInTicks`, `yellowArenaTimeFrameInTicks`, `whiteArenaTimeFrameInTicks`
+
 - For the Blue Sanctum arena, you can modify the [`the_bumblezone:essence/calming_drowned_bonus_held_item`](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/items/essence/calming_drowned_bonus_held_item.json) item tag to make the Drowned enemies spawn with more or less kinds of mini loot items in their hands!
 
 - Enemies that spawn in the Blue Sanctum arena can be controlled by these entity tags in this folder: [https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/calming_arena](https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/calming_arena)
@@ -77,6 +79,8 @@
 - Enemies that spawn in the Yellow Sanctum arena can be controlled by these entity tags in this folder: [https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/radiance_arena](https://github.com/TelepathicGrunt/Bumblezone/tree/-/common/src/main/resources/data/the_bumblezone/tags/entity_types/essence/radiance_arena)
 
 - Rootmin that spawns in Green Sanctum arena can knock armor off player unless armor has Binding curse or item is in the tags here (Note, knocked off items will not despawn): [https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/items/essence/life_arena](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/items/essence/life_arena)
+
+- Note, if the game is lagging, making it too difficult to hit the Rootmin's Dirt Pellet in midair back to it, you can instead craft a ton of Dirt Pellet items and throw those at the Rootmin to defeat it.
 
 - The Cosmic Crystal Entity bosses that spawn in the White Sanctum arena can have its health adjusted by editing cosmicCrystalHealth in the config. See the [entities wiki page](https://github.com/TelepathicGrunt/Bumblezone/wiki/Entities-%F0%9F%90%BE) for more info on the Cosmic Crystal Entity.
 
