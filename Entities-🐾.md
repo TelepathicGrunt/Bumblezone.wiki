@@ -83,9 +83,9 @@
    - `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_angry_nectar.png`
 
    - `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_nectar.png`
-</blockquote></details>
 
 - If no variants are present in config list, the bees will not spawn over time after worldgen and pre-existing Variant Bees will have vanilla bee look. Though editing `variantBeeAfterWorldgenSpawnRate` config option is more ideal for controlling the Variant Bees spawn rates after worldgen. For worldgen, the bees are in the worldgen biome json files which allows them to spawn when Bumblezone chunks generate.
+</blockquote></details>
 
 <details>
 <summary><b>Beehemoth</b></summary><blockquote>
