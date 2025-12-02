@@ -66,7 +66,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/cf853ff5-b26d-43b4-9548-1d736c4b6d13" width="800" />
 
-- A mob that is exactly like the vanilla Bee in all of its behavior except for the fact that Variant bees have different skins! There are 16 skins currently.
+- A mob that is exactly like the vanilla Bee in all of its behavior except for the fact that Variant bees have different skins! There are 16 skins currently. They spawn in Bumblezone anywhere that normal bees can.
 
 - When bred, the offspring with be the same variant as one of its parent.
 
@@ -76,14 +76,16 @@
 
 - You can add or remove variants to spawn by editing the [variantBeeTypes config entry](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/java/com/telepathicgrunt/the_bumblezone/configs/BzGeneralConfigs.java#L7-L23) (Server config takes priority over client's). Be sure to add new bee textures to these files for the new bee variant you added to spawn with the textures it needs!
 
- `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee.png`
+   - `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee.png`
 
- `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_angry.png`
+   - `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_angry.png`
 
- `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_angry_nectar.png`
+   - `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_angry_nectar.png`
 
- `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_nectar.png`
+   - `assets/the_bumblezone/textures/entity/bee_variants/<VariantType>/bee_nectar.png`
 </blockquote></details>
+
+- If no variants are present in config list, the bees will not spawn over time after worldgen and pre-existing Variant Bees will have vanilla bee look. Though editing `variantBeeAfterWorldgenSpawnRate` config option is more ideal for controlling the Variant Bees spawn rates after worldgen. For worldgen, the bees are in the worldgen biome json files which allows them to spawn when Bumblezone chunks generate.
 
 <details>
 <summary><b>Beehemoth</b></summary><blockquote>
