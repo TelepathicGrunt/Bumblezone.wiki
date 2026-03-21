@@ -13,6 +13,10 @@ Otherwise, you should report the issue to the shader dev to add detection/suppor
 
 Bumblezone in 1.20.1 and newer ships with an internal resourcepack called "Emissive Shaders". 
 
-To activate said resourcepack, go into the game, go to resourcepacks menu, find the resourcepack, and move it over to the right side. Once activated, some of Bumblezone blocks and items will now be emissive when used with some shaders. 
+To activate said resourcepack, go into the game, go to resourcepacks menu, find the resourcepack, and move it over to the right side. Once activated, some of Bumblezone blocks and items will now be emissive when used with some shaders. Example of me moving the resourcepack to the right side column:
+
+<img width="2559" alt="image" src="https://github.com/user-attachments/assets/04636d02-5afc-4635-9826-c67573c58369" />
+
+<br></br>
 
 Whether the shader or emissive texture mod will actually work with this resourcepack is up to the implementation of those shader/mods. Bumblezone follows the Optifine format using `_e` and `_s` files to mark what is emissive so any issues with shaders/mods should be reported to those other devs for not maintaining compat with the Optifine format.
