@@ -1,6 +1,7 @@
-* **WORK IN PROGRESS DOC. NOT ACCURATE AT THE MOMENT UNTIL FUTURE BUMBLEZONE UPDATE** 
+# WORK IN PROGRESS DOC. 
+# NOT ACCURATE AT THE MOMENT UNTIL FUTURE BUMBLEZONE UPDATE
 
-# Shaders ✨
+## Shaders ✨
 
 Most shaders are specifically hardcoded to give the Nether ambient lighting but provide no support for modded/datapack dimension ambient lighting. As a result, the Bumblezone dimension tends to be given Overworld lighting by shaders and since Bumblezone has a ceiling, the dimension ends up super dark. 
 
@@ -8,7 +9,7 @@ The workaround right now is to disable the shader when you are in Bumblezone dim
 
 Otherwise, you should report the issue to the shader dev to add detection/support for ambient lighting in Bumblezone dimension. (In fact, the dimension type file in Bumblezone already has the ambient light value specified which vanilla Minecraft reads and applies already. Shaders, Optifine, and Iris should update to read and apply this dimension data automatically in my opinion)
 
-# Emissive (Glowing) Bumblezone Textures
+## Emissive (Glowing) Bumblezone Textures
 
 Bumblezone in 1.20.1 and newer ships with an internal resourcepack called "Emissive Shaders". 
 
