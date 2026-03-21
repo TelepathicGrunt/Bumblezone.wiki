@@ -3,7 +3,11 @@
 
 ## Shaders ✨
 
-Most shaders are specifically hardcoded to give the Nether ambient lighting but provide no support for modded/datapack dimension ambient lighting. As a result, the Bumblezone dimension tends to be given Overworld lighting by shaders and since Bumblezone has a ceiling, the dimension ends up super dark. 
+Most shaders are specifically hardcoded to give the Nether ambient lighting but provide no support for modded/datapack dimension ambient lighting. As a result, the Bumblezone dimension tends to be given Overworld lighting by shaders and since Bumblezone has a ceiling, the dimension ends up super dark. And example of the dimension being super dark with Complementary Reimagined shader is shown below:
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/633a9395-ca8c-48d1-9396-1e6ff11765cc" />
+
+<br></br>
 
 The workaround right now is to disable the shader when you are in Bumblezone dimension or find a way to edit the shader to apply ambient lighting to the Bumblezone dimension. 
 
@@ -15,7 +19,7 @@ Bumblezone in 1.20.1 and newer ships with an internal resourcepack called "Emiss
 
 To activate said resourcepack, go into the game, go to resourcepacks menu, find the resourcepack, and move it over to the right side. Once activated, some of Bumblezone blocks and items will now be emissive when used with some shaders. Example of me moving the resourcepack to the right side column:
 
-<img width="2559" alt="image" src="https://github.com/user-attachments/assets/04636d02-5afc-4635-9826-c67573c58369" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/04636d02-5afc-4635-9826-c67573c58369" />
 
 <br></br>
 
