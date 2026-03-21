@@ -1,6 +1,6 @@
 * WORK IN PROGRESS DOC *
 
-# Shaders 🔦
+# Shaders ✨
 
 Most shaders are specifically hardcoded to give the Nether ambient lighting but provide no support for modded/datapack dimension ambient lighting. As a result, the Bumblezone dimension tends to be given Overworld lighting by shaders and since Bumblezone has a ceiling, the dimension ends up super dark. 
 
