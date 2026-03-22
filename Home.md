@@ -61,7 +61,7 @@
 
 - **[Mod Compatibility](https://github.com/TelepathicGrunt/Bumblezone/wiki/Mod-Compatibility-%F0%9F%A4%9D)**
 
-- **[Shaders](https://github.com/TelepathicGrunt/Bumblezone/wiki/%E2%9C%A8-Shaders-%E2%9C%A8)**
+- **[Shaders & Lighting](https://github.com/TelepathicGrunt/Bumblezone/wiki/%E2%9C%A8-Shaders-&-Lighting-%E2%9C%A8)**
 
 ## **🐝 HOW CAN I CONFIGURE THIS MOD? 🐝**
 
