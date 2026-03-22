@@ -37,8 +37,8 @@ When activating the "The Bumblezone - Shader Emissive" resourcepack from Bumblez
 
 ## Shimmer mod compat
 
-Direct compat for [Shimmer mod](https://www.curseforge.com/minecraft/mc-mods/shimmer) is added in the "The Bumblezone - Shader Emissive" resourcepack. It will take effect right away and have Bumblezone blocks give off correct color light around themselves. Some blocks even have bloom applied now!
+Direct compat for [Shimmer mod](https://www.curseforge.com/minecraft/mc-mods/shimmer) is added in the "The Bumblezone - Shader Emissive" resourcepack. When the resourcepack is activated, it will take effect right away and have Bumblezone blocks give off correct color light around themselves. Some blocks even have bloom applied now!
 
 ## Colorful Lighting mod compat
 
-Direct compat for [Colorful Lighting mod](https://www.curseforge.com/minecraft/mc-mods/colorful-lighting) is added in the "The Bumblezone - Shader Emissive" resourcepack. It will take effect right away and have Bumblezone blocks give off correct color light around themselves. Some blocks also have a color light filter applied too.
+Direct compat for [Colorful Lighting mod](https://www.curseforge.com/minecraft/mc-mods/colorful-lighting) is added in the "The Bumblezone - Shader Emissive" resourcepack. When the resourcepack is activated, it will take effect right away and have Bumblezone blocks give off correct color light around themselves. Some blocks also have a color light filter applied too.
