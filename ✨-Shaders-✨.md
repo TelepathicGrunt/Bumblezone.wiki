@@ -3,7 +3,7 @@
 
 # Dimension being too dark with Shaders
 
-Most shaders are specifically hardcoded to give the Nether ambient lighting but provide no support for modded/datapack dimension ambient lighting. As a result, the Bumblezone dimension tends to be given Overworld lighting by shaders and since Bumblezone has a ceiling, the dimension ends up super dark. And example of the dimension being super dark with Complementary Reimagined shader is shown below:
+Most shaders are specifically hardcoded to apply ambient lighting to the Nether but provide no support for ambient lighting in modded/datapack dimensions. As a result, the Bumblezone dimension tends to be given Overworld lighting by shaders and since Bumblezone has a ceiling, the dimension ends up super dark. And example of the dimension being super dark with Complementary Reimagined shader is shown below:
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/633a9395-ca8c-48d1-9396-1e6ff11765cc" />
 
