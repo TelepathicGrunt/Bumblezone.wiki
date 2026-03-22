@@ -1,7 +1,7 @@
 # WORK IN PROGRESS DOC. 
 # NOT ACCURATE AT THE MOMENT UNTIL FUTURE BUMBLEZONE UPDATE
 
-## Dimension being too dark with Shaders
+# Dimension being too dark with Shaders
 
 Most shaders are specifically hardcoded to give the Nether ambient lighting but provide no support for modded/datapack dimension ambient lighting. As a result, the Bumblezone dimension tends to be given Overworld lighting by shaders and since Bumblezone has a ceiling, the dimension ends up super dark. And example of the dimension being super dark with Complementary Reimagined shader is shown below:
 
@@ -13,7 +13,7 @@ The workaround right now is to disable the shader when you are in Bumblezone dim
 
 Otherwise, you should report the issue to the shader dev to add detection/support for ambient lighting in Bumblezone dimension. (In fact, the dimension type file in Bumblezone already has the ambient light value specified which vanilla Minecraft reads and applies already. Shaders, Optifine, and Iris should update to read and apply this dimension data automatically in my opinion)
 
-## Enabling Emissive (Glowing) Bumblezone Textures
+# Enabling Emissive (Glowing) Bumblezone Textures
 
 Bumblezone in 1.20.1 and newer ships with an internal resourcepack called "Emissive Shaders". 
 
@@ -23,4 +23,12 @@ To activate said resourcepack, go into the game, go to resourcepacks menu, find 
 
 <br></br>
 
-Whether the shader or emissive texture mod will actually work with this resourcepack is up to the implementation of those shader/mods. Bumblezone follows the Optifine format using `_e` and `_s` files to mark what is emissive so any issues with shaders/mods should be reported to those other devs for not maintaining compat with the Optifine format.
+Whether the shader or emissive texture mod will actually work with this resourcepack is up to the implementation of those shader/mods. Bumblezone provides both `_e` [emissive files](https://optifine.readthedocs.io/emissive_textures.html) and `_s` [specular files](https://shaderlabs.org/wiki/LabPBR_Material_Standard#Specular_Texture_(_s)) and thus should in theory work.
+
+## Complementary Shaders compat
+
+When activating the "Emissive Shaders" resourcepack from Bumblezone while using any variant of Complementary Shaders such as [Unbound](https://www.curseforge.com/minecraft/shaders/complementary-unbound) or [Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined), be sure to also put on [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) mod. 
+
+In game, go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings` > `Materials` > `IntegratedPBR+ Materials` > `Other IPBR+ Features`. Once at that spot, now set `IPBR+ Emissive Mode:` option to be `labPBR > IPBR+` and this will allow the Complementary Shader to now read Bumblezone's specular files for emissive looks. Here's a sample of the mods with Complementary Shaders + Euphoria Patches:
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/a1a46cb5-b4bc-41e3-b3f9-0a01a4f94c16" />
