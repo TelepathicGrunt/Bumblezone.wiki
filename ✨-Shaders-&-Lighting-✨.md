@@ -13,7 +13,7 @@ If you wish to brighten up the dimension, the only two workarounds right now are
 
 Otherwise, you should report the issue to the shader dev to add detection/support for ambient lighting in Bumblezone dimension. (In fact, the dimension type file in Bumblezone already has the ambient light value specified which vanilla Minecraft reads and applies already. Shaders, Optifine, and Iris should update to read and apply this dimension data automatically in my opinion)
 
-# Enabling Emissive (Glowing) Bumblezone Textures (and colored lighting)
+# Enabling Emissive (and Colored Lighting) Bumblezone Content
 
 Bumblezone in 1.20.1 and newer will ship with an internal resourcepack called "The Bumblezone - Shader Emissive". 
 
