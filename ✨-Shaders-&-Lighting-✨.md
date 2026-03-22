@@ -13,7 +13,7 @@ If you wish to brighten up the dimension, the only two workarounds right now are
 
 Otherwise, you should report the issue to the shader dev to add detection/support for ambient lighting in Bumblezone dimension. (In fact, the dimension type file in Bumblezone already has the ambient light value specified which vanilla Minecraft reads and applies already. Shaders, Optifine, and Iris should update to read and apply this dimension data automatically in my opinion)
 
-# Enabling Emissive (Glowing) Bumblezone Textures
+# Enabling Emissive (Glowing) Bumblezone Textures (and colored lighting)
 
 Bumblezone in 1.20.1 and newer will ship with an internal resourcepack called "The Bumblezone - Shader Emissive". 
 
@@ -34,3 +34,7 @@ In game, go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs S
 ## Photon Shaders compat
 
 When activating the "The Bumblezone - Shader Emissive" resourcepack from Bumblezone while using [Photon Shaders](https://modrinth.com/shader/photon-shader), you'll need to go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings` > `Materials`. Once at that spot, now set `Specular Mapping:` option to be `on` and this will allow the Photon Shader to now read Bumblezone's specular files for proper emissive looks.
+
+## Colorful Lighting compat
+
+Direct compat for [Colorful Lighting mod](https://www.curseforge.com/minecraft/mc-mods/colorful-lighting) is added in the "The Bumblezone - Shader Emissive" resourcepack. It will take effect right away and have Bumblezone blocks give off correct color light around themselves. Some blocks also have a color light filter applied too.
