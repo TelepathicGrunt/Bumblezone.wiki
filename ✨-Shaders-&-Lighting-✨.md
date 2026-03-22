@@ -35,6 +35,6 @@ In game, go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs S
 
 When activating the "The Bumblezone - Shader Emissive" resourcepack from Bumblezone while using [Photon Shaders](https://modrinth.com/shader/photon-shader), you'll need to go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings` > `Materials`. Once at that spot, now set `Specular Mapping:` option to be `on` and this will allow the Photon Shader to now read Bumblezone's specular files for proper emissive looks.
 
-## Colorful Lighting compat
+## Colorful Lighting mod compat
 
 Direct compat for [Colorful Lighting mod](https://www.curseforge.com/minecraft/mc-mods/colorful-lighting) is added in the "The Bumblezone - Shader Emissive" resourcepack. It will take effect right away and have Bumblezone blocks give off correct color light around themselves. Some blocks also have a color light filter applied too.
