@@ -29,6 +29,8 @@ Whether the shader or emissive texture mod will actually work with this resource
 
 When activating the "The Bumblezone - Shader Emissive" resourcepack from Bumblezone while using any variant of Complementary Shaders such as [Unbound](https://www.curseforge.com/minecraft/shaders/complementary-unbound) or [Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined), be sure to also put on [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) mod. 
 
-In game, go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings` > `Materials` > `IntegratedPBR+ Materials` > `Other IPBR+ Features`. Once at that spot, now set `IPBR+ Emissive Mode:` option to be `labPBR > IPBR+` and this will allow the Complementary Shader to now read Bumblezone's specular files for emissive looks. Here's a sample of the mods with Complementary Shaders + Euphoria Patches:
+In game, go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings` > `Materials` > `IntegratedPBR+ Materials` > `Other IPBR+ Features`. Once at that spot, now set `IPBR+ Emissive Mode:` option to be `labPBR > IPBR+` and this will allow the Complementary Shader to now read Bumblezone's specular files for proper emissive looks.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/a1a46cb5-b4bc-41e3-b3f9-0a01a4f94c16" />
+## Photon Shaders compat
+
+When activating the "The Bumblezone - Shader Emissive" resourcepack from Bumblezone while using [Photon Shaders](https://modrinth.com/shader/photon-shader), you'll need to go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings` > `Materials`. Once at that spot, now set `Specular Mapping:` option to be `on` and this will allow the Photon Shader to now read Bumblezone's specular files for proper emissive looks.
