@@ -15,7 +15,7 @@ Otherwise, you should report the issue to the shader dev to add detection/suppor
 
 # Enabling Emissive (Glowing) Bumblezone Textures
 
-Bumblezone in 1.20.1 and newer will ship with an internal resourcepack called "The Bumblezone - Emissive Shaders". 
+Bumblezone in 1.20.1 and newer will ship with an internal resourcepack called "The Bumblezone - Shader Emissive". 
 
 To activate said resourcepack, go into the game, go to resourcepacks menu, find the resourcepack, and move it over to the right side. Once activated, some of Bumblezone blocks and items will now be emissive when used with some shaders. Example of me moving the resourcepack to the right side column:
 
@@ -27,7 +27,7 @@ Whether the shader or emissive texture mod will actually work with this resource
 
 ## Complementary Shaders compat
 
-When activating the "The Bumblezone - Emissive Shaders" resourcepack from Bumblezone while using any variant of Complementary Shaders such as [Unbound](https://www.curseforge.com/minecraft/shaders/complementary-unbound) or [Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined), be sure to also put on [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) mod. 
+When activating the "The Bumblezone - Shader Emissive" resourcepack from Bumblezone while using any variant of Complementary Shaders such as [Unbound](https://www.curseforge.com/minecraft/shaders/complementary-unbound) or [Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined), be sure to also put on [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) mod. 
 
 In game, go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings` > `Materials` > `IntegratedPBR+ Materials` > `Other IPBR+ Features`. Once at that spot, now set `IPBR+ Emissive Mode:` option to be `labPBR > IPBR+` and this will allow the Complementary Shader to now read Bumblezone's specular files for emissive looks. Here's a sample of the mods with Complementary Shaders + Euphoria Patches:
 
