@@ -23,7 +23,7 @@ To activate said resourcepack, go into the game, go to resourcepacks menu, find 
 
 <br></br>
 
-Whether the shader or emissive texture mod will actually work with this resourcepack is up to the implementation of those shader/mods. Bumblezone provides both `_e` [emissive files](https://optifine.readthedocs.io/emissive_textures.html) and `_s` [specular files](https://shaderlabs.org/wiki/LabPBR_Material_Standard#Specular_Texture_(_s)) and should work in theory.
+Whether the shader or emissive texture mod will actually work with this resourcepack is up to the implementation of those shader/mods. Bumblezone provides both `_e` [emissive files](https://optifine.readthedocs.io/emissive_textures.html) and `_s` [specular files](https://shaderlabs.org/wiki/LabPBR_Material_Standard#Specular_Texture_(_s)) and should work in theory. It also contains proprietary files for compat with certain mods. More details on specific compat with shaders and mods can be found below.
 
 ## Complementary Shaders compat
 
