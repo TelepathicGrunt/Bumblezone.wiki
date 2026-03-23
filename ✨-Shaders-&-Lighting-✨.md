@@ -9,7 +9,7 @@ Most shaders are specifically hardcoded to apply ambient lighting to the Nether 
 
 <br></br>
 
-If you wish to brighten up the dimension, the only two workarounds right now are to disable the shader when you are in Bumblezone dimension or find a way to edit the shader files to apply ambient lighting to the Bumblezone dimension. 
+If you wish to brighten up the dimension, the only two workarounds right now are to disable the shader when you are in Bumblezone dimension or find a way to edit the shader files to apply ambient lighting to the Bumblezone dimension. When [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) merges [this pull request](https://github.com/EuphoriaPatches/propertiesFiles/pull/273), having that mod on will automatically make Complementary Shaders now give Bumblezone dimension the proper ambient lighting it needs.
 
 Otherwise, you should report the issue to the shader dev to add detection/support for ambient lighting in Bumblezone dimension. (In fact, the dimension type file in Bumblezone already has the ambient light value specified which vanilla Minecraft reads and applies already. Shaders, Optifine, and Iris should update to read and apply this dimension data automatically in my opinion)
 
