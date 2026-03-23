@@ -15,7 +15,7 @@ Otherwise, you should report the issue to the shader dev to add detection/suppor
 
 # Enabling Emissive (and Colored Lighting) Bumblezone Content
 
-Bumblezone in 1.20.1 and newer will ship with an internal resourcepack called "The Bumblezone - Shader Emissive". 
+Bumblezone in 1.20.1 and newer will ship with an internal resourcepack called "Bumblezone - Shader Emissive". 
 
 To activate said resourcepack, go into the game, go to resourcepacks menu, find the resourcepack, and move it over to the right side. Once activated, some of Bumblezone blocks and items will now be emissive when used with some shaders. Example of me moving the resourcepack to the right side column:
 
@@ -24,6 +24,10 @@ To activate said resourcepack, go into the game, go to resourcepacks menu, find 
 <br></br>
 
 Whether the shader or emissive texture mod will actually work with this resourcepack is up to the implementation of those shader/mods. Bumblezone provides both `_e` [emissive files](https://optifine.readthedocs.io/emissive_textures.html) and `_s` [specular files](https://shaderlabs.org/wiki/LabPBR_Material_Standard#Specular_Texture_(_s)) and should work in theory. It also contains proprietary files for compat with certain mods. More details on specific compat with shaders and mods can be found below.
+
+<br></br>
+
+Modpack makers can extract this resourcepack, make changes, and ship it with their modpack. All perfectly fine by me!
 
 ## Complementary Shaders compat
 
