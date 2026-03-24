@@ -33,8 +33,6 @@ When activating the "The Bumblezone - Shader Emissive" resourcepack from Bumblez
 
 In game, go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings`. Once at that spot, now set `RP Support:` option to be `labPBR (RP Required)` and this will allow the Complementary Shader to now read Bumblezone's specular files for proper emissive looks.
 
-An alternative setting you can change to accomplish the same result is to go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings` > `Materials` > `IntegratedPBR+ Materials` > `Other IPBR+ Features`. Once at that spot, set `IPBR+ Emissive Mode:` option to be `labPBR > IPBR+`.
-
 If you add [Supplemental Patches](https://www.curseforge.com/minecraft/mc-mods/supplemental-patches) mod alongside [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches), you can get colored lighting on Bumblezones blocks by going into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings` > `Configure Euphoria Patches` > `Popular Settings` and then turn `Advanced Color Tracing` on. Make sure the correct shader is active that was patched by Supplemental Patches. If resourcepack is active, `Advanced Color Tracing` option is on, patched Complementary Shaders shader is applied, and the colored lighting is still not showing, click `Insert` key to rebuild the shaderpack in-game.
 
 ## Photon Shaders compat
