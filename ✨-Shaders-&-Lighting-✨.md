@@ -1,15 +1,12 @@
-# WORK IN PROGRESS DOC. 
-# NOT ACCURATE AT THE MOMENT UNTIL FUTURE BUMBLEZONE UPDATE
-
 # Dimension being too dark with Shaders
 
 Most shaders are specifically hardcoded to apply ambient lighting to the Nether but provide no support for ambient lighting in modded/datapack dimensions. As a result, the Bumblezone dimension tends to be given Overworld lighting by shaders and since Bumblezone has a ceiling, the dimension ends up super dark. An example of the dimension being super dark with Complementary Reimagined shader is shown below:
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/633a9395-ca8c-48d1-9396-1e6ff11765cc" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/633a9395-ca8c-48d1-9396-1e6ff11765cc" />
 
 <br></br>
 
-If you wish to brighten up the dimension, the only two workarounds right now are to disable the shader when you are in Bumblezone dimension or find a way to edit the shader files to apply ambient lighting to the Bumblezone dimension. When [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) merges [this pull request](https://github.com/EuphoriaPatches/propertiesFiles/pull/273), having that mod on will automatically make Complementary Shaders now give Bumblezone dimension the proper ambient lighting it needs.
+If you wish to brighten up the dimension, the only two workarounds right now are to disable the shader when you are in Bumblezone dimension or find a way to edit the shader files to apply ambient lighting to the Bumblezone dimension. When [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) merges [this pull request](https://github.com/EuphoriaPatches/propertiesFiles/pull/273) and releases a new version publically, having that mod on will automatically make Complementary Shaders now give Bumblezone dimension the proper ambient lighting it needs.
 
 Otherwise, you should report the issue to the shader dev to add detection/support for ambient lighting in Bumblezone dimension. (In fact, the dimension type file in Bumblezone already has the ambient light value specified which vanilla Minecraft reads and applies already. Shaders, Optifine, and Iris should update to read and apply this dimension data automatically in my opinion)
 
@@ -19,7 +16,7 @@ Bumblezone in 1.20.1 and newer will ship with an internal resourcepack called "B
 
 To activate said resourcepack, go into the game, go to resourcepacks menu, find the resourcepack, and move it over to the right side. Once activated, some of Bumblezone blocks and items will now be emissive when used with some shaders. Example of me moving the resourcepack to the right side column:
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/04636d02-5afc-4635-9826-c67573c58369" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/04636d02-5afc-4635-9826-c67573c58369" />
 
 <br></br>
 
