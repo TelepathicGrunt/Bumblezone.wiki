@@ -26,7 +26,7 @@ Modpack makers can extract this resourcepack, make changes, and ship it with the
 
 ## Complementary Shaders compat
 
-When activating the "The Bumblezone - Shader Emissive" resourcepack from Bumblezone while using any variant of Complementary Shaders such as [Unbound](https://www.curseforge.com/minecraft/shaders/complementary-unbound) or [Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined), be sure to also put on [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) mod. 
+When activating the "The Bumblezone - Shader Emissive" resourcepack from Bumblezone while using any variant of Complementary Shaders such as [Unbound](https://www.curseforge.com/minecraft/shaders/complementary-unbound) or [Reimagined](https://www.curseforge.com/minecraft/shaders/complementary-reimagined), you will also need to put on [Euphoria Patches](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches) mod. 
 
 In game, go into `Options` > `Video Settings` > `Shader Packs` > `Shader Packs Settings`. Once at that spot, now set `RP Support:` option to be `labPBR (RP Required)` and this will allow the Complementary Shader to now read Bumblezone's specular files for proper emissive looks.
 
