@@ -11,7 +11,7 @@
 
 - They are passive mobs until they are hit. Then they will chase you for a bit! If killed, nearby Honey Slimes will now get aggressive towards you.
 
-- Using a Glass Bottle on Honey Slime will give you a Honey Bottle but make the Honey Slime angry! They will regain their honey state over time but can be sped up by having them move over Honey, Filled Porous Honeycomb, Sticky Honey Residue, Sticky Honey Redstone, or Honeycomb Brood blocks.
+- Using a Glass Bottle on Honey Slime will give you a Honey Bottle but make the Honey Slime angry! They will regain their honey state over time but can be sped up by having them move over Honey, Filled Porous Honeycomb, Sticky Honey Residue, Sticky Honey Redstone, or Honeycomb Brood blocks. (If you have Essence of the Bees on, taking honey will no longer anger the Honey Slime)
 
 - They can be lured with Sugar and fed it to breed with other Honey Slime mobs. Some mod's raw sugar items can also be used! See or edit the [the_bumblezone:mob_luring/honey_slime](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/item/mob_luring/honey_slime.json) item tag that controls what items the Honey Slime loves.
 
