@@ -454,3 +454,13 @@
 
 - Some bees must had constructed this balloon to carry ores throughout the dimension. Surely they won't mind if you borrow the ore for yourself! 
 </blockquote></details>
+
+<details>
+<summary><b>Fungus Spore (1.20+)</b></summary><blockquote>
+
+<img src="https://github.com/user-attachments/assets/f3351654-351d-4942-b277-9ce31ad4dc3f" width="525" />
+
+- Not technically a structure (it is a feature like vanilla dungeons) but can be found throughout Bumblezone!
+
+- A spore from an unknown fungus that has landed in the home of bees. Can be a source of Mushroom Stem, Brown Mushroom, Hanging Roots, and Shroomlight in the Bumblezone dimension.
+</blockquote></details>
