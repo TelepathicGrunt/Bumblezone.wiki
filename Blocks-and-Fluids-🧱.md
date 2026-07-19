@@ -401,7 +401,7 @@
 <details>
 <summary><b>Crystalline Flower</b></summary><blockquote>
 
-<img src="https://user-images.githubusercontent.com/40846040/222824542-a9276568-eb11-4c4f-a08e-f6bebf1aa1e2.png" height="350" />
+<img height="350" alt="CrystallineFlowerGuiImproved" src="https://github.com/user-attachments/assets/a557e513-aceb-4d6b-95fb-0dc73aa35e9f" />
 
 - An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. (A few other structures may have Crystalline Flower hidden in them...) The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag: [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/crystalline_flower/can_be_placed_on.json).
 
