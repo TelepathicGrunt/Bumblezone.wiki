@@ -409,7 +409,11 @@
 
 <img height="350" alt="CrystallineFlowerGuiImproved" src="https://github.com/user-attachments/assets/a557e513-aceb-4d6b-95fb-0dc73aa35e9f" />
 
-- Put a Book or Enchanted Book into the enchantment side and you can select what enchantment you want to add to it! This will cost some tiers depending on the enchantment and its level. At the first available tier, all enchantments are level 1. More and higher level enchantments are available for higher flower tiers! But you cannot add more enchantments to books that have 3 or more enchantments already. If you mess up, you can feed the Enchanted Book back into flower to regain some flower XP.
+- Put a Book or Enchanted Book into the enchantment side and you can select what enchantment you want to add to it! 
+
+  - This will cost some tiers depending on the enchantment and its level. At the first available tier, all enchantments are level 1. More and higher level enchantments are available for higher flower tiers! But you cannot add more enchantments to books that have 3 or more enchantments already. If you mess up, you can feed the Enchanted Book back into flower to regain some flower XP.
+
+  - To search by mod id instead of enchantment name, use the `@` symbol in the search box. So searching `@the_bumblezone` will show only Bumblezone enchantments.
 
 - When enchanting, the flower will decrease in size (tiers). When that happens, it drops Honey Crystal Shards with higher tiers dropping more!
 
