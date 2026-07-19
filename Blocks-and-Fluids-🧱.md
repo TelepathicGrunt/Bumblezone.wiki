@@ -401,13 +401,13 @@
 <details>
 <summary><b>Crystalline Flower</b></summary><blockquote>
 
-<img height="350" alt="CrystallineFlowerGuiImproved" src="https://github.com/user-attachments/assets/a557e513-aceb-4d6b-95fb-0dc73aa35e9f" />
+<img src="https://user-images.githubusercontent.com/40846040/222824542-a9276568-eb11-4c4f-a08e-f6bebf1aa1e2.png" height="350" />
 
 - An uncommon flower made of magical honey crystals! Spawns only in the Hanging Garden structure or in the Overgrown Flower structure. (A few other structures may have Crystalline Flower hidden in them...) The flower can only survive on Glistering Honey Crystals, Amethyst, or other crystalline-like blocks in this tag: [the_bumblezone:crystalline_flower/can_be_placed_on](https://github.com/TelepathicGrunt/Bumblezone/blob/-/common/src/main/resources/data/the_bumblezone/tags/block/crystalline_flower/can_be_placed_on.json).
 
 - Right click it to open up a GUI where you can grow the plant by giving it your XP or stacks of items to consume. You can also throw items or lure Experience Orbs to it for it to absorb. Grows up to 7 blocks (tiers) high before not absorbing anymore item or experience. Note, some items grant more progress towards upgrading the tiers. It takes roughly 32 player xp levels to reach max tier.
 
-<img src="https://github.com/user-attachments/assets/3c9000d1-9d9b-4227-b54b-2288bd2b3e30" width="270" height="300" />
+<img height="350" alt="CrystallineFlowerGuiImproved" src="https://github.com/user-attachments/assets/a557e513-aceb-4d6b-95fb-0dc73aa35e9f" />
 
 - Put a Book or Enchanted Book into the enchantment side and you can select what enchantment you want to add to it! This will cost some tiers depending on the enchantment and its level. At the first available tier, all enchantments are level 1. More and higher level enchantments are available for higher flower tiers! But you cannot add more enchantments to books that have 3 or more enchantments already. If you mess up, you can feed the Enchanted Book back into flower to regain some flower XP.
 
