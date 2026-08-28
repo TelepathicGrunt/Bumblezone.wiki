@@ -1,5 +1,5 @@
 # Fun new biomes to find! 🌎
-
+ 
 <details>
 <summary><b>Hive Wall/Hive Pillar</b></summary><blockquote>
 
