@@ -22,7 +22,7 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/1bc999ee-346e-4971-8fbc-41e808c52b28" width="400" />
 
-- Flows slowly in a cool unique way downwards but does not renew itself like Water does. In warmer biomes, the fluid will flow even faster! In colder biomes, it'll flower slower. Trying to place this fluid by bucket in ultrawarm dimensions like Nether will turn this into Glistering Honey Crystal block.
+- Flows slowly in a cool unique way downwards but does not renew itself like Water does. In warmer biomes, the fluid will flow even faster! In colder biomes, it'll flow slower. Trying to place this fluid by bucket in ultrawarm dimensions like Nether will turn this into Glistering Honey Crystal block.
 
 - Heals bees that touch source Honey Fluid while slowing all mobs in it.
 
