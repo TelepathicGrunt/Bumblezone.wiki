@@ -241,6 +241,18 @@
 - Honey Fluid and Royal Jelly Fluid, when they touch Lava, will now spawn Create's Limestone block! This automatic compat can be disabled in config by turning off `allowCreateLimestoneForHoneyLavaCompat` config option.
 </blockquote></details>
 
+<details>
+<summary><b>Forestry: CE - <a href="https://www.curseforge.com/minecraft/mc-mods/forestry-community-edition">https://www.curseforge.com/minecraft/mc-mods/forestry-community-edition</a></b></summary><blockquote>
+
+- Spikes will appear throughout Bumblezone dimension! The spikes can contain various types of Honeystone and Wax blocks.
+
+- Caves in Bumblezone Dimension will have lots of various types of Honeystone and sometimes have Chiseled Wax Bricks blocks on the cave surfaces.
+
+- Forestry hive blocks can be used to enter Bumblezone
+
+- Some Forestry logs and leaves will be in Hanging Gardens structure.
+</blockquote></details>
+
 </blockquote></details>
 
 
