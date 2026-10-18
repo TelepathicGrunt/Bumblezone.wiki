@@ -61,7 +61,7 @@
 
 - Wrath will make all nearby bees angry at the entity and gives the bees many effects that makes them stronger and nastier!
 
-- The Bumblezone Dimension will turn red and Flight of the Bumblebee by Rimsky Korsakov will begin playing!
+- The Bumblezone Dimension will turn red and 1 out of 3 dedicated songs will begin playing!
 
 - Nearby Honeycomb Brood Blocks will begin to have accelerated growth and spawn bees quicker!
 </blockquote></details>
