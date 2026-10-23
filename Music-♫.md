@@ -1,6 +1,6 @@
 # Music that plays in the dimension! ♫
 
-All Bumblezone Music Discs are tagged as `minecraft:music_discs` item tag to allow better mod compat.
+All Bumblezone Music Discs are tagged as `c:music_discs` item tag to allow better mod compat.
 
 ## These music discs can be obtained from the following:
 
