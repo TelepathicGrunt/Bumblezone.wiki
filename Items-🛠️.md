@@ -435,7 +435,7 @@
 
 - As you explore certain structures or brush Suspicious Pile of Pollen blocks, you may obtain 1 of 8 new Banner Patterns to collect!
 
-- The Bee Queen will give Banner Patterns in exchange for Jukeboxes or Note Blocks!
+- The Bee Queen will give Banner Patterns in exchange for Loom Blocks!
 
 - The patterns available are Bee, Honeycombs, Arrows, Eyes, Peace, Pluses, Sun, and Swords.
 </blockquote></details>
