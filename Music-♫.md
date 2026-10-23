@@ -10,6 +10,8 @@ These music discs can be obtained from  the following:
 
 - Trading Jukeboxes or Note Blocks to the Bee Queen
 
+All Music Discs:
+
 - **Honey Bee by Rat Faced Boy (also goes by AcidBurp and Gerald Tenderfly)** <img src="https://user-images.githubusercontent.com/40846040/222839118-f50730ee-fd4b-4103-b6d4-81e9cd839877.png" height="36" />
   - The music will play occasionally in the dimension. It's pretty cool! If you want to download the song, be sure to buy it from BandCamp here to support the musician! [https://acidburp.bandcamp.com/track/honey-bee](https://acidburp.bandcamp.com/track/honey-bee)
 
