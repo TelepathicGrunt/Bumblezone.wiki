@@ -433,7 +433,9 @@
 
 <img src="https://github.com/TelepathicGrunt/Bumblezone/assets/40846040/6581fb81-2dfb-400d-85b9-462fff8406c3" width="700" />
 
-- As you explore certain structures or brush Suspicious Pile of Pollens, you may obtain 1 of 8 new Banner Patterns to collect!
+- As you explore certain structures or brush Suspicious Pile of Pollen blocks, you may obtain 1 of 8 new Banner Patterns to collect!
+
+- The Bee Queen will give Banner Patterns in exchange for Jukeboxes or Note Blocks!
 
 - The patterns available are Bee, Honeycombs, Arrows, Eyes, Peace, Pluses, Sun, and Swords.
 </blockquote></details>
