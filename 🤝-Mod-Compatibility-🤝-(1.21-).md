@@ -1,4 +1,4 @@
-## Compatibility between Bumblezone and other mods in 1.21! 🤝
+## Compatibility between Bumblezone and other mods in 1.21 and newer! 🤝
 
 <details>
 <summary><b>🟠🏃‍♀️🔵 Dimension teleportation compatibility with other mods:</b></summary><blockquote>
